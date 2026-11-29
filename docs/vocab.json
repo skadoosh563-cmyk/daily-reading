@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T03:30:05",
- "count": 411,
+ "updated": "2026-11-29T02:37:01",
+ "count": 420,
  "vocab": [
   {
    "word": "amid",
@@ -132,6 +132,17 @@
    "dates": [
     "2026-11-03",
     "2026-11-08"
+   ]
+  },
+  {
+   "word": "straw poll",
+   "pos": "n.",
+   "phonetic": "/ˈstrɔː pəʊl/",
+   "meaning_zh": "意向性投票、摸底投票（非正式、不具约束力）",
+   "count": 2,
+   "dates": [
+    "2026-11-23",
+    "2026-11-29"
    ]
   },
   {
@@ -407,6 +418,16 @@
    "count": 1,
    "dates": [
     "2026-11-28"
+   ]
+  },
+  {
+   "word": "at stake",
+   "pos": "phrase",
+   "phonetic": "/ət ˈsteɪk/",
+   "meaning_zh": "利害攸关、事关重大；有失去或受损的风险",
+   "count": 1,
+   "dates": [
+    "2026-11-29"
    ]
   },
   {
@@ -1040,6 +1061,16 @@
    ]
   },
   {
+   "word": "crunch time",
+   "pos": "n.",
+   "phonetic": "/ˈkrʌntʃ taɪm/",
+   "meaning_zh": "关键时刻、紧要关头（必须做出决定或承受压力的最后阶段）",
+   "count": 1,
+   "dates": [
+    "2026-11-29"
+   ]
+  },
+  {
    "word": "culminate in",
    "pos": "v. phr.",
    "phonetic": "/ˈkʌlmɪneɪt ɪn/",
@@ -1670,6 +1701,16 @@
    ]
   },
   {
+   "word": "get up to speed",
+   "pos": "phrase",
+   "phonetic": "/ɡet ʌp tə spiːd/",
+   "meaning_zh": "熟悉情况、进入状态、达到应有的工作水平（常用于新岗位、新项目）",
+   "count": 1,
+   "dates": [
+    "2026-11-29"
+   ]
+  },
+  {
    "word": "go belly up",
    "pos": "idiom",
    "phonetic": "/ɡoʊ ˈbeli ʌp/",
@@ -1860,6 +1901,16 @@
    ]
   },
   {
+   "word": "hit the ground running",
+   "pos": "idiom",
+   "phonetic": "/hɪt ðə ɡraʊnd ˈrʌnɪŋ/",
+   "meaning_zh": "一上任就迅速高效地投入工作，无需适应期",
+   "count": 1,
+   "dates": [
+    "2026-11-29"
+   ]
+  },
+  {
    "word": "hold in vice",
    "pos": "固定搭配",
    "phonetic": "/həʊld ɪn vaɪs/",
@@ -1867,6 +1918,16 @@
    "count": 1,
    "dates": [
     "2026-11-05"
+   ]
+  },
+  {
+   "word": "hold out hope",
+   "pos": "phrase",
+   "phonetic": "/həʊld aʊt həʊp/",
+   "meaning_zh": "仍然抱有希望、心存期待（常与 for 连用，后接期待的事）",
+   "count": 1,
+   "dates": [
+    "2026-11-29"
    ]
   },
   {
@@ -1887,6 +1948,16 @@
    "count": 1,
    "dates": [
     "2026-10-22"
+   ]
+  },
+  {
+   "word": "horse trading",
+   "pos": "n.",
+   "phonetic": "/ˈhɔːs treɪdɪŋ/",
+   "meaning_zh": "（政治上的）讨价还价、私下交易、利益交换",
+   "count": 1,
+   "dates": [
+    "2026-11-29"
    ]
   },
   {
@@ -1967,6 +2038,16 @@
    "count": 1,
    "dates": [
     "2026-11-22"
+   ]
+  },
+  {
+   "word": "in the mix",
+   "pos": "phrase",
+   "phonetic": "/ɪn ðə mɪks/",
+   "meaning_zh": "在候选之列、参与其中、有机会胜出",
+   "count": 1,
+   "dates": [
+    "2026-11-29"
    ]
   },
   {
@@ -2880,6 +2961,16 @@
    ]
   },
   {
+   "word": "rally behind",
+   "pos": "phrasal v.",
+   "phonetic": "/ˈræli bɪˈhaɪnd/",
+   "meaning_zh": "团结起来支持（某人或某主张）",
+   "count": 1,
+   "dates": [
+    "2026-11-29"
+   ]
+  },
+  {
    "word": "ramp up",
    "pos": "phr.",
    "phonetic": "/ræmp ʌp/",
@@ -3540,16 +3631,6 @@
    ]
   },
   {
-   "word": "straw poll",
-   "pos": "n.",
-   "phonetic": "/ˈstrɔː pəʊl/",
-   "meaning_zh": "意向性投票、摸底投票（非正式、不具约束力）",
-   "count": 1,
-   "dates": [
-    "2026-11-23"
-   ]
-  },
-  {
    "word": "stumble along",
    "pos": "phr.",
    "phonetic": "/ˈstʌmbl əˈlɒŋ/",
@@ -3707,6 +3788,16 @@
    "count": 1,
    "dates": [
     "2026-11-12"
+   ]
+  },
+  {
+   "word": "tight-lipped",
+   "pos": "adj.",
+   "phonetic": "/ˌtaɪt ˈlɪpt/",
+   "meaning_zh": "口风很紧的、守口如瓶的，不愿透露消息",
+   "count": 1,
+   "dates": [
+    "2026-11-29"
    ]
   },
   {

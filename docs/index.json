@@ -1,7 +1,98 @@
 {
- "updated": "2026-11-28T03:30:05",
- "count": 42,
+ "updated": "2026-11-29T02:37:01",
+ "count": 43,
  "items": [
+  {
+   "id": "as-un-secretary-general-s-last-day-appro",
+   "date": "2026-11-29",
+   "title_zh": "联合国秘书长任期将尽，继任者遴选仍在进行中",
+   "summary": "这是一篇 NPR 的广播报道稿，讲的是联合国秘书长换届陷入僵局：古特雷斯下月卸任，安理会经过九轮意向性投票仍无法就继任者达成共识。报道列出了四位主要候选人，并指出每个人都已遭到两个以上常任理事国的反对。几位联合国观察人士担心，遴选拖得太久，新秘书长几乎没有交接和准备时间，而当前世界又充满战争与动荡。文章还点出深层矛盾：候选人既要让想违反《宪章》的常任理事国满意，又要承诺维护《宪章》。适合用来学习国际新闻常见表达（straw poll、at stake、horse trading 等）和听似口语、实则结构复杂的转述句。",
+   "vocab": [
+    {
+     "word": "crunch time",
+     "pos": "n.",
+     "phonetic": "/ˈkrʌntʃ taɪm/",
+     "meaning_zh": "关键时刻、紧要关头（必须做出决定或承受压力的最后阶段）",
+     "example_en": "It's crunch time for the U.N., as it looks to appoint its next secretary-general.",
+     "example_zh": "联合国正处在关键时刻，因为它要任命下一任秘书长。"
+    },
+    {
+     "word": "straw poll",
+     "pos": "n.",
+     "phonetic": "/ˈstrɔː pəʊl/",
+     "meaning_zh": "（非正式的）意向性投票、摸底投票，用来试探各方倾向，不具约束力",
+     "example_en": "But after nine rounds of straw polls in the Security Council, there's still no consensus on a successor.",
+     "example_zh": "但在安理会进行九轮意向性投票之后，各方仍未能就继任者达成共识。"
+    },
+    {
+     "word": "tight-lipped",
+     "pos": "adj.",
+     "phonetic": "/ˌtaɪt ˈlɪpt/",
+     "meaning_zh": "口风很紧的、守口如瓶的，不愿透露消息",
+     "example_en": "The Trump administration has been tight-lipped about its preferences for a new secretary-general.",
+     "example_zh": "特朗普政府对它中意的新秘书长人选一直守口如瓶。"
+    },
+    {
+     "word": "hold out hope",
+     "pos": "phrase",
+     "phonetic": "/həʊld aʊt həʊp/",
+     "meaning_zh": "仍然抱有希望、心存期待（常与 for 连用，后接期待的事）",
+     "example_en": "...and had been holding out hope for new candidates to jump in the race.",
+     "example_zh": "……并一直寄望于有新候选人加入这场角逐。"
+    },
+    {
+     "word": "at stake",
+     "pos": "phrase",
+     "phonetic": "/ət ˈsteɪk/",
+     "meaning_zh": "利害攸关、事关重大；有失去或受损的风险",
+     "example_en": "He says there's too much at stake.",
+     "example_zh": "他说这件事事关重大。"
+    },
+    {
+     "word": "in the mix",
+     "pos": "phrase",
+     "phonetic": "/ɪn ðə mɪks/",
+     "meaning_zh": "在候选之列、参与其中、有机会胜出",
+     "example_en": "Guyana's former foreign minister and U.N. ambassador, Carolyn Rodrigues-Burkett, is also in the mix.",
+     "example_zh": "圭亚那前外长、前驻联合国大使卡罗琳·罗德里格斯-伯基特也在候选之列。"
+    },
+    {
+     "word": "rally behind",
+     "pos": "phrasal v.",
+     "phonetic": "/ˈræli bɪˈhaɪnd/",
+     "meaning_zh": "团结起来支持（某人或某主张）",
+     "example_en": "Cousens says it's time for the council to rally behind someone to get the candidate to the General Assembly floor before the year is up.",
+     "example_zh": "卡曾斯说，安理会该团结起来支持某一位人选，以便在今年结束前把这位候选人送进联大表决现场。"
+    },
+    {
+     "word": "get up to speed",
+     "pos": "phrase",
+     "phonetic": "/ɡet ʌp tə spiːd/",
+     "meaning_zh": "熟悉情况、进入状态、达到应有的工作水平（常用于新岗位、新项目）",
+     "example_en": "UN watchers worry that there will be little time to get up to speed.",
+     "example_zh": "关注联合国的人士担心，新秘书长几乎没有时间熟悉工作、进入状态。"
+    },
+    {
+     "word": "hit the ground running",
+     "pos": "idiom",
+     "phonetic": "/hɪt ðə ɡraʊnd ˈrʌnɪŋ/",
+     "meaning_zh": "一上任就迅速高效地投入工作，无需适应期",
+     "example_en": "...to staff up, to be briefed, to hit the ground running.",
+     "example_zh": "……去组建团队、听取汇报，然后一上来就得全速运转。"
+    },
+    {
+     "word": "horse trading",
+     "pos": "n.",
+     "phonetic": "/ˈhɔːs treɪdɪŋ/",
+     "meaning_zh": "（政治上的）讨价还价、私下交易、利益交换",
+     "example_en": "Behind the scenes, U.N. experts say there's probably some horse trading going on that could include promises of top U.N. jobs to permanent Security Council members to overcome veto threats.",
+     "example_zh": "联合国专家说，幕后很可能正在进行某种政治交易，其中可能包括向安理会常任理事国许诺联合国高层职位，以化解否决威胁。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 774,
+   "level": "B2"
+  },
   {
    "id": "strobe-talbott-former-time-magazine-repo",
    "date": "2026-11-28",
