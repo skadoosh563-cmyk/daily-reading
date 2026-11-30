@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T02:37:01",
- "count": 420,
+ "updated": "2026-11-30T02:58:02",
+ "count": 430,
  "vocab": [
   {
    "word": "amid",
@@ -1191,6 +1191,16 @@
    ]
   },
   {
+   "word": "disheveled",
+   "pos": "adj.",
+   "phonetic": "/dɪˈʃevəld/",
+   "meaning_zh": "凌乱的；衣冠不整的（此处指店面杂乱）",
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  {
    "word": "disillusionment",
    "pos": "n.",
    "phonetic": "/ˌdɪsɪˈluːʒnmənt/",
@@ -1278,6 +1288,16 @@
    "count": 1,
    "dates": [
     "2026-11-09"
+   ]
+  },
+  {
+   "word": "dubious",
+   "pos": "adj.",
+   "phonetic": "/ˈdjuːbiəs/",
+   "meaning_zh": "怀疑的；将信将疑的",
+   "count": 1,
+   "dates": [
+    "2026-11-30"
    ]
   },
   {
@@ -1681,6 +1701,16 @@
    ]
   },
   {
+   "word": "gambit",
+   "pos": "n.",
+   "phonetic": "/ˈɡæmbɪt/",
+   "meaning_zh": "策略；一招（常指有风险的开局之举）",
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  {
    "word": "gastrointestinal",
    "pos": "adj.",
    "phonetic": "/ˌɡæstrəʊɪnˈtestɪnl/",
@@ -1768,6 +1798,16 @@
    "count": 1,
    "dates": [
     "2026-11-13"
+   ]
+  },
+  {
+   "word": "grapple with",
+   "pos": "v. phr.",
+   "phonetic": "/ˈɡræpl wɪð/",
+   "meaning_zh": "努力应对，设法解决（难题）",
+   "count": 1,
+   "dates": [
+    "2026-11-30"
    ]
   },
   {
@@ -2151,6 +2191,16 @@
    ]
   },
   {
+   "word": "kick off",
+   "pos": "phrasal v.",
+   "phonetic": "/kɪk ɒf/",
+   "meaning_zh": "把……踢出（名单、指数、比赛）",
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  {
    "word": "kick the can down the road",
    "pos": "idiom",
    "phonetic": "/ˌkɪk ðə ˈkæn daʊn ðə ˈrəʊd/",
@@ -2168,6 +2218,16 @@
    "count": 1,
    "dates": [
     "2026-11-21"
+   ]
+  },
+  {
+   "word": "languish",
+   "pos": "v.",
+   "phonetic": "/ˈlæŋɡwɪʃ/",
+   "meaning_zh": "停滞不前；陷入困境而久无起色",
+   "count": 1,
+   "dates": [
+    "2026-11-30"
    ]
   },
   {
@@ -2638,6 +2698,16 @@
    "count": 1,
    "dates": [
     "2026-10-21"
+   ]
+  },
+  {
+   "word": "pay off",
+   "pos": "phrasal v.",
+   "phonetic": "/peɪ ɒf/",
+   "meaning_zh": "见效；得到回报",
+   "count": 1,
+   "dates": [
+    "2026-11-30"
    ]
   },
   {
@@ -3431,6 +3501,16 @@
    ]
   },
   {
+   "word": "size up",
+   "pos": "v.",
+   "phonetic": "/ˈsaɪz ʌp/",
+   "meaning_zh": "打量；估量（形势、人或物）",
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  {
    "word": "skyrocket",
    "pos": "v.",
    "phonetic": "/ˈskaɪrɑːkɪt/",
@@ -3531,6 +3611,16 @@
    ]
   },
   {
+   "word": "squeeze",
+   "pos": "v.",
+   "phonetic": "/skwiːz/",
+   "meaning_zh": "挤压；使（生意、收入）受到两头夹击",
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  {
    "word": "stake",
    "pos": "n.",
    "phonetic": "/steɪk/",
@@ -3578,6 +3668,16 @@
    "count": 1,
    "dates": [
     "2026-11-11"
+   ]
+  },
+  {
+   "word": "step up one's game",
+   "pos": "phrase",
+   "phonetic": "/step ʌp wʌnz ɡeɪm/",
+   "meaning_zh": "提高水平，加倍努力（把事情做得更好）",
+   "count": 1,
+   "dates": [
+    "2026-11-30"
    ]
   },
   {

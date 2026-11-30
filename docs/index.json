@@ -1,7 +1,98 @@
 {
- "updated": "2026-11-29T02:37:01",
- "count": 43,
+ "updated": "2026-11-30T02:58:02",
+ "count": 44,
  "items": [
+  {
+   "id": "can-luxury-save-macy-s",
+   "date": "2026-11-30",
+   "title_zh": "奢侈品能拯救梅西百货吗？",
+   "summary": "这篇 NPR 商业报道讲的是：梅西百货长期卡在“既不是折扣店、也不是高端店”的中间地带，随着美国中产阶级萎缩、K 型经济分化，它的生存空间被上下两头挤掉，疫情期更是一度巨亏、被踢出标普 500。新任掌门来自旗下高端百货 Bloomingdale's，推出“大胆新篇章”计划：关店、门店升级、引入真皮与 Ralph Lauren 等高端品牌，把平均售价往上抬。文章一边给出销售回升的数据，一边用普通顾客的原话质疑“梅西=高端”这个形象能否真的立住。读它能学到大量描述商业困境与转型的高频表达，也很适合练习“引语+数据”交替推进的新闻写法。",
+   "vocab": [
+    {
+     "word": "size up",
+     "pos": "v.",
+     "phonetic": "/ˈsaɪz ʌp/",
+     "meaning_zh": "打量；估量（形势、人或物）",
+     "example_en": "Leaving the Macy's flagship store in New York, the Niesig family visiting from Germany sizes up their loot.",
+     "example_zh": "从德国来旅游的尼西格一家走出纽约梅西旗舰店，清点着他们的战利品。"
+    },
+    {
+     "word": "gambit",
+     "pos": "n.",
+     "phonetic": "/ˈɡæmbɪt/",
+     "meaning_zh": "策略；一招（常指有风险的开局之举）",
+     "example_en": "The retailer's gambit is to keep its old shoppers while also attracting new customers, who will perhaps pay more for real leather and upscale brands.",
+     "example_zh": "这家零售商的赌注是：留住老顾客的同时吸引新顾客，而这些人或许愿意为真皮和高端品牌多掏些钱。"
+    },
+    {
+     "word": "grapple with",
+     "pos": "v. phr.",
+     "phonetic": "/ˈɡræpl wɪð/",
+     "meaning_zh": "努力应对，设法解决（难题）",
+     "example_en": "Long before the pandemic, Macy's was grappling with America's shrinking middle class — and its own lack of fresh vision.",
+     "example_zh": "早在疫情之前，梅西就一直在艰难应对美国中产阶级的萎缩——以及自身缺乏新愿景的问题。"
+    },
+    {
+     "word": "languish",
+     "pos": "v.",
+     "phonetic": "/ˈlæŋɡwɪʃ/",
+     "meaning_zh": "停滞不前；陷入困境而久无起色",
+     "example_en": "Macy's has languished in between.",
+     "example_zh": "梅西就这样不上不下地停滞着。"
+    },
+    {
+     "word": "squeeze",
+     "pos": "v.",
+     "phonetic": "/skwiːz/",
+     "meaning_zh": "挤压；使（生意、收入）受到两头夹击",
+     "example_en": "We're still getting squeezed in the middle, our customer base in the U.S. is getting squeezed in the middle.",
+     "example_zh": "我们还是被夹在中间，我们在美国的客群也被夹在中间。"
+    },
+    {
+     "word": "kick off",
+     "pos": "phrasal v.",
+     "phonetic": "/kɪk ɒf/",
+     "meaning_zh": "把……踢出（名单、指数、比赛）",
+     "example_en": "Its stock value dropped so low that the company was kicked off the big-league index, the S&P 500.",
+     "example_zh": "其股价跌得太低，以至于公司被踢出了大盘指数——标普 500。"
+    },
+    {
+     "word": "disheveled",
+     "pos": "adj.",
+     "phonetic": "/dɪˈʃevəld/",
+     "meaning_zh": "凌乱的；衣冠不整的（此处指店面杂乱）",
+     "example_en": "Stores looked disheveled and chaotic.",
+     "example_zh": "门店看起来凌乱不堪、一团乱。"
+    },
+    {
+     "word": "step up one's game",
+     "pos": "phrase",
+     "phonetic": "/step ʌp wʌnz ɡeɪm/",
+     "meaning_zh": "提高水平，加倍努力（把事情做得更好）",
+     "example_en": "Folks with less money turned to Walmart or Target, which stepped up their game.",
+     "example_zh": "钱少的人转向沃尔玛或塔吉特，而这两家也提升了自己的水平。"
+    },
+    {
+     "word": "pay off",
+     "pos": "phrasal v.",
+     "phonetic": "/peɪ ɒf/",
+     "meaning_zh": "见效；得到回报",
+     "example_en": "Changes seemed to start paying off at Macy's, too.",
+     "example_zh": "梅西这边的改变似乎也开始见效了。"
+    },
+    {
+     "word": "dubious",
+     "pos": "adj.",
+     "phonetic": "/ˈdjuːbiəs/",
+     "meaning_zh": "怀疑的；将信将疑的",
+     "example_en": "Still, most shoppers at the flagship store appeared dubious of the image of Macy's as a high-end chain.",
+     "example_zh": "不过，旗舰店里大多数顾客似乎并不相信梅西是高端连锁这个形象。"
+    }
+   ],
+   "source": "NPR · Business",
+   "word_count": 961,
+   "level": "B2"
+  },
   {
    "id": "as-un-secretary-general-s-last-day-appro",
    "date": "2026-11-29",
