@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T02:58:02",
- "count": 430,
+ "updated": "2026-12-01T10:10:04",
+ "count": 439,
  "vocab": [
   {
    "word": "amid",
@@ -44,6 +44,17 @@
    "dates": [
     "2026-10-29",
     "2026-11-06"
+   ]
+  },
+  {
+   "word": "brace for",
+   "pos": "v. phr.",
+   "phonetic": "/breɪs fɔː(r)/",
+   "meaning_zh": "做好准备迎接（坏消息、冲击）",
+   "count": 2,
+   "dates": [
+    "2026-11-20",
+    "2026-12-01"
    ]
   },
   {
@@ -461,6 +472,16 @@
    ]
   },
   {
+   "word": "backer",
+   "pos": "n.",
+   "phonetic": "/ˈbækər/",
+   "meaning_zh": "支持者、靠山（政治上常指提供支持的國家或金主）",
+   "count": 1,
+   "dates": [
+    "2026-12-01"
+   ]
+  },
+  {
    "word": "backflip",
    "pos": "n.",
    "phonetic": "/ˈbækflɪp/",
@@ -581,6 +602,16 @@
    ]
   },
   {
+   "word": "beef up",
+   "pos": "phr. v.",
+   "phonetic": "/biːf ʌp/",
+   "meaning_zh": "加强、扩充（力量、阵容、军备等），偏口语但外刊高频",
+   "count": 1,
+   "dates": [
+    "2026-12-01"
+   ]
+  },
+  {
    "word": "belie",
    "pos": "v.",
    "phonetic": "/bɪˈlaɪ/",
@@ -688,16 +719,6 @@
    "count": 1,
    "dates": [
     "2026-11-24"
-   ]
-  },
-  {
-   "word": "brace for",
-   "pos": "v. phr.",
-   "phonetic": "/breɪs fɔː(r)/",
-   "meaning_zh": "做好准备迎接（坏消息、冲击）",
-   "count": 1,
-   "dates": [
-    "2026-11-20"
    ]
   },
   {
@@ -868,6 +889,16 @@
    "count": 1,
    "dates": [
     "2026-11-12"
+   ]
+  },
+  {
+   "word": "cement",
+   "pos": "v.",
+   "phonetic": "/sɪˈment/",
+   "meaning_zh": "巩固、夯实（关系、合作、地位等）；原义是“用水泥粘合”",
+   "count": 1,
+   "dates": [
+    "2026-12-01"
    ]
   },
   {
@@ -1641,6 +1672,16 @@
    ]
   },
   {
+   "word": "flying blind",
+   "pos": "idiom",
+   "phonetic": "/ˌflaɪɪŋ ˈblaɪnd/",
+   "meaning_zh": "“盲飞”，即在缺乏信息、看不清局势的情况下行动",
+   "count": 1,
+   "dates": [
+    "2026-12-01"
+   ]
+  },
+  {
    "word": "frictionless",
    "pos": "adj.",
    "phonetic": "/ˈfrɪkʃnləs/",
@@ -1718,6 +1759,16 @@
    "count": 1,
    "dates": [
     "2026-10-13"
+   ]
+  },
+  {
+   "word": "get a read on",
+   "pos": "phr.",
+   "phonetic": "/ɡet ə riːd ɒn/",
+   "meaning_zh": "摸清……的想法、判断出……的动向（口语色彩，新闻引语中常见）",
+   "count": 1,
+   "dates": [
+    "2026-12-01"
    ]
   },
   {
@@ -2281,6 +2332,16 @@
    ]
   },
   {
+   "word": "leverage",
+   "pos": "n.",
+   "phonetic": "/ˈlevərɪdʒ/",
+   "meaning_zh": "筹码、可施压的影响力（不可数，常搭配 increase/gain leverage in dealings with sb）",
+   "count": 1,
+   "dates": [
+    "2026-12-01"
+   ]
+  },
+  {
    "word": "levy",
    "pos": "n.",
    "phonetic": "/ˈlevi/",
@@ -2671,6 +2732,26 @@
    ]
   },
   {
+   "word": "overture",
+   "pos": "n.",
+   "phonetic": "/ˈoʊvərtʃər/",
+   "meaning_zh": "（为开启对话、改善关系而作出的）示好姿态、提议；常用复数",
+   "count": 1,
+   "dates": [
+    "2026-12-01"
+   ]
+  },
+  {
+   "word": "pageantry",
+   "pos": "n.",
+   "phonetic": "/ˈpædʒəntri/",
+   "meaning_zh": "盛大排场、仪式感十足的场面（常与 pomp 连用，略带“铺张”意味）",
+   "count": 1,
+   "dates": [
+    "2026-12-01"
+   ]
+  },
+  {
    "word": "pass away",
    "pos": "phr. v.",
    "phonetic": "/ˌpæs əˈweɪ/",
@@ -2708,6 +2789,16 @@
    "count": 1,
    "dates": [
     "2026-11-30"
+   ]
+  },
+  {
+   "word": "pay one's respects",
+   "pos": "phr.",
+   "phonetic": "/peɪ wʌnz rɪˈspekts/",
+   "meaning_zh": "（到某地）凭吊、致意、表达敬意",
+   "count": 1,
+   "dates": [
+    "2026-12-01"
    ]
   },
   {

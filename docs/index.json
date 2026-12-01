@@ -1,7 +1,98 @@
 {
- "updated": "2026-11-30T02:58:02",
- "count": 44,
+ "updated": "2026-12-01T10:10:04",
+ "count": 45,
  "items": [
+  {
+   "id": "north-korean-leader-kim-jong-un-arrives",
+   "date": "2026-12-01",
+   "title_zh": "朝鲜最高领导人金正恩抵达北京，开启首次对华国事访问",
+   "summary": "这篇 NPR 转引美联社的报道，讲的是金正恩第七次访华、却是他 2011 年执政以来第一次被中方定性为“国事访问”的行程。文章把这次访问放进三条线索里看：中朝关系近几年因金正恩倒向俄罗斯而出现疑问，但朝鲜约 98% 的官方外贸仍依赖中国；金正恩想借对华经济合作对冲俄乌战争结束后可能失去的俄罗斯红利；习近平则可能把朝鲜当作与特朗普博弈的筹码。文章还对比了金正恩对特朗普会面提议的冷处理，以及两位专家对访问意义的不同判断。适合练“新闻英语如何交代消息源、如何压缩背景信息”的阅读材料。",
+   "vocab": [
+    {
+     "word": "cement",
+     "pos": "v.",
+     "phonetic": "/sɪˈment/",
+     "meaning_zh": "巩固、夯实（关系、合作、地位等）；原义是“用水泥粘合”",
+     "example_en": "BEIJING (AP) — North Korean leader Kim Jong Un arrived in Beijing Tuesday, China's state media reported, for his first state visit to China that will likely feature bigger pageantry and pomp than his previous trips and center on cementing cooperation between the socialist neighbors.",
+     "example_zh": "北京（美联社）——据中国官方媒体报道，朝鲜最高领导人金正恩周二抵达北京，开始他对中国的首次国事访问。此次访问的排场与规格很可能超过他此前几次访问，核心议题是巩固这两个社会主义邻国之间的合作。"
+    },
+    {
+     "word": "pageantry",
+     "pos": "n.",
+     "phonetic": "/ˈpædʒəntri/",
+     "meaning_zh": "盛大排场、仪式感十足的场面（常与 pomp 连用，略带“铺张”意味）",
+     "example_en": "…bigger pageantry and pomp than his previous trips…",
+     "example_zh": "……比他此前几次访问更大的排场和声势……"
+    },
+    {
+     "word": "backer",
+     "pos": "n.",
+     "phonetic": "/ˈbækər/",
+     "meaning_zh": "支持者、靠山（政治上常指提供支持的國家或金主）",
+     "example_en": "China has long been North Korea's main diplomatic backer and economic pipeline.",
+     "example_zh": "长期以来，中国一直是朝鲜最主要的外交靠山和经济命脉。"
+    },
+    {
+     "word": "leverage",
+     "pos": "n.",
+     "phonetic": "/ˈlevərɪdʒ/",
+     "meaning_zh": "筹码、可施压的影响力（不可数，常搭配 increase/gain leverage in dealings with sb）",
+     "example_en": "They say Xi also likely assesses that strengthened ties with North Korea would increase his leverage in dealings with U.S. President Donald Trump, who wants to restore talks with Kim as a diplomatic achievement.",
+     "example_zh": "他们称，习近平很可能也判断，加强与朝鲜的关系会增强他在与美国总统特朗普打交道时的筹码——特朗普希望重启与金正恩的会谈，以此作为一项外交政绩。"
+    },
+    {
+     "word": "brace for",
+     "pos": "phr. v.",
+     "phonetic": "/breɪs fɔːr/",
+     "meaning_zh": "（为即将到来的坏事、冲击）做好准备、严阵以待",
+     "example_en": "Experts said Kim, who has prioritized Russia in recent years by supplying weapons and troops to support its war against Ukraine, now wants bigger economic cooperation with China to brace for an eventual end of the war.",
+     "example_zh": "专家表示，金正恩近年来把俄罗斯置于优先位置，向俄提供武器和兵力以支持其对乌克兰的战争，如今他希望与中国开展更大规模的经济合作，以应对战争终将结束的局面。"
+    },
+    {
+     "word": "flying blind",
+     "pos": "idiom",
+     "phonetic": "/ˌflaɪɪŋ ˈblaɪnd/",
+     "meaning_zh": "“盲飞”，即在缺乏信息、看不清局势的情况下行动",
+     "example_en": "\"Beijing does not like to be flying blind when it comes to Pyongyang, so there is value in keeping the channel open at the highest level, to get a read on Kim's intentions,\" Delury said.",
+     "example_zh": "“在朝鲜问题上，北京不喜欢‘盲飞’，所以在最高层保持渠道畅通是有价值的，可以借此摸清金正恩的意图，”德勒里说。"
+    },
+    {
+     "word": "get a read on",
+     "pos": "phr.",
+     "phonetic": "/ɡet ə riːd ɒn/",
+     "meaning_zh": "摸清……的想法、判断出……的动向（口语色彩，新闻引语中常见）",
+     "example_en": "…to get a read on Kim's intentions…",
+     "example_zh": "……以便摸清金正恩的意图……"
+    },
+    {
+     "word": "overture",
+     "pos": "n.",
+     "phonetic": "/ˈoʊvərtʃər/",
+     "meaning_zh": "（为开启对话、改善关系而作出的）示好姿态、提议；常用复数",
+     "example_en": "Trip comes after Kim ignored Trump's overtures for meeting",
+     "example_zh": "此行发生在金正恩无视特朗普的会面示好之后"
+    },
+    {
+     "word": "beef up",
+     "pos": "phr. v.",
+     "phonetic": "/biːf ʌp/",
+     "meaning_zh": "加强、扩充（力量、阵容、军备等），偏口语但外刊高频",
+     "example_en": "But Kim offered no public response, instead visiting nuclear facilities and vowing to beef up his nuclear program.",
+     "example_zh": "但金正恩没有作出任何公开回应，反而视察了核设施，并誓言加强其核计划。"
+    },
+    {
+     "word": "pay one's respects",
+     "pos": "phr.",
+     "phonetic": "/peɪ wʌnz rɪˈspekts/",
+     "meaning_zh": "（到某地）凭吊、致意、表达敬意",
+     "example_en": "In Dandong, Kim paid his respects at a memorial marking China's support of North Korea during the 1950-53 Korean War and said North Korea would firmly carry forward \"the invincible\" friendship with China.",
+     "example_zh": "在丹东，金正恩在中国纪念 1950—53 年朝鲜战争期间支援朝鲜的纪念碑前凭吊，并表示朝鲜将坚定传承与中国“不可战胜的”友谊。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 723,
+   "level": "B2"
+  },
   {
    "id": "can-luxury-save-macy-s",
    "date": "2026-11-30",
