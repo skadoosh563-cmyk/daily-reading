@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-01T10:10:04",
- "count": 45,
+ "updated": "2026-12-02T17:09:05",
+ "count": 46,
  "items": [
+  {
+   "id": "money-not-journalistic-values-is-leading",
+   "date": "2026-12-03",
+   "title_zh": "是钱——而非新闻价值观——让报纸退出了背书生意",
+   "summary": "美国总统选举中，报纸为候选人“背书”（endorsement）是一项延续两百年的传统，但过去二十年里这一做法急剧萎缩：2000年最大的100家报纸中有93家背书，2024年只剩24家。很多报纸给出的理由是“背书会损害读者对新闻报道的信任”，但本文作者用数据反驳了这一点——媒体信任度下滑的时间点和党派分布都对不上。作者认为真正的原因是钱：广告收入崩塌后，报纸既承受不起激怒读者导致的退订，也养不起撰写社论的编辑团队。文章逻辑清晰、数据密集，是学习“如何用证据反驳一个流行说法”的极佳范文，也适合积累政治与媒体话题的高频表达。",
+   "vocab": [
+    {
+     "word": "endorse",
+     "pos": "v.",
+     "phonetic": "/ɪnˈdɔːrs/",
+     "meaning_zh": "（报纸、组织、名人）公开表态支持某位候选人；名词形式 endorsement 指“背书”这一行为",
+     "example_en": "The New York Times and Chicago Tribune, both run by men who had helped form the Republican Party, endorsed Abraham Lincoln in the 1860 presidential election.",
+     "example_zh": "《纽约时报》和《芝加哥论坛报》都由曾参与创建共和党的人经营，两家报纸在1860年总统选举中都为亚伯拉罕·林肯背书。"
+    },
+    {
+     "word": "precipitously",
+     "pos": "adv.",
+     "phonetic": "/prɪˈsɪpɪtəsli/",
+     "meaning_zh": "急剧地、陡然地下滑（常与 decline / fall / drop 搭配，比 quickly 更书面、更有画面感）",
+     "example_en": "Yet the practice of endorsing presidential candidates has diminished swiftly and precipitously in the past 20 years, and that decline has been well documented.",
+     "example_zh": "然而，为总统候选人背书的做法在过去20年里迅速而急剧地减少，这种下滑已被充分记录。"
+    },
+    {
+     "word": "come to do sth",
+     "pos": "phrase",
+     "phonetic": "/kʌm tə duː/",
+     "meaning_zh": "逐渐、慢慢地（变成某种状态或开始做某事），强调一个演变过程，外刊中极常见",
+     "example_en": "Their political endorsements came to reflect editorial boards' judgments of candidates, with the publisher and owner holding the final word.",
+     "example_zh": "它们的政治背书逐渐反映编辑委员会对候选人的判断，而出版人和老板拥有最终决定权。"
+    },
+    {
+     "word": "erode",
+     "pos": "v.",
+     "phonetic": "/ɪˈroʊd/",
+     "meaning_zh": "（逐渐地）侵蚀、削弱（信任、信心、权力、优势等抽象事物）",
+     "example_en": "Newspaper owners and editors who stop endorsing often say that endorsements erode trust in their news coverage.",
+     "example_zh": "停止背书的报纸老板和编辑常说，背书会侵蚀人们对其新闻报道的信任。"
+    },
+    {
+     "word": "sway",
+     "pos": "v.",
+     "phonetic": "/sweɪ/",
+     "meaning_zh": "影响、左右（某人的意见或决定），常搭配 voters / opinions / public opinion",
+     "example_en": "The unexpected or surprising endorsements appear to have more power to sway opinions.",
+     "example_zh": "出人意料的或令人惊讶的背书似乎更有力量左右舆论。"
+    },
+    {
+     "word": "break with",
+     "pos": "phrasal v.",
+     "phonetic": "/breɪk wɪð/",
+     "meaning_zh": "与……决裂、背离（传统、政党、惯例）；文中 break with the parties 指报纸不再依附政党",
+     "example_en": "As advertising revenues and cheap printing turned newspapers into big businesses, they could afford to break with the parties and judge candidates individually.",
+     "example_zh": "当广告收入和廉价印刷把报纸变成大企业时，它们才有能力与政党决裂，逐个评判候选人。"
+    },
+    {
+     "word": "alienate",
+     "pos": "v.",
+     "phonetic": "/ˈeɪliəneɪt/",
+     "meaning_zh": "使疏远、使反感、把（读者、选民）推走",
+     "example_en": "When it decided to stop endorsing, the New York Daily News said that “picking a candidate in this environment may alienate more readers than it persuades.”",
+     "example_zh": "在决定停止背书时，《纽约每日新闻》表示，“在这种环境下挑选候选人，疏远的读者可能比说服的读者更多。”"
+    },
+    {
+     "word": "cite",
+     "pos": "v.",
+     "phonetic": "/saɪt/",
+     "meaning_zh": "（以某事）作为理由、援引；cite A as B 或 cite sth 表示“给出的理由是……”",
+     "example_en": "When newspaper chain Alden restricted endorsements, it cited reader confusion between news and opinion pages.",
+     "example_zh": "当报业集团奥尔登限制背书时，它给出的理由是读者会混淆新闻版和言论版。"
+    },
+    {
+     "word": "point to",
+     "pos": "phrasal v.",
+     "phonetic": "/pɔɪnt tuː/",
+     "meaning_zh": "（证据、研究、数据）表明、指向某个原因或结论",
+     "example_en": "Recent research points to messaging by politicians as a more likely cause behind declining media trust.",
+     "example_zh": "近期研究指出，政客的言论更可能是媒体信任度下降的原因。"
+    },
+    {
+     "word": "discourage sb from doing sth",
+     "pos": "phrase",
+     "phonetic": "/dɪsˈkɜːrɪdʒ/",
+     "meaning_zh": "不鼓励、劝阻某人做某事（与 ban sb from doing 构成程度上的对照）",
+     "example_en": "Newspaper chains such as Gannett, Alden and McClatchy have all adopted policies that ban or discourage their papers from endorsing in top races but allow it in local ones.",
+     "example_zh": "甘尼特、奥尔登和麦克拉奇等报业集团都采取了政策，禁止或不鼓励旗下报纸在高层选举中背书，但允许在地方选举中背书。"
+    }
+   ],
+   "source": "The Conversation",
+   "word_count": 1254,
+   "level": "C1"
+  },
   {
    "id": "north-korean-leader-kim-jong-un-arrives",
    "date": "2026-12-01",

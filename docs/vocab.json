@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T10:10:04",
- "count": 439,
+ "updated": "2026-12-02T17:09:05",
+ "count": 448,
  "vocab": [
   {
    "word": "amid",
@@ -66,6 +66,17 @@
    "dates": [
     "2026-11-08",
     "2026-11-25"
+   ]
+  },
+  {
+   "word": "endorse",
+   "pos": "v.",
+   "phonetic": "/ɪnˈdɔːrs/",
+   "meaning_zh": "公开支持、背书",
+   "count": 2,
+   "dates": [
+    "2026-11-25",
+    "2026-12-03"
    ]
   },
   {
@@ -359,6 +370,16 @@
    "count": 1,
    "dates": [
     "2026-11-18"
+   ]
+  },
+  {
+   "word": "alienate",
+   "pos": "v.",
+   "phonetic": "/ˈeɪliəneɪt/",
+   "meaning_zh": "使疏远、使反感、把（读者、选民）推走",
+   "count": 1,
+   "dates": [
+    "2026-12-03"
    ]
   },
   {
@@ -742,6 +763,16 @@
    ]
   },
   {
+   "word": "break with",
+   "pos": "phrasal v.",
+   "phonetic": "/breɪk wɪð/",
+   "meaning_zh": "与……决裂、背离（传统、政党、惯例）；文中 break with the parties 指报纸不再依附政党",
+   "count": 1,
+   "dates": [
+    "2026-12-03"
+   ]
+  },
+  {
    "word": "bring ... to heel",
    "pos": "phr.",
    "phonetic": "/hiːl/",
@@ -942,6 +973,16 @@
    ]
   },
   {
+   "word": "cite",
+   "pos": "v.",
+   "phonetic": "/saɪt/",
+   "meaning_zh": "（以某事）作为理由、援引；cite A as B 或 cite sth 表示“给出的理由是……”",
+   "count": 1,
+   "dates": [
+    "2026-12-03"
+   ]
+  },
+  {
    "word": "co-opt",
    "pos": "v.",
    "phonetic": "/kəʊˈɒpt/",
@@ -969,6 +1010,16 @@
    "count": 1,
    "dates": [
     "2026-11-16"
+   ]
+  },
+  {
+   "word": "come to do sth",
+   "pos": "phrase",
+   "phonetic": "/kʌm tə duː/",
+   "meaning_zh": "逐渐、慢慢地（变成某种状态或开始做某事），强调一个演变过程，外刊中极常见",
+   "count": 1,
+   "dates": [
+    "2026-12-03"
    ]
   },
   {
@@ -1212,6 +1263,16 @@
    ]
   },
   {
+   "word": "discourage sb from doing sth",
+   "pos": "phrase",
+   "phonetic": "/dɪsˈkɜːrɪdʒ/",
+   "meaning_zh": "不鼓励、劝阻某人做某事（与 ban sb from doing 构成程度上的对照）",
+   "count": 1,
+   "dates": [
+    "2026-12-03"
+   ]
+  },
+  {
    "word": "disenfranchise",
    "pos": "v.",
    "phonetic": "/ˌdɪsɪnˈfræntʃaɪz/",
@@ -1382,16 +1443,6 @@
    ]
   },
   {
-   "word": "endorse",
-   "pos": "v.",
-   "phonetic": "/ɪnˈdɔːrs/",
-   "meaning_zh": "公开支持、背书",
-   "count": 1,
-   "dates": [
-    "2026-11-25"
-   ]
-  },
-  {
    "word": "engineer",
    "pos": "v.",
    "phonetic": "/ˌendʒɪˈnɪə(r)/",
@@ -1419,6 +1470,16 @@
    "count": 1,
    "dates": [
     "2026-10-31"
+   ]
+  },
+  {
+   "word": "erode",
+   "pos": "v.",
+   "phonetic": "/ɪˈroʊd/",
+   "meaning_zh": "（逐渐地）侵蚀、削弱（信任、信心、权力、优势等抽象事物）",
+   "count": 1,
+   "dates": [
+    "2026-12-03"
    ]
   },
   {
@@ -2912,6 +2973,16 @@
    ]
   },
   {
+   "word": "point to",
+   "pos": "phrasal v.",
+   "phonetic": "/pɔɪnt tuː/",
+   "meaning_zh": "（证据、研究、数据）表明、指向某个原因或结论",
+   "count": 1,
+   "dates": [
+    "2026-12-03"
+   ]
+  },
+  {
    "word": "poised",
    "pos": "adj.",
    "phonetic": "/pɔɪzd/",
@@ -2979,6 +3050,16 @@
    "count": 1,
    "dates": [
     "2026-10-22"
+   ]
+  },
+  {
+   "word": "precipitously",
+   "pos": "adv.",
+   "phonetic": "/prɪˈsɪpɪtəsli/",
+   "meaning_zh": "急剧地、陡然地下滑（常与 decline / fall / drop 搭配，比 quickly 更书面、更有画面感）",
+   "count": 1,
+   "dates": [
+    "2026-12-03"
    ]
   },
   {
@@ -3879,6 +3960,16 @@
    "count": 1,
    "dates": [
     "2026-11-04"
+   ]
+  },
+  {
+   "word": "sway",
+   "pos": "v.",
+   "phonetic": "/sweɪ/",
+   "meaning_zh": "影响、左右（某人的意见或决定），常搭配 voters / opinions / public opinion",
+   "count": 1,
+   "dates": [
+    "2026-12-03"
    ]
   },
   {
