@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:09:05",
- "count": 448,
+ "updated": "2026-12-03T21:10:03",
+ "count": 457,
  "vocab": [
   {
    "word": "amid",
@@ -44,6 +44,17 @@
    "dates": [
     "2026-10-29",
     "2026-11-06"
+   ]
+  },
+  {
+   "word": "bolster",
+   "pos": "v.",
+   "phonetic": "/ˈbəʊlstə(r)/",
+   "meaning_zh": "提振，支撑",
+   "count": 2,
+   "dates": [
+    "2026-11-24",
+    "2026-12-04"
    ]
   },
   {
@@ -473,6 +484,16 @@
    ]
   },
   {
+   "word": "at the expense of",
+   "pos": "phr.",
+   "phonetic": "/ət ði ɪkˈspens əv/",
+   "meaning_zh": "以…为代价；损害…的利益",
+   "count": 1,
+   "dates": [
+    "2026-12-04"
+   ]
+  },
+  {
    "word": "at the forefront of",
    "pos": "prep. phr.",
    "phonetic": "/ˈfɔːfrʌnt/",
@@ -730,16 +751,6 @@
    "count": 1,
    "dates": [
     "2026-10-22"
-   ]
-  },
-  {
-   "word": "bolster",
-   "pos": "v.",
-   "phonetic": "/ˈbəʊlstə(r)/",
-   "meaning_zh": "提振，支撑",
-   "count": 1,
-   "dates": [
-    "2026-11-24"
    ]
   },
   {
@@ -1080,6 +1091,26 @@
    "count": 1,
    "dates": [
     "2026-11-17"
+   ]
+  },
+  {
+   "word": "consequential",
+   "pos": "adj.",
+   "phonetic": "/ˌkɒnsɪˈkwenʃl/",
+   "meaning_zh": "重大的；有深远影响的",
+   "count": 1,
+   "dates": [
+    "2026-12-04"
+   ]
+  },
+  {
+   "word": "contentious",
+   "pos": "adj.",
+   "phonetic": "/kənˈtenʃəs/",
+   "meaning_zh": "有争议的；引发争论的",
+   "count": 1,
+   "dates": [
+    "2026-12-04"
    ]
   },
   {
@@ -1823,6 +1854,16 @@
    ]
   },
   {
+   "word": "gerrymandering",
+   "pos": "n.",
+   "phonetic": "/ˈdʒerimændərɪŋ/",
+   "meaning_zh": "（为党派利益）不公正地划分选区；杰利蝾螈式操弄选区",
+   "count": 1,
+   "dates": [
+    "2026-12-04"
+   ]
+  },
+  {
    "word": "get a read on",
    "pos": "phr.",
    "phonetic": "/ɡet ə riːd ɒn/",
@@ -2090,6 +2131,16 @@
    "count": 1,
    "dates": [
     "2026-10-29"
+   ]
+  },
+  {
+   "word": "hold sb/sth to account",
+   "pos": "phr.",
+   "phonetic": "/həʊld tə əˈkaʊnt/",
+   "meaning_zh": "追究…的责任；对…进行问责",
+   "count": 1,
+   "dates": [
+    "2026-12-04"
    ]
   },
   {
@@ -2770,6 +2821,16 @@
    "count": 1,
    "dates": [
     "2026-11-13"
+   ]
+  },
+  {
+   "word": "overhaul",
+   "pos": "n.",
+   "phonetic": "/ˈəʊvəhɔːl/",
+   "meaning_zh": "（制度、体系的）全面改革，大修",
+   "count": 1,
+   "dates": [
+    "2026-12-04"
    ]
   },
   {
@@ -3583,6 +3644,16 @@
    ]
   },
   {
+   "word": "set in motion",
+   "pos": "phr.",
+   "phonetic": "/set ɪn ˈməʊʃn/",
+   "meaning_zh": "启动；使…开始运转",
+   "count": 1,
+   "dates": [
+    "2026-12-04"
+   ]
+  },
+  {
    "word": "sexual advances",
    "pos": "n. phr.",
    "phonetic": "/ˈsekʃuəl ədˈvɑːnsɪz/",
@@ -4083,6 +4154,16 @@
    ]
   },
   {
+   "word": "tilt the playing field in favor of",
+   "pos": "phr.",
+   "phonetic": "/tɪlt ðə ˈpleɪɪŋ fiːld ɪn ˈfeɪvər əv/",
+   "meaning_zh": "使竞争环境向…倾斜；让…占据不公平优势",
+   "count": 1,
+   "dates": [
+    "2026-12-04"
+   ]
+  },
+  {
    "word": "tit-for-tat",
    "pos": "adj.",
    "phonetic": "/ˌtɪt fə ˈtæt/",
@@ -4110,6 +4191,16 @@
    "count": 1,
    "dates": [
     "2026-11-14"
+   ]
+  },
+  {
+   "word": "track record",
+   "pos": "n.",
+   "phonetic": "/træk ˈrekɔːd/",
+   "meaning_zh": "过往记录；以往的成绩表现",
+   "count": 1,
+   "dates": [
+    "2026-12-04"
    ]
   },
   {

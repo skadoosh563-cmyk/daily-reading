@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-02T17:09:05",
- "count": 46,
+ "updated": "2026-12-03T21:10:03",
+ "count": 47,
  "items": [
+  {
+   "id": "india-s-parliament-expansion-draws-scrut",
+   "date": "2026-12-04",
+   "title_zh": "印度议会扩容引发“不公正划区”质疑，莫迪从中获益",
+   "summary": "印度议会通过了一项数十年来最具分量的选举制度改革：下议院席位将从543席扩至最多850席，其中三分之一保留给女性，同时为2029年大选前的选区重划铺路。表面看这是提升女性代表性和议员代表性的进步举措，但文章揭示了背后的政治算术：席位按人口统一增加50%，人口增长更快的北方邦将大幅获益，而人口控制更成功的南方各邦相对失势。再叠加以往在阿萨姆和克什米尔划界中出现的争议操作，反对党担心莫迪领导的印人党会借机“杰利蝾螈”式操纵选举版图。与此同时，反对党阵营的分裂让莫迪得以把改革包装成女性赋权，并顺势拉拢部分反对党。本文适合用来学习政治报道常见词汇（overhaul, gerrymandering, delimitation）与复杂长句的拆解。",
+   "vocab": [
+    {
+     "word": "set in motion",
+     "pos": "phr.",
+     "phonetic": "/set ɪn ˈməʊʃn/",
+     "meaning_zh": "启动；使…开始运转",
+     "example_en": "Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades.",
+     "example_zh": "总理纳伦德拉·莫迪启动了几十年来印度最具深远影响的选举制度改革之一。"
+    },
+    {
+     "word": "consequential",
+     "pos": "adj.",
+     "phonetic": "/ˌkɒnsɪˈkwenʃl/",
+     "meaning_zh": "重大的；有深远影响的",
+     "example_en": "Modi has set in motion one of India's most consequential electoral overhauls in decades.",
+     "example_zh": "莫迪启动了几十年来印度最具深远影响的选举制度改革之一。"
+    },
+    {
+     "word": "overhaul",
+     "pos": "n.",
+     "phonetic": "/ˈəʊvəhɔːl/",
+     "meaning_zh": "（制度、体系的）全面改革，大修",
+     "example_en": "The legislation, passed by both Houses of Parliament, would increase the strength of the directly elected lower house from 543 seats to as many as 850.",
+     "example_zh": "这项已获议会两院通过的立法，将把直选产生的下议院席位从543席增加到最多850席。"
+    },
+    {
+     "word": "bolster",
+     "pos": "v.",
+     "phonetic": "/ˈbəʊlstə(r)/",
+     "meaning_zh": "增强；提升（支持率、地位等）",
+     "example_en": "For Modi, it offers an opportunity to turn a landmark electoral reform into political capital by bolstering his Hindu nationalist Bharatiya Janata Party's appeal among women voters ahead of crucial state elections.",
+     "example_zh": "对莫迪而言，这提供了一个机会：在关键的邦选举之前，通过提升其印度教民族主义的印度人民党在女性选民中的吸引力，把这项里程碑式的选举改革转化为政治资本。"
+    },
+    {
+     "word": "gerrymandering",
+     "pos": "n.",
+     "phonetic": "/ˈdʒerimændərɪŋ/",
+     "meaning_zh": "（为党派利益）不公正地划分选区；杰利蝾螈式操弄选区",
+     "example_en": "Opposition's apprehensions of gerrymandering are not unfounded.",
+     "example_zh": "反对党对不公正划区的担忧并非没有根据。"
+    },
+    {
+     "word": "tilt the playing field in favor of",
+     "pos": "phr.",
+     "phonetic": "/tɪlt ðə ˈpleɪɪŋ fiːld ɪn ˈfeɪvər əv/",
+     "meaning_zh": "使竞争环境向…倾斜；让…占据不公平优势",
+     "example_en": "Opposition parties have warned that the process could tilt the playing field in favor of Modi's BJP.",
+     "example_zh": "反对党警告说，这一过程可能使竞争环境向莫迪领导的印人党倾斜。"
+    },
+    {
+     "word": "at the expense of",
+     "pos": "phr.",
+     "phonetic": "/ət ði ɪkˈspens əv/",
+     "meaning_zh": "以…为代价；损害…的利益",
+     "example_en": "They caution that expanding the Parliament could favor Modi's BJP and other well-resourced national parties at the expense of smaller and regional parties.",
+     "example_zh": "他们提醒说，议会扩充可能有利于莫迪的印人党和其他资源雄厚的全国性政党，而牺牲规模较小的政党和地方政党。"
+    },
+    {
+     "word": "hold sb/sth to account",
+     "pos": "phr.",
+     "phonetic": "/həʊld tə əˈkaʊnt/",
+     "meaning_zh": "追究…的责任；对…进行问责",
+     "example_en": "Sanjay Kumar said a larger Parliament could give more lawmakers a voice in holding the government to account.",
+     "example_zh": "桑贾伊·库马尔说，更大的议会可能让更多议员有发声问责政府的机会。"
+    },
+    {
+     "word": "contentious",
+     "pos": "adj.",
+     "phonetic": "/kənˈtenʃəs/",
+     "meaning_zh": "有争议的；引发争论的",
+     "example_en": "The issue is contentious because parliamentary expansion to accommodate more lawmakers is tied to delimitation.",
+     "example_zh": "这一问题之所以有争议，是因为为容纳更多议员而进行的议会扩充与“划界”挂钩。"
+    },
+    {
+     "word": "track record",
+     "pos": "n.",
+     "phonetic": "/træk ˈrekɔːd/",
+     "meaning_zh": "过往记录；以往的成绩表现",
+     "example_en": "Modi's party has already tried it on a smaller scale in the past, and its track record of implementing impartial supervision over major reforms is sketchy.",
+     "example_zh": "莫迪的政党过去已经在较小范围内试过这种做法，而它在重大改革中实施公正监督的过往记录并不令人放心。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 974,
+   "level": "C1"
+  },
   {
    "id": "money-not-journalistic-values-is-leading",
    "date": "2026-12-03",
