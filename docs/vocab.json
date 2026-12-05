@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T21:10:03",
- "count": 457,
+ "updated": "2026-12-05T03:13:17",
+ "count": 467,
  "vocab": [
   {
    "word": "amid",
@@ -634,6 +634,16 @@
    ]
   },
   {
+   "word": "be up against",
+   "pos": "phr.",
+   "phonetic": "/bi ʌp əˈɡenst/",
+   "meaning_zh": "面对、对抗（强大的对手或困难）",
+   "count": 1,
+   "dates": [
+    "2026-12-05"
+   ]
+  },
+  {
    "word": "be wired to do sth",
    "pos": "v. phr.",
    "phonetic": "/bi ˈwaɪəd tə duː/",
@@ -771,6 +781,16 @@
    "count": 1,
    "dates": [
     "2026-11-16"
+   ]
+  },
+  {
+   "word": "break even",
+   "pos": "phr.",
+   "phonetic": "/breɪk ˈiːvn/",
+   "meaning_zh": "不赚不亏、收支相抵",
+   "count": 1,
+   "dates": [
+    "2026-12-05"
    ]
   },
   {
@@ -1191,6 +1211,16 @@
    "count": 1,
    "dates": [
     "2026-11-24"
+   ]
+  },
+  {
+   "word": "curate",
+   "pos": "v.",
+   "phonetic": "/ˈkjʊreɪt/",
+   "meaning_zh": "（为读者/观众）精心挑选、策划内容",
+   "count": 1,
+   "dates": [
+    "2026-12-05"
    ]
   },
   {
@@ -1684,6 +1714,16 @@
    ]
   },
   {
+   "word": "file",
+   "pos": "v.",
+   "phonetic": "/faɪl/",
+   "meaning_zh": "（正式）提交、提出（申请、诉状、投诉等）",
+   "count": 1,
+   "dates": [
+    "2026-12-05"
+   ]
+  },
+  {
    "word": "flag",
    "pos": "v.",
    "phonetic": "/flæɡ/",
@@ -1991,6 +2031,16 @@
    "count": 1,
    "dates": [
     "2026-10-24"
+   ]
+  },
+  {
+   "word": "hand over",
+   "pos": "phr. v.",
+   "phonetic": "/hænd ˈoʊvər/",
+   "meaning_zh": "移交、交出（权力、文件、物品）",
+   "count": 1,
+   "dates": [
+    "2026-12-05"
    ]
   },
   {
@@ -2331,6 +2381,16 @@
    "count": 1,
    "dates": [
     "2026-11-16"
+   ]
+  },
+  {
+   "word": "jump on the bandwagon",
+   "pos": "idiom",
+   "phonetic": "/dʒʌmp ɑːn ðə ˈbændwæɡən/",
+   "meaning_zh": "跟风、随大流（赶上一股热潮）",
+   "count": 1,
+   "dates": [
+    "2026-12-05"
    ]
   },
   {
@@ -2794,6 +2854,16 @@
    ]
   },
   {
+   "word": "ordinance",
+   "pos": "n.",
+   "phonetic": "/ˈɔːrdɪnəns/",
+   "meaning_zh": "（地方）条例、法规",
+   "count": 1,
+   "dates": [
+    "2026-12-05"
+   ]
+  },
+  {
    "word": "oust",
    "pos": "v.",
    "phonetic": "/aʊst/",
@@ -3054,6 +3124,16 @@
    ]
   },
   {
+   "word": "poised for",
+   "pos": "adj. phr.",
+   "phonetic": "/pɔɪzd fɔːr/",
+   "meaning_zh": "即将迎来、准备好（发生某事）",
+   "count": 1,
+   "dates": [
+    "2026-12-05"
+   ]
+  },
+  {
    "word": "poke fun at",
    "pos": "phrase",
    "phonetic": "/pəʊk fʌn æt/",
@@ -3201,6 +3281,16 @@
    "count": 1,
    "dates": [
     "2026-10-23"
+   ]
+  },
+  {
+   "word": "pronounced",
+   "pos": "adj.",
+   "phonetic": "/prəˈnaʊnst/",
+   "meaning_zh": "明显的、显著的（问题、特征、效果）",
+   "count": 1,
+   "dates": [
+    "2026-12-05"
    ]
   },
   {
@@ -3911,6 +4001,16 @@
    "count": 1,
    "dates": [
     "2026-11-11"
+   ]
+  },
+  {
+   "word": "step up",
+   "pos": "phr. v.",
+   "phonetic": "/step ʌp/",
+   "meaning_zh": "挺身而出、担起责任",
+   "count": 1,
+   "dates": [
+    "2026-12-05"
    ]
   },
   {

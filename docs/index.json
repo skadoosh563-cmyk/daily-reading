@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-03T21:10:03",
- "count": 47,
+ "updated": "2026-12-05T03:13:17",
+ "count": 48,
  "items": [
+  {
+   "id": "how-confidence-hurts-you-in-sports-betti",
+   "date": "2026-12-05",
+   "title_zh": "自信如何害了你（在体育博彩中）",
+   "summary": "这是 NPR《The Indicator / Planet Money》的一期新闻简报。主打深度阅读讲了一项针对444名体育博彩常客的实地实验：平均每人每下注1美元亏7.5美分，但超过三分之一的人以为自己是在赚钱；其中“串关”（parlay）玩家最自信——平均每美元亏21美分，比自己预期多亏18美分。文章指出，体育博彩让人产生“这是一项技术活”的错觉，而对手其实是靠算法设定赔率的科技公司。其余板块还谈到AI破解加密、私募股权进军律所、加拿大前副总理谈“美国是不靠谱男友”，以及制作人玩《GTA VI》的感想。",
+   "vocab": [
+    {
+     "word": "curate",
+     "pos": "v.",
+     "phonetic": "/ˈkjʊreɪt/",
+     "meaning_zh": "（为读者/观众）精心挑选、策划内容",
+     "example_en": "Once a week, we curate our favorite stories and insights on business, finance, economics and why they matter.",
+     "example_zh": "每周我们精选自己最喜欢的商业、金融、经济类报道与洞见，以及它们为何重要。"
+    },
+    {
+     "word": "file",
+     "pos": "v.",
+     "phonetic": "/faɪl/",
+     "meaning_zh": "（正式）提交、提出（申请、诉状、投诉等）",
+     "example_en": "An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot transcripts.",
+     "example_zh": "一位颇有闯劲的记者史蒂文·谢向多个地方政府提交了150多份公共记录申请，要求获得它们的聊天机器人对话记录。"
+    },
+    {
+     "word": "hand over",
+     "pos": "phr. v.",
+     "phonetic": "/hænd ˈoʊvər/",
+     "meaning_zh": "移交、交出（权力、文件、物品）",
+     "example_en": "Kingsland, Georgia's city manager Lee Spell handed over an export of his ChatGPT history covering three years of labor.",
+     "example_zh": "佐治亚州金斯兰市的城市经理李·斯佩尔交出了一份涵盖他三年工作内容的 ChatGPT 聊天记录导出文件。"
+    },
+    {
+     "word": "ordinance",
+     "pos": "n.",
+     "phonetic": "/ˈɔːrdɪnəns/",
+     "meaning_zh": "（地方）条例、法规",
+     "example_en": "He used the chatbot to help draft ordinances around data centers, tiny homes, and the city's actual anti-discrimination policy.",
+     "example_zh": "他用这个聊天机器人协助起草了有关数据中心、微型住宅以及该市真正的反歧视政策的条例。"
+    },
+    {
+     "word": "break even",
+     "pos": "phr.",
+     "phonetic": "/breɪk ˈiːvn/",
+     "meaning_zh": "不赚不亏、收支相抵",
+     "example_en": "On average, sports bettors assume they're breaking even.",
+     "example_zh": "平均来看，体育博彩玩家以为自己是不赚不赔的。"
+    },
+    {
+     "word": "pronounced",
+     "pos": "adj.",
+     "phonetic": "/prəˈnaʊnst/",
+     "meaning_zh": "明显的、显著的（问题、特征、效果）",
+     "example_en": "Turns out, this 'confidence' problem is most pronounced in one particular kind of bet.",
+     "example_zh": "结果发现，这个“自信”问题在某一种特定的玩法上表现得最明显。"
+    },
+    {
+     "word": "be up against",
+     "pos": "phr.",
+     "phonetic": "/bi ʌp əˈɡenst/",
+     "meaning_zh": "面对、对抗（强大的对手或困难）",
+     "example_en": "Matthew says, it's important to remember WHO you are up against when sports betting.",
+     "example_zh": "马修说，下注时记住自己面对的是谁，这一点很重要。"
+    },
+    {
+     "word": "poised for",
+     "pos": "adj. phr.",
+     "phonetic": "/pɔɪzd fɔːr/",
+     "meaning_zh": "即将迎来、准备好（发生某事）",
+     "example_en": "U.S. poised for historic population decline",
+     "example_zh": "美国即将迎来历史性的人口下降"
+    },
+    {
+     "word": "jump on the bandwagon",
+     "pos": "idiom",
+     "phonetic": "/dʒʌmp ɑːn ðə ˈbændwæɡən/",
+     "meaning_zh": "跟风、随大流（赶上一股热潮）",
+     "example_en": "However, I was really excited to jump on the bandwagon for this one just to be a part of what seems like this biggest monocultural moment we've had in quite some time.",
+     "example_zh": "不过，这次我特别兴奋地跟着大家一起玩，就是为了参与到这个似乎是近来规模最大的一次全民文化时刻中。"
+    },
+    {
+     "word": "step up",
+     "pos": "phr. v.",
+     "phonetic": "/step ʌp/",
+     "meaning_zh": "挺身而出、担起责任",
+     "example_en": "If the U.S. stepped up and just said, 'You know what? Actually, that deal [USMCA] Donald Trump negotiated turns out to be a good deal.'",
+     "example_zh": "如果美国站出来说一句：“你知道吗？其实特朗普谈成的那个协议（USMCA）确实是个好协议。”"
+    }
+   ],
+   "source": "NPR · Business",
+   "word_count": 1311,
+   "level": "B2"
+  },
   {
    "id": "india-s-parliament-expansion-draws-scrut",
    "date": "2026-12-04",
