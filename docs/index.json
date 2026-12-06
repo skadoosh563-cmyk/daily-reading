@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-05T03:13:17",
- "count": 48,
+ "updated": "2026-12-06T02:45:40",
+ "count": 49,
  "items": [
+  {
+   "id": "ukraine-recent-attacks-by-russia-could-a",
+   "date": "2026-12-06",
+   "title_zh": "乌克兰：欧盟称俄罗斯近期的袭击可能构成战争罪行",
+   "summary": "这是德国之声（DW）关于俄乌战争的一篇滚动新闻汇总。核心信息有三条：欧盟外交事务负责人卡拉斯称，俄军近日对乌克兰居民区、购物中心和水电站等民用目标的密集打击可能构成战争罪行；英国军情六处负责人梅特雷韦利披露，俄军自2022年以来伤亡约160万人、死亡逾60万，并称俄罗斯“正在为战争摧毁自己的经济”；克里姆林宫则表示仍邀请欧洲官员赴莫斯科谈乌克兰问题，同时借一份来源存疑的英法领导人通话“记录”向欧洲施压。文章还写到扎波罗热圣诞树旁无人机袭击致儿童受伤、第聂伯河桥梁与水电站成为打击重点等细节。原文带有滚动新闻特有的短段落、标题体和大量转述引语，非常适合B2学习者练习“新闻英语压缩表达”和战争议题高频词汇。",
+   "vocab": [
+    {
+     "word": "amount to",
+     "pos": "v. phr.",
+     "phonetic": "/əˈmaʊnt tə/",
+     "meaning_zh": "（在法律或事实上）构成、等同于……",
+     "example_en": "Russia's recent strikes on Ukraine could amount to war crimes.",
+     "example_zh": "俄罗斯近期对乌克兰的打击可能构成战争罪行。"
+    },
+    {
+     "word": "condemn",
+     "pos": "v.",
+     "phonetic": "/kənˈdem/",
+     "meaning_zh": "公开谴责、强烈指责（外交新闻高频词）",
+     "example_en": "Zelenskyy condemns vile attack on Zaporizhzhia Christmas tree.",
+     "example_zh": "泽连斯基谴责针对扎波罗热圣诞树的卑劣袭击。"
+    },
+    {
+     "word": "vile",
+     "pos": "adj.",
+     "phonetic": "/vaɪl/",
+     "meaning_zh": "卑劣的、令人作呕的（比 bad 强烈得多，常用于谴责暴力行为）",
+     "example_en": "Zelenskyy condemned what he called a deliberate, vile, brutal, utterly cynical Russian strike.",
+     "example_zh": "泽连斯基谴责了他所称的“蓄意、卑劣、残暴、极其冷血的”俄罗斯打击。"
+    },
+    {
+     "word": "in reference to",
+     "pos": "phrase",
+     "phonetic": "/ɪn ˈrefrəns tə/",
+     "meaning_zh": "关于、针对（某人的言论/某事）而言",
+     "example_en": "While some people call Russians friends, they are aiming their weapons at children, he said in reference to comments made by US President Donald Trump last month.",
+     "example_zh": "“当一些人把俄罗斯人称为朋友时，他们却把武器对准了儿童，”他说，这番话是针对美国总统唐纳德·特朗普上月的言论。"
+    },
+    {
+     "word": "harness",
+     "pos": "v.",
+     "phonetic": "/ˈhɑːnɪs/",
+     "meaning_zh": "利用、驾驭（水、风、太阳能等自然力）",
+     "example_en": "the Karviv hydroelectric power station, one of several vast dams harnessing the power of the Dnipro.",
+     "example_zh": "卡尼夫水电站——利用第聂伯河水力的几座巨型大坝之一。"
+    },
+    {
+     "word": "vulnerable",
+     "pos": "adj.",
+     "phonetic": "/ˈvʌlnərəbl/",
+     "meaning_zh": "脆弱的、易受攻击的（常搭配 vulnerable to sth）",
+     "example_en": "Ukraine is at this time particularly vulnerable to ballistic missiles because it's short of defensive missiles.",
+     "example_zh": "乌克兰目前特别容易受到弹道导弹的攻击，因为其防御导弹短缺。"
+    },
+    {
+     "word": "on the table",
+     "pos": "phrase",
+     "phonetic": "/ɒn ðə ˈteɪbl/",
+     "meaning_zh": "（提议、方案）仍然有效、仍可谈",
+     "example_en": "Russia says its offer to Europeans to travel to Moscow still on the table.",
+     "example_zh": "俄罗斯称其邀请欧洲人前往莫斯科的提议仍然有效。"
+    },
+    {
+     "word": "pretext",
+     "pos": "n.",
+     "phonetic": "/ˈpriːtekst/",
+     "meaning_zh": "借口、托词（尤指为不当行为找的幌子）",
+     "example_en": "Analysts asked whether Russia was considering using it as a pretext to justify a future action either domestically or abroad.",
+     "example_zh": "分析人士质疑，俄罗斯是否在考虑把它当作借口，为将来在国内或国外的某种行动辩护。"
+    },
+    {
+     "word": "amplify",
+     "pos": "v.",
+     "phonetic": "/ˈæmplɪfaɪ/",
+     "meaning_zh": "放大、大肆传播（信息、声音）；此处指媒体刻意扩散",
+     "example_en": "Western analysts have raised questions regarding why Russia was amplifying the alleged transcript.",
+     "example_zh": "西方分析人士质疑，俄罗斯为何要大肆传播这份所谓的通话记录。"
+    },
+    {
+     "word": "ballooning",
+     "pos": "adj.",
+     "phonetic": "/bəˈluːnɪŋ/",
+     "meaning_zh": "不断膨胀的、迅速扩大的（多修饰赤字、债务、成本）",
+     "example_en": "Costs are being felt across Russia: nationwide fuel shortages, a ballooning budget deficit, a sovereign wealth fund bled dry.",
+     "example_zh": "整个俄罗斯都能感受到代价：全国性燃料短缺、不断膨胀的预算赤字、被榨干的主权财富基金。"
+    }
+   ],
+   "source": "DW · Top Stories",
+   "word_count": 1189,
+   "level": "B2"
+  },
   {
    "id": "how-confidence-hurts-you-in-sports-betti",
    "date": "2026-12-05",

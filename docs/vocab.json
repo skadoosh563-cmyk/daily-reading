@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T03:13:17",
- "count": 467,
+ "updated": "2026-12-06T02:45:40",
+ "count": 477,
  "vocab": [
   {
    "word": "amid",
@@ -424,6 +424,26 @@
    ]
   },
   {
+   "word": "amount to",
+   "pos": "v. phr.",
+   "phonetic": "/əˈmaʊnt tə/",
+   "meaning_zh": "（在法律或事实上）构成、等同于……",
+   "count": 1,
+   "dates": [
+    "2026-12-06"
+   ]
+  },
+  {
+   "word": "amplify",
+   "pos": "v.",
+   "phonetic": "/ˈæmplɪfaɪ/",
+   "meaning_zh": "放大、大肆传播（信息、声音）；此处指媒体刻意扩散",
+   "count": 1,
+   "dates": [
+    "2026-12-06"
+   ]
+  },
+  {
    "word": "angle for",
    "pos": "phrase",
    "phonetic": "/ˈæŋɡl fɔː(r)/",
@@ -541,6 +561,16 @@
    "count": 1,
    "dates": [
     "2026-11-12"
+   ]
+  },
+  {
+   "word": "ballooning",
+   "pos": "adj.",
+   "phonetic": "/bəˈluːnɪŋ/",
+   "meaning_zh": "不断膨胀的、迅速扩大的（多修饰赤字、债务、成本）",
+   "count": 1,
+   "dates": [
+    "2026-12-06"
    ]
   },
   {
@@ -1081,6 +1111,16 @@
    "count": 1,
    "dates": [
     "2026-11-22"
+   ]
+  },
+  {
+   "word": "condemn",
+   "pos": "v.",
+   "phonetic": "/kənˈdem/",
+   "meaning_zh": "公开谴责、强烈指责（外交新闻高频词）",
+   "count": 1,
+   "dates": [
+    "2026-12-06"
    ]
   },
   {
@@ -2084,6 +2124,16 @@
    ]
   },
   {
+   "word": "harness",
+   "pos": "v.",
+   "phonetic": "/ˈhɑːnɪs/",
+   "meaning_zh": "利用、驾驭（水、风、太阳能等自然力）",
+   "count": 1,
+   "dates": [
+    "2026-12-06"
+   ]
+  },
+  {
    "word": "hazard",
    "pos": "n.",
    "phonetic": "/ˈhæzəd/",
@@ -2271,6 +2321,16 @@
    "count": 1,
    "dates": [
     "2026-11-27"
+   ]
+  },
+  {
+   "word": "in reference to",
+   "pos": "phrase",
+   "phonetic": "/ɪn ˈrefrəns tə/",
+   "meaning_zh": "关于、针对（某人的言论/某事）而言",
+   "count": 1,
+   "dates": [
+    "2026-12-06"
    ]
   },
   {
@@ -2814,6 +2874,16 @@
    ]
   },
   {
+   "word": "on the table",
+   "pos": "phrase",
+   "phonetic": "/ɒn ðə ˈteɪbl/",
+   "meaning_zh": "（提议、方案）仍然有效、仍可谈",
+   "count": 1,
+   "dates": [
+    "2026-12-06"
+   ]
+  },
+  {
    "word": "one-off charge",
    "pos": "n. phr.",
    "phonetic": "/ˌwʌn ˈɒf tʃɑːdʒ/",
@@ -3221,6 +3291,16 @@
    "count": 1,
    "dates": [
     "2026-10-26"
+   ]
+  },
+  {
+   "word": "pretext",
+   "pos": "n.",
+   "phonetic": "/ˈpriːtekst/",
+   "meaning_zh": "借口、托词（尤指为不当行为找的幌子）",
+   "count": 1,
+   "dates": [
+    "2026-12-06"
    ]
   },
   {
@@ -4544,6 +4624,16 @@
    ]
   },
   {
+   "word": "vile",
+   "pos": "adj.",
+   "phonetic": "/vaɪl/",
+   "meaning_zh": "卑劣的、令人作呕的（比 bad 强烈得多，常用于谴责暴力行为）",
+   "count": 1,
+   "dates": [
+    "2026-12-06"
+   ]
+  },
+  {
    "word": "violate",
    "pos": "v.",
    "phonetic": "/ˈvaɪəleɪt/",
@@ -4581,6 +4671,16 @@
    "count": 1,
    "dates": [
     "2026-11-10"
+   ]
+  },
+  {
+   "word": "vulnerable",
+   "pos": "adj.",
+   "phonetic": "/ˈvʌlnərəbl/",
+   "meaning_zh": "脆弱的、易受攻击的（常搭配 vulnerable to sth）",
+   "count": 1,
+   "dates": [
+    "2026-12-06"
    ]
   },
   {
