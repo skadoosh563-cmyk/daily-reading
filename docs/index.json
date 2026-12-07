@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-06T02:45:40",
- "count": 49,
+ "updated": "2026-12-07T02:52:02",
+ "count": 50,
  "items": [
+  {
+   "id": "it-s-called-23-5-and-it-marks-a-big-chan",
+   "date": "2026-12-07",
+   "title_zh": "它叫“23/5”——它标志着美国股市的一大变革",
+   "summary": "美国股市即将推出“23/5”交易机制：从周日晚上到周五晚上，投资者几乎可以全天候买卖股票，24小时里只休息一小时。推动者是纳斯达克、纽交所等交易所，它们一方面要应对加密货币和预测市场的全天候竞争，一方面想抓住亚洲投资者的白天时段。但华尔街并不买账：多数交易员反对隔夜交易，机构也不愿为此安排人手。文章还提醒，盘后时段人少、流动性差，股价更容易剧烈波动，散户尤其容易吃亏。",
+   "vocab": [
+    {
+     "word": "kick off",
+     "pos": "v. phr.",
+     "phonetic": "/ˌkɪk ˈɒf/",
+     "meaning_zh": "开始，启动（口语常用，多用于活动、项目、赛事）",
+     "example_en": "It's called \"23/5\" and it will kick off on Sunday evening, marking a sea change for the U.S. stock markets.",
+     "example_zh": "它被称为“23/5”，将于周日晚上启动，标志着美国股市的重大变革。"
+    },
+    {
+     "word": "a sea change",
+     "pos": "n. phr.",
+     "phonetic": "/ˈsiː tʃeɪndʒ/",
+     "meaning_zh": "巨变，根本性的转变（外刊高频，比 big change 更正式、更有画面感）",
+     "example_en": "It's called \"23/5\" and it will kick off on Sunday evening, marking a sea change for the U.S. stock markets.",
+     "example_zh": "它被称为“23/5”，将于周日晚上启动，标志着美国股市的重大变革。"
+    },
+    {
+     "word": "marked",
+     "pos": "adj.",
+     "phonetic": "/mɑːkt/",
+     "meaning_zh": "显著的，明显的（常与 contrast、increase、difference 搭配）",
+     "example_en": "It's a marked contrast with the current set-up with regular stock trading taking place from 9:30 a.m. to 4 p.m. ET.",
+     "example_zh": "这与现行安排形成鲜明对比：常规股票交易在美东时间上午9:30至下午4点进行。"
+    },
+    {
+     "word": "in part",
+     "pos": "adv. phr.",
+     "phonetic": "/ɪn ˈpɑːt/",
+     "meaning_zh": "部分地，在一定程度上（= partly；文中另有 in large part 表示“在很大程度上”）",
+     "example_en": "These exchanges are, in part, responding to the emergence of crypto and prediction markets.",
+     "example_zh": "这些交易所在一定程度上是在回应加密市场和预测市场的出现。"
+    },
+    {
+     "word": "if so inclined",
+     "pos": "phr.",
+     "phonetic": "/ɪf səʊ ɪnˈklaɪnd/",
+     "meaning_zh": "如果愿意的话，如果有此兴致（书面、略带调侃的委婉说法）",
+     "example_en": "People can, for example, trade in bitcoin or make a prediction on who will be named Time's person of the year at 2 a.m. on a Sunday if so inclined.",
+     "example_zh": "比如，只要有此兴致，人们可以在周日凌晨两点交易比特币，或预测谁会当选《时代》周刊年度人物。"
+    },
+    {
+     "word": "correspond with",
+     "pos": "v. phr.",
+     "phonetic": "/ˌkɒrəˈspɒnd wɪð/",
+     "meaning_zh": "与……相对应，与……大致相符（时间、位置上的对应）",
+     "example_en": "Those investors would be able to trade U.S. stocks during overnight hours, which roughly corresponds with daytime hours in Asia.",
+     "example_zh": "这些投资者将能在隔夜时段交易美国股票，而隔夜时段大致对应亚洲的白天时间。"
+    },
+    {
+     "word": "intact",
+     "pos": "adj.",
+     "phonetic": "/ɪnˈtækt/",
+     "meaning_zh": "完好无损的，原样不变的（remain intact 是固定搭配）",
+     "example_en": "Most analysts and investors expect trading will still be primarily concentrated during the regular trading hours, which will remain intact as we know it with the same open and closing times.",
+     "example_zh": "多数分析师和投资者预计，交易仍将主要集中在常规交易时段，而这一时段将保持我们熟悉的样子，开市和收市时间不变。"
+    },
+    {
+     "word": "far from",
+     "pos": "phr.",
+     "phonetic": "/fɑːr frəm/",
+     "meaning_zh": "远非，远不是（后接形容词或名词，语气比 not 更强）",
+     "example_en": "That's in large part because extending trading to overnight hours is far from popular in Wall Street.",
+     "example_zh": "这在很大程度上是因为把交易延长到隔夜时段在华尔街远不受欢迎。"
+    },
+    {
+     "word": "be opposed to",
+     "pos": "v. phr.",
+     "phonetic": "/bi əˈpəʊzd tuː/",
+     "meaning_zh": "反对……（to 是介词，后接名词或动名词）",
+     "example_en": "More than three-quarters of traders who are involved in buying stocks are opposed to the idea of having markets continue to trade overnight.",
+     "example_zh": "超过四分之三参与股票买入的交易员反对让市场隔夜继续交易的想法。"
+    },
+    {
+     "word": "vulnerable to",
+     "pos": "adj. phr.",
+     "phonetic": "/ˈvʌlnərəbl tuː/",
+     "meaning_zh": "易受……伤害的，容易在……上吃亏的（to 为介词）",
+     "example_en": "Individual investors could be vulnerable to being on the losing side of a trade against professional investors armed with better data and information.",
+     "example_zh": "个人投资者在与掌握更好数据和信息的专业投资者对赌时，可能容易处于亏损的一方。"
+    }
+   ],
+   "source": "NPR · Business",
+   "word_count": 782,
+   "level": "B2"
+  },
   {
    "id": "ukraine-recent-attacks-by-russia-could-a",
    "date": "2026-12-06",

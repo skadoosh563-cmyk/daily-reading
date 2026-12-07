@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T02:45:40",
- "count": 477,
+ "updated": "2026-12-07T02:52:02",
+ "count": 486,
  "vocab": [
   {
    "word": "amid",
@@ -124,6 +124,17 @@
    ]
   },
   {
+   "word": "kick off",
+   "pos": "phrasal v.",
+   "phonetic": "/kɪk ɒf/",
+   "meaning_zh": "把……踢出（名单、指数、比赛）",
+   "count": 2,
+   "dates": [
+    "2026-11-30",
+    "2026-12-07"
+   ]
+  },
+  {
    "word": "landslide",
    "pos": "n.",
    "phonetic": "/ˈlændslaɪd/",
@@ -241,6 +252,16 @@
    "count": 1,
    "dates": [
     "2026-10-13"
+   ]
+  },
+  {
+   "word": "a sea change",
+   "pos": "n. phr.",
+   "phonetic": "/ˈsiː tʃeɪndʒ/",
+   "meaning_zh": "巨变，根本性的转变（外刊高频，比 big change 更正式、更有画面感）",
+   "count": 1,
+   "dates": [
+    "2026-12-07"
    ]
   },
   {
@@ -621,6 +642,16 @@
    "count": 1,
    "dates": [
     "2026-11-27"
+   ]
+  },
+  {
+   "word": "be opposed to",
+   "pos": "v. phr.",
+   "phonetic": "/bi əˈpəʊzd tuː/",
+   "meaning_zh": "反对……（to 是介词，后接名词或动名词）",
+   "count": 1,
+   "dates": [
+    "2026-12-07"
    ]
   },
   {
@@ -1184,6 +1215,16 @@
    ]
   },
   {
+   "word": "correspond with",
+   "pos": "v. phr.",
+   "phonetic": "/ˌkɒrəˈspɒnd wɪð/",
+   "meaning_zh": "与……相对应，与……大致相符（时间、位置上的对应）",
+   "count": 1,
+   "dates": [
+    "2026-12-07"
+   ]
+  },
+  {
    "word": "cozy up to",
    "pos": "phr.v.",
    "phonetic": "/ˈkoʊzi ʌp tuː/",
@@ -1711,6 +1752,16 @@
    "count": 1,
    "dates": [
     "2026-10-31"
+   ]
+  },
+  {
+   "word": "far from",
+   "pos": "phr.",
+   "phonetic": "/fɑːr frəm/",
+   "meaning_zh": "远非，远不是（后接形容词或名词，语气比 not 更强）",
+   "count": 1,
+   "dates": [
+    "2026-12-07"
    ]
   },
   {
@@ -2284,6 +2335,16 @@
    ]
   },
   {
+   "word": "if so inclined",
+   "pos": "phr.",
+   "phonetic": "/ɪf səʊ ɪnˈklaɪnd/",
+   "meaning_zh": "如果愿意的话，如果有此兴致（书面、略带调侃的委婉说法）",
+   "count": 1,
+   "dates": [
+    "2026-12-07"
+   ]
+  },
+  {
    "word": "impasse",
    "pos": "n.",
    "phonetic": "/ˈɪmpæs/",
@@ -2311,6 +2372,16 @@
    "count": 1,
    "dates": [
     "2026-10-26"
+   ]
+  },
+  {
+   "word": "in part",
+   "pos": "adv. phr.",
+   "phonetic": "/ɪn ˈpɑːt/",
+   "meaning_zh": "部分地，在一定程度上（= partly；文中另有 in large part 表示“在很大程度上”）",
+   "count": 1,
+   "dates": [
+    "2026-12-07"
    ]
   },
   {
@@ -2394,6 +2465,16 @@
    ]
   },
   {
+   "word": "intact",
+   "pos": "adj.",
+   "phonetic": "/ɪnˈtækt/",
+   "meaning_zh": "完好无损的，原样不变的（remain intact 是固定搭配）",
+   "count": 1,
+   "dates": [
+    "2026-12-07"
+   ]
+  },
+  {
    "word": "intentional",
    "pos": "adj.",
    "phonetic": "/ɪnˈtenʃənl/",
@@ -2471,16 +2552,6 @@
    "count": 1,
    "dates": [
     "2026-11-27"
-   ]
-  },
-  {
-   "word": "kick off",
-   "pos": "phrasal v.",
-   "phonetic": "/kɪk ɒf/",
-   "meaning_zh": "把……踢出（名单、指数、比赛）",
-   "count": 1,
-   "dates": [
-    "2026-11-30"
    ]
   },
   {
@@ -2691,6 +2762,16 @@
    "count": 1,
    "dates": [
     "2026-11-10"
+   ]
+  },
+  {
+   "word": "marked",
+   "pos": "adj.",
+   "phonetic": "/mɑːkt/",
+   "meaning_zh": "显著的，明显的（常与 contrast、increase、difference 搭配）",
+   "count": 1,
+   "dates": [
+    "2026-12-07"
    ]
   },
   {
@@ -4681,6 +4762,16 @@
    "count": 1,
    "dates": [
     "2026-12-06"
+   ]
+  },
+  {
+   "word": "vulnerable to",
+   "pos": "adj. phr.",
+   "phonetic": "/ˈvʌlnərəbl tuː/",
+   "meaning_zh": "易受……伤害的，容易在……上吃亏的（to 为介词）",
+   "count": 1,
+   "dates": [
+    "2026-12-07"
    ]
   },
   {
