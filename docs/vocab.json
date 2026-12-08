@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T02:52:02",
- "count": 486,
+ "updated": "2026-12-08T07:18:47",
+ "count": 496,
  "vocab": [
   {
    "word": "amid",
@@ -1165,6 +1165,16 @@
    ]
   },
   {
+   "word": "conscription",
+   "pos": "n.",
+   "phonetic": "/kənˈskrɪpʃn/",
+   "meaning_zh": "征兵；征召入伍",
+   "count": 1,
+   "dates": [
+    "2026-12-08"
+   ]
+  },
+  {
    "word": "consensual",
    "pos": "adj.",
    "phonetic": "/kənˈsenʃuəl/",
@@ -1182,6 +1192,16 @@
    "count": 1,
    "dates": [
     "2026-11-17"
+   ]
+  },
+  {
+   "word": "consent verification",
+   "pos": "n. phrase",
+   "phonetic": "/kənˈsent ˌverɪfɪˈkeɪʃn/",
+   "meaning_zh": "同意核实；确认自愿",
+   "count": 1,
+   "dates": [
+    "2026-12-08"
    ]
   },
   {
@@ -1355,6 +1375,16 @@
    ]
   },
   {
+   "word": "deport",
+   "pos": "v.",
+   "phonetic": "/dɪˈpɔːrt/",
+   "meaning_zh": "驱逐出境；遣返",
+   "count": 1,
+   "dates": [
+    "2026-12-08"
+   ]
+  },
+  {
    "word": "derriere",
    "pos": "n.",
    "phonetic": "/ˌderiˈeə(r)/",
@@ -1402,6 +1432,16 @@
    "count": 1,
    "dates": [
     "2026-11-14"
+   ]
+  },
+  {
+   "word": "detention depot",
+   "pos": "n. phrase",
+   "phonetic": "/dɪˈtenʃn ˈdiːpoʊ/",
+   "meaning_zh": "拘留所；拘留中心",
+   "count": 1,
+   "dates": [
+    "2026-12-08"
    ]
   },
   {
@@ -1985,6 +2025,16 @@
    ]
   },
   {
+   "word": "genocide",
+   "pos": "n.",
+   "phonetic": "/ˈdʒenəsaɪd/",
+   "meaning_zh": "种族灭绝",
+   "count": 1,
+   "dates": [
+    "2026-12-08"
+   ]
+  },
+  {
    "word": "gerrymandering",
    "pos": "n.",
    "phonetic": "/ˈdʒerimændərɪŋ/",
@@ -2462,6 +2512,16 @@
    "count": 1,
    "dates": [
     "2026-10-27"
+   ]
+  },
+  {
+   "word": "instability",
+   "pos": "n.",
+   "phonetic": "/ˌɪnstəˈbɪləti/",
+   "meaning_zh": "不稳定；动荡",
+   "count": 1,
+   "dates": [
+    "2026-12-08"
    ]
   },
   {
@@ -3445,6 +3505,16 @@
    ]
   },
   {
+   "word": "prolonged",
+   "pos": "adj.",
+   "phonetic": "/prəˈlɔːŋd/",
+   "meaning_zh": "长期的；延长的",
+   "count": 1,
+   "dates": [
+    "2026-12-08"
+   ]
+  },
+  {
    "word": "pronounced",
    "pos": "adj.",
    "phonetic": "/prəˈnaʊnst/",
@@ -3665,6 +3735,16 @@
    ]
   },
   {
+   "word": "repatriation",
+   "pos": "n.",
+   "phonetic": "/ˌriːpeɪtriˈeɪʃn/",
+   "meaning_zh": "遣返；回国",
+   "count": 1,
+   "dates": [
+    "2026-12-08"
+   ]
+  },
+  {
    "word": "repress",
    "pos": "v.",
    "phonetic": "/rɪˈpres/",
@@ -3882,6 +3962,16 @@
    "count": 1,
    "dates": [
     "2026-11-12"
+   ]
+  },
+  {
+   "word": "seizure of power",
+   "pos": "n. phrase",
+   "phonetic": "/ˈsiːʒər əv ˈpaʊər/",
+   "meaning_zh": "夺取政权；政变",
+   "count": 1,
+   "dates": [
+    "2026-12-08"
    ]
   },
   {
@@ -4562,6 +4652,16 @@
    "count": 1,
    "dates": [
     "2026-11-17"
+   ]
+  },
+  {
+   "word": "undocumented migrant",
+   "pos": "n. phrase",
+   "phonetic": "/ˌʌnˈdɑːkjumentɪd ˈmaɪɡrənt/",
+   "meaning_zh": "无证移民",
+   "count": 1,
+   "dates": [
+    "2026-12-08"
    ]
   },
   {
