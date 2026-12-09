@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-08T07:18:47",
- "count": 51,
+ "updated": "2026-12-09T06:06:43",
+ "count": 52,
  "items": [
+  {
+   "id": "a-far-right-party-will-lead-a-german-sta",
+   "date": "2026-12-09",
+   "title_zh": "极右翼政党将首次执掌德国一个州——自纳粹时代以来的头一回",
+   "summary": "德国萨克森-安哈尔特州议会投票选出德国选择党（AfD）候选人乌尔里希·西格蒙德出任州长，这是二战后极右翼政党首次在德国执掌一个州。文章交代了投票过程的戏剧性（两轮投票、议员背身离场、火警误报），并指出这对总理默茨本已虚弱的联邦政府是又一次重击。报道随后介绍 AfD 在东部地区的强势、主流政党长期维持的「防火墙」策略为何在此失效，以及西格蒙德的个人经历和上任后的政策主张。文章用词克制但信息密集，是练习政治类外刊阅读、学习「如何用事实细节暗示立场」的好材料。",
+   "vocab": [
+    {
+     "word": "prevail",
+     "pos": "v.",
+     "phonetic": "/prɪˈveɪl/",
+     "meaning_zh": "（在投票、竞争中）最终获胜、占上风",
+     "example_en": "Siegmund lost the first vote but prevailed on the second ballot with an absolute majority.",
+     "example_zh": "西格蒙德在第一轮投票中落败，但在第二轮以绝对多数胜出。"
+    },
+    {
+     "word": "be sworn in",
+     "pos": "phrase",
+     "phonetic": "/bi swɔːrn ɪn/",
+     "meaning_zh": "宣誓就职（swear sb in 为「主持某人宣誓就职」）",
+     "example_en": "Multiple lawmakers turned their backs to Siegmund as he was sworn in, while others left the chamber altogether.",
+     "example_zh": "西格蒙德宣誓就职时，多名议员背对着他，还有人干脆离开了议事厅。"
+    },
+    {
+     "word": "leave sb reeling",
+     "pos": "phrase",
+     "phonetic": "/liːv ... ˈriːlɪŋ/",
+     "meaning_zh": "使某人遭受重创、被打得晕头转向（reel 本义「踉跄、眩晕」）",
+     "example_en": "Merz's government is left reeling",
+     "example_zh": "默茨政府遭受重创"
+    },
+    {
+     "word": "hark back to",
+     "pos": "phrase",
+     "phonetic": "/hɑːrk bæk tuː/",
+     "meaning_zh": "回溯、追忆（过去的事物）；言论上「重提旧调」",
+     "example_en": "Alongside his image as a young and energetic politician, Siegmund has frequently harked back to the past.",
+     "example_zh": "除了年轻有活力的政治家形象之外，西格蒙德还常常回溯过去。"
+    },
+    {
+     "word": "sluggish",
+     "pos": "adj.",
+     "phonetic": "/ˈslʌɡɪʃ/",
+     "meaning_zh": "（经济、市场）低迷的、疲软的；行动迟缓的",
+     "example_en": "Merz's government also faces the broader challenge of pushing through reforms aimed at bolstering a chronically sluggish economy.",
+     "example_zh": "默茨政府还面临更广泛的挑战：推动改革以提振长期低迷的经济。"
+    },
+    {
+     "word": "creaking",
+     "pos": "adj.",
+     "phonetic": "/ˈkriːkɪŋ/",
+     "meaning_zh": "（制度、体系）老旧不堪、运转不灵的，字面义「吱嘎作响的」",
+     "example_en": "including potentially painful overhauls of the creaking pension system and the healthcare system",
+     "example_zh": "其中包括对摇摇欲坠的养老金体系和医疗体系可能十分痛苦的大幅整顿"
+    },
+    {
+     "word": "fall short of",
+     "pos": "phrase",
+     "phonetic": "/fɔːl ʃɔːrt əv/",
+     "meaning_zh": "差……、未达到（某数量或标准）",
+     "example_en": "AfD's September win — in which the party fell three seats short of an absolute majority in the state legislature — was a big hit to Merz.",
+     "example_zh": "AfD 在 9 月的胜利——该党在州议会中距绝对多数仅差三席——对默茨是一次重大打击。"
+    },
+    {
+     "word": "field",
+     "pos": "v.",
+     "phonetic": "/fiːld/",
+     "meaning_zh": "推出（候选人）、派出（队伍）；新闻中常指政党提名某人参选",
+     "example_en": "Other parties in Saxony-Anhalt fielded candidates Tuesday to challenge Siegmund.",
+     "example_zh": "萨克森-安哈尔特州的其他政党周二也推出了候选人参选，挑战西格蒙德。"
+    },
+    {
+     "word": "defector",
+     "pos": "n.",
+     "phonetic": "/dɪˈfektər/",
+     "meaning_zh": "倒戈者、叛离原阵营的人（动词 defect「叛逃、倒戈」）",
+     "example_en": "He lost the first round by a single ballot but ultimately won with 44 votes, meaning that if all 39 AfD members voted for him, then he also convinced five defectors to join them.",
+     "example_zh": "他在第一轮仅以一票之差落败，但最终以 44 票胜出——这意味着，如果 39 名 AfD 议员全都投了他，那他还说服了五名倒戈者加入。"
+    },
+    {
+     "word": "vehemently",
+     "pos": "adv.",
+     "phonetic": "/ˈviːəməntli/",
+     "meaning_zh": "激烈地、强烈地（否认、反对）",
+     "example_en": "AfD vehemently rejects accusations of extremism and says they're politically motivated.",
+     "example_zh": "AfD 激烈否认极端主义指控，称这些指控出于政治动机。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 911,
+   "level": "B2"
+  },
   {
    "id": "malaysia-deports-1-450-myanmar-nationals",
    "date": "2026-12-08",

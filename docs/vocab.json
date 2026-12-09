@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T07:18:47",
- "count": 496,
+ "updated": "2026-12-09T06:06:43",
+ "count": 504,
  "vocab": [
   {
    "word": "amid",
@@ -102,6 +102,17 @@
    ]
   },
   {
+   "word": "fall short of",
+   "pos": "phrase",
+   "phonetic": "/fɔːl ʃɔːt ɒv/",
+   "meaning_zh": "未达到；不及",
+   "count": 2,
+   "dates": [
+    "2026-10-31",
+    "2026-12-09"
+   ]
+  },
+  {
    "word": "flip",
    "pos": "v.",
    "phonetic": "/flɪp/",
@@ -176,6 +187,17 @@
    "dates": [
     "2026-11-03",
     "2026-11-08"
+   ]
+  },
+  {
+   "word": "sluggish",
+   "pos": "adj.",
+   "phonetic": "/ˈslʌɡɪʃ/",
+   "meaning_zh": "缓慢的；疲软的",
+   "count": 2,
+   "dates": [
+    "2026-11-11",
+    "2026-12-09"
    ]
   },
   {
@@ -682,6 +704,16 @@
    "count": 1,
    "dates": [
     "2026-11-28"
+   ]
+  },
+  {
+   "word": "be sworn in",
+   "pos": "phrase",
+   "phonetic": "/bi swɔːrn ɪn/",
+   "meaning_zh": "宣誓就职（swear sb in 为「主持某人宣誓就职」）",
+   "count": 1,
+   "dates": [
+    "2026-12-09"
    ]
   },
   {
@@ -1265,6 +1297,16 @@
    ]
   },
   {
+   "word": "creaking",
+   "pos": "adj.",
+   "phonetic": "/ˈkriːkɪŋ/",
+   "meaning_zh": "（制度、体系）老旧不堪、运转不灵的，字面义「吱嘎作响的」",
+   "count": 1,
+   "dates": [
+    "2026-12-09"
+   ]
+  },
+  {
    "word": "criminally liable",
    "pos": "phr.",
    "phonetic": "/ˈkrɪmɪnəli ˈlaɪəbl/",
@@ -1352,6 +1394,16 @@
    "count": 1,
    "dates": [
     "2026-11-12"
+   ]
+  },
+  {
+   "word": "defector",
+   "pos": "n.",
+   "phonetic": "/dɪˈfektər/",
+   "meaning_zh": "倒戈者、叛离原阵营的人（动词 defect「叛逃、倒戈」）",
+   "count": 1,
+   "dates": [
+    "2026-12-09"
    ]
   },
   {
@@ -1785,16 +1837,6 @@
    ]
   },
   {
-   "word": "fall short of",
-   "pos": "phrase",
-   "phonetic": "/fɔːl ʃɔːt ɒv/",
-   "meaning_zh": "未达到；不及",
-   "count": 1,
-   "dates": [
-    "2026-10-31"
-   ]
-  },
-  {
    "word": "far from",
    "pos": "phr.",
    "phonetic": "/fɑːr frəm/",
@@ -1832,6 +1874,16 @@
    "count": 1,
    "dates": [
     "2026-10-25"
+   ]
+  },
+  {
+   "word": "field",
+   "pos": "v.",
+   "phonetic": "/fiːld/",
+   "meaning_zh": "推出（候选人）、派出（队伍）；新闻中常指政党提名某人参选",
+   "count": 1,
+   "dates": [
+    "2026-12-09"
    ]
   },
   {
@@ -2222,6 +2274,16 @@
    "count": 1,
    "dates": [
     "2026-11-26"
+   ]
+  },
+  {
+   "word": "hark back to",
+   "pos": "phrase",
+   "phonetic": "/hɑːrk bæk tuː/",
+   "meaning_zh": "回溯、追忆（过去的事物）；言论上「重提旧调」",
+   "count": 1,
+   "dates": [
+    "2026-12-09"
    ]
   },
   {
@@ -2692,6 +2754,16 @@
    "count": 1,
    "dates": [
     "2026-11-28"
+   ]
+  },
+  {
+   "word": "leave sb reeling",
+   "pos": "phrase",
+   "phonetic": "/liːv ... ˈriːlɪŋ/",
+   "meaning_zh": "使某人遭受重创、被打得晕头转向（reel 本义「踉跄、眩晕」）",
+   "count": 1,
+   "dates": [
+    "2026-12-09"
    ]
   },
   {
@@ -3445,6 +3517,16 @@
    ]
   },
   {
+   "word": "prevail",
+   "pos": "v.",
+   "phonetic": "/prɪˈveɪl/",
+   "meaning_zh": "（在投票、竞争中）最终获胜、占上风",
+   "count": 1,
+   "dates": [
+    "2026-12-09"
+   ]
+  },
+  {
    "word": "prized",
    "pos": "adj.",
    "phonetic": "/praɪzd/",
@@ -4115,16 +4197,6 @@
    ]
   },
   {
-   "word": "sluggish",
-   "pos": "adj.",
-   "phonetic": "/ˈslʌɡɪʃ/",
-   "meaning_zh": "缓慢的；疲软的",
-   "count": 1,
-   "dates": [
-    "2026-11-11"
-   ]
-  },
-  {
    "word": "slump",
    "pos": "v.",
    "phonetic": "/slʌmp/",
@@ -4762,6 +4834,16 @@
    "count": 1,
    "dates": [
     "2026-11-12"
+   ]
+  },
+  {
+   "word": "vehemently",
+   "pos": "adv.",
+   "phonetic": "/ˈviːəməntli/",
+   "meaning_zh": "激烈地、强烈地（否认、反对）",
+   "count": 1,
+   "dates": [
+    "2026-12-09"
    ]
   },
   {
