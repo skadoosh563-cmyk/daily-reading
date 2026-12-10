@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T06:06:43",
- "count": 504,
+ "updated": "2026-12-10T09:57:06",
+ "count": 513,
  "vocab": [
   {
    "word": "amid",
@@ -817,6 +817,16 @@
    ]
   },
   {
+   "word": "bittersweet",
+   "pos": "adj.",
+   "phonetic": "/ˌbɪtəˈswiːt/",
+   "meaning_zh": "苦乐参半的、喜忧交织的",
+   "count": 1,
+   "dates": [
+    "2026-12-10"
+   ]
+  },
+  {
    "word": "blatant",
    "pos": "adj.",
    "phonetic": "/ˈbleɪtnt/",
@@ -1427,6 +1437,16 @@
    ]
   },
   {
+   "word": "demoralized",
+   "pos": "adj.",
+   "phonetic": "/dɪˈmɒrəlaɪzd/",
+   "meaning_zh": "士气低落的、丧失斗志的",
+   "count": 1,
+   "dates": [
+    "2026-12-10"
+   ]
+  },
+  {
    "word": "deport",
    "pos": "v.",
    "phonetic": "/dɪˈpɔːrt/",
@@ -1927,6 +1947,16 @@
    ]
   },
   {
+   "word": "flare into",
+   "pos": "phr. v.",
+   "phonetic": "/fleə(r) ˈɪntuː/",
+   "meaning_zh": "（冲突、暴力）骤然升级为、演变成",
+   "count": 1,
+   "dates": [
+    "2026-12-10"
+   ]
+  },
+  {
    "word": "flash flooding",
    "pos": "n.",
    "phonetic": "/flæʃ ˈflʌdɪŋ/",
@@ -2254,6 +2284,16 @@
    "count": 1,
    "dates": [
     "2026-10-22"
+   ]
+  },
+  {
+   "word": "harbor",
+   "pos": "v.",
+   "phonetic": "/ˈhɑːbə(r)/",
+   "meaning_zh": "心怀、抱有（希望、抱负、怨恨等抽象情感）",
+   "count": 1,
+   "dates": [
+    "2026-12-10"
    ]
   },
   {
@@ -2627,6 +2667,16 @@
    ]
   },
   {
+   "word": "iron grip",
+   "pos": "n.",
+   "phonetic": "/ˈaɪərn ɡrɪp/",
+   "meaning_zh": "铁腕控制、牢牢掌控（常与 on 搭配）",
+   "count": 1,
+   "dates": [
+    "2026-12-10"
+   ]
+  },
+  {
    "word": "irreversible",
    "pos": "adj.",
    "phonetic": "/ˌɪrɪˈvɜːsəbl/",
@@ -2654,6 +2704,16 @@
    "count": 1,
    "dates": [
     "2026-12-05"
+   ]
+  },
+  {
+   "word": "keep a low profile",
+   "pos": "phrase",
+   "phonetic": "/kiːp ə ləʊ ˈprəʊfaɪl/",
+   "meaning_zh": "保持低调、不引人注目（以避免麻烦）",
+   "count": 1,
+   "dates": [
+    "2026-12-10"
    ]
   },
   {
@@ -4467,6 +4527,26 @@
    ]
   },
   {
+   "word": "sweep through",
+   "pos": "phr. v.",
+   "phonetic": "/swiːp θruː/",
+   "meaning_zh": "（军队、潮流、疾病等）迅速席卷、横扫（某地）",
+   "count": 1,
+   "dates": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "word": "sweeping",
+   "pos": "adj.",
+   "phonetic": "/ˈswiːpɪŋ/",
+   "meaning_zh": "（制裁、改革、变革）范围广泛的、全面的、大规模的",
+   "count": 1,
+   "dates": [
+    "2026-12-10"
+   ]
+  },
+  {
    "word": "swell",
    "pos": "n.",
    "phonetic": "/swel/",
@@ -4624,6 +4704,16 @@
    "count": 1,
    "dates": [
     "2026-12-04"
+   ]
+  },
+  {
+   "word": "traumatized",
+   "pos": "adj.",
+   "phonetic": "/ˈtrɔːmətaɪzd/",
+   "meaning_zh": "受到严重精神创伤的；（国家、社会）饱受创伤的",
+   "count": 1,
+   "dates": [
+    "2026-12-10"
    ]
   },
   {

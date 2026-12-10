@@ -1,7 +1,90 @@
 {
- "updated": "2026-12-09T06:06:43",
- "count": 52,
+ "updated": "2026-12-10T09:57:06",
+ "count": 53,
  "items": [
+  {
+   "id": "syrians-celebrate-the-anniversary-of-the",
+   "date": "2026-12-10",
+   "title_zh": "叙利亚人庆祝独裁者倒台周年",
+   "summary": "这篇 NPR 报道从叙利亚霍姆斯市的周年庆典写起：游行、烟花、挥旗，但热闹背后是经济凋敝、教派裂痕和无数家庭的伤痛。文章用一位在监狱中失去儿子的母亲、几个卖国旗的少年、以及一个从黎巴嫩难民营归来的大学生三条人物线，串起战争、制裁、少数族群恐惧与难民返乡的全景。语言是典型的国际新闻报道体：冷峻的事实＋克制的抒情，很适合学习如何用英文写人物、写冲突、写对比。读完后你会掌握一批外刊高频词（iron grip、sweeping sanctions、flare into 等）和几个很实用的长句结构。",
+   "vocab": [
+    {
+     "word": "traumatized",
+     "pos": "adj.",
+     "phonetic": "/ˈtrɔːmətaɪzd/",
+     "meaning_zh": "受到严重精神创伤的；（国家、社会）饱受创伤的",
+     "example_en": "...in a country traumatized by 14 years of killing and repression.",
+     "example_zh": "……在这个被14年杀戮与镇压创伤的国家里。"
+    },
+    {
+     "word": "iron grip",
+     "pos": "n.",
+     "phonetic": "/ˈaɪərn ɡrɪp/",
+     "meaning_zh": "铁腕控制、牢牢掌控（常与 on 搭配）",
+     "example_en": "Assad's iron grip on his own security forces proved an illusion when opposition fighters swept through the country two years ago.",
+     "example_zh": "两年前反对派武装席卷全国时，阿萨德对自己安全部队的铁腕控制被证明只是一种幻觉。"
+    },
+    {
+     "word": "sweep through",
+     "pos": "phr. v.",
+     "phonetic": "/swiːp θruː/",
+     "meaning_zh": "（军队、潮流、疾病等）迅速席卷、横扫（某地）",
+     "example_en": "Opposition fighters swept through the country two years ago, taking control of city after city.",
+     "example_zh": "两年前反对派武装席卷全国，一座城接一座城地攻占。"
+    },
+    {
+     "word": "demoralized",
+     "pos": "adj.",
+     "phonetic": "/dɪˈmɒrəlaɪzd/",
+     "meaning_zh": "士气低落的、丧失斗志的",
+     "example_en": "Demoralized and mistreated soldiers largely retreated.",
+     "example_zh": "士气低落、遭受虐待的士兵大多撤退了。"
+    },
+    {
+     "word": "bittersweet",
+     "pos": "adj.",
+     "phonetic": "/ˌbɪtəˈswiːt/",
+     "meaning_zh": "苦乐参半的、喜忧交织的",
+     "example_en": "For many, it was a bittersweet experience – the joy over the liberation of Syria equaled by grief over those killed under the authoritarian regime.",
+     "example_zh": "对许多人来说，这是苦乐参半的经历——叙利亚解放带来的喜悦，与对专制政权下被杀者的悲痛一样深。"
+    },
+    {
+     "word": "sweeping",
+     "pos": "adj.",
+     "phonetic": "/ˈswiːpɪŋ/",
+     "meaning_zh": "（制裁、改革、变革）范围广泛的、全面的、大规模的",
+     "example_en": "Assad's rule, and the sweeping sanctions enforcing the economic isolation of Syria, destroyed the country's economy.",
+     "example_zh": "阿萨德的统治，以及强制叙利亚经济孤立的全面制裁，摧毁了这个国家的经济。"
+    },
+    {
+     "word": "harbor",
+     "pos": "v.",
+     "phonetic": "/ˈhɑːbə(r)/",
+     "meaning_zh": "心怀、抱有（希望、抱负、怨恨等抽象情感）",
+     "example_en": "Although they have lost years of schooling they still harbor high ambitions.",
+     "example_zh": "尽管他们失去了多年的学业，却仍怀有很高的抱负。"
+    },
+    {
+     "word": "flare into",
+     "pos": "phr. v.",
+     "phonetic": "/fleə(r) ˈɪntuː/",
+     "meaning_zh": "（冲突、暴力）骤然升级为、演变成",
+     "example_en": "Some have flared into revenge killings.",
+     "example_zh": "其中一些已升级为报复性杀戮。"
+    },
+    {
+     "word": "keep a low profile",
+     "pos": "phrase",
+     "phonetic": "/kiːp ə ləʊ ˈprəʊfaɪl/",
+     "meaning_zh": "保持低调、不引人注目（以避免麻烦）",
+     "example_en": "…using a phrase Christians in many majority Muslim countries in the region use to describe keeping a low profile to avoid trouble.",
+     "example_zh": "……她用了该地区许多穆斯林占多数的国家里基督徒常用的说法，形容保持低调以避免麻烦。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 1192,
+   "level": "B2"
+  },
   {
    "id": "a-far-right-party-will-lead-a-german-sta",
    "date": "2026-12-09",
