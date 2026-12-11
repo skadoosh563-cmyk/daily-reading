@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-10T09:57:06",
- "count": 53,
+ "updated": "2026-12-11T11:07:38",
+ "count": 54,
  "items": [
+  {
+   "id": "gop-leaders-at-odds-on-how-to-fund-gover",
+   "date": "2026-12-11",
+   "title_zh": "共和党领袖在政府拨款方式上分歧严重；以色列将宣誓就职新政府",
+   "summary": "这是 NPR《Up First》时事通讯的一期。头条关注三件事：美国国会参众两院共和党人在如何维持政府运转上各推一套方案，参议院的“超级法案”推进失败；劳工部即将公布的 CPI 数据预计将与特朗普“没有通胀”的说法相矛盾，而美联储仍坚持加息；以色列议会将表决由加迪·艾森科特领导的多党联合政府。此外还有体育名嘴斯蒂芬·A·史密斯的访谈推荐，以及“健康还是噱头”专栏对网红肠道补充剂的梳理。文章篇幅不长、句法典型，很适合练习新闻英语“引述＋背景＋展望”的写法。",
+   "vocab": [
+    {
+     "word": "at odds (on/over sth)",
+     "pos": "phr.",
+     "phonetic": "/ət ˈɑːdz/",
+     "meaning_zh": "（在某事上）意见不一致、有分歧",
+     "example_en": "GOP leaders at odds on how to fund government.",
+     "example_zh": "共和党领袖在如何为政府提供资金的问题上意见不一。"
+    },
+    {
+     "word": "stopgap",
+     "pos": "adj.",
+     "phonetic": "/ˈstɑːpɡæp/",
+     "meaning_zh": "临时应急的、过渡性的（常修饰 measure/bill/deal）",
+     "example_en": "The House voted yesterday for a stopgap measure that would fund the government through March 19.",
+     "example_zh": "众议院昨天表决通过了一项临时拨款措施，将为政府提供资金至3月19日。"
+    },
+    {
+     "word": "forge ahead",
+     "pos": "phr. v.",
+     "phonetic": "/fɔːrdʒ əˈhed/",
+     "meaning_zh": "强行推进、一意向前（不顾分歧或阻力）",
+     "example_en": "Funding ends tomorrow, and they've forged ahead with vastly different strategies.",
+     "example_zh": "拨款明天就到期，而他们却各自强推截然不同的方案。"
+    },
+    {
+     "word": "balk at",
+     "pos": "phr. v.",
+     "phonetic": "/bɔːk æt/",
+     "meaning_zh": "（因顾虑而）拒绝、不愿接受某事",
+     "example_en": "Democrats and some Republicans balked at advancing a bill that's missing text for some consequential items.",
+     "example_zh": "民主党人和部分共和党人拒绝推进一项缺少若干重要条款文本的法案。"
+    },
+    {
+     "word": "consequential",
+     "pos": "adj.",
+     "phonetic": "/ˌkɑːnsəˈkwenʃl/",
+     "meaning_zh": "重大的、有重要影响的（新闻中常替换 important）",
+     "example_en": "…a bill that's missing text for some consequential items.",
+     "example_zh": "……一项缺少若干重要条款文本的法案。"
+    },
+    {
+     "word": "all but",
+     "pos": "phr.",
+     "phonetic": "/ˌɔːl ˈbʌt/",
+     "meaning_zh": "几乎是、差不多等于（程度副词，不是“所有但是”）",
+     "example_en": "Gringlas says the decision is all but an acknowledgement that the opportunity to pursue the megabill is nearly gone.",
+     "example_zh": "Gringlas 称，这一决定几乎等于承认，推动超级法案的机会已基本消失。"
+    },
+    {
+     "word": "be set to do sth",
+     "pos": "phr.",
+     "phonetic": "/bi ˈset tu/",
+     "meaning_zh": "定于、预计将要（做某事），新闻高频表达",
+     "example_en": "The Labor Department is set to release its Consumer Price Index report this morning.",
+     "example_zh": "劳工部定于今天上午发布消费者价格指数（CPI）报告。"
+    },
+    {
+     "word": "veer into",
+     "pos": "phr. v.",
+     "phonetic": "/vɪr ˈɪntu/",
+     "meaning_zh": "（话题、内容）转向、拐到某个方向",
+     "example_en": "Lately, this content has veered into race, gender, and politics.",
+     "example_zh": "近来，这些内容已转向种族、性别和政治话题。"
+    },
+    {
+     "word": "resonate with",
+     "pos": "phr. v.",
+     "phonetic": "/ˈrezəneɪt wɪð/",
+     "meaning_zh": "引起……的共鸣、在……中受欢迎",
+     "example_en": "Smith's content resonates with men, particularly Black men.",
+     "example_zh": "史密斯的内容在男性、尤其是黑人男性中引发共鸣。"
+    },
+    {
+     "word": "exempt sb from sth",
+     "pos": "v.",
+     "phonetic": "/ɪɡˈzempt frəm/",
+     "meaning_zh": "免除某人的（义务、费用等）",
+     "example_en": "Some Israelis are disappointed about the inclusion of an ultra-Orthodox party because that means Israel will continue to exempt young ultra-Orthodox religious students from military service.",
+     "example_zh": "一些以色列人对极端正统派政党的入盟感到失望，因为这意味着以色列将继续豁免年轻的极端正统派宗教学生服兵役。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 927,
+   "level": "B2"
+  },
   {
    "id": "syrians-celebrate-the-anniversary-of-the",
    "date": "2026-12-10",

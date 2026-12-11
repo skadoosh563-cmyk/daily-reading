@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T09:57:06",
- "count": 513,
+ "updated": "2026-12-11T11:07:38",
+ "count": 521,
  "vocab": [
   {
    "word": "amid",
@@ -22,6 +22,17 @@
    "dates": [
     "2026-11-03",
     "2026-11-25"
+   ]
+  },
+  {
+   "word": "be set to do sth",
+   "pos": "phrase",
+   "phonetic": "/biː set tuː/",
+   "meaning_zh": "预定、即将（发生某事）",
+   "count": 2,
+   "dates": [
+    "2026-10-21",
+    "2026-12-11"
    ]
   },
   {
@@ -77,6 +88,17 @@
    "dates": [
     "2026-11-08",
     "2026-11-25"
+   ]
+  },
+  {
+   "word": "consequential",
+   "pos": "adj.",
+   "phonetic": "/ˌkɒnsɪˈkwenʃl/",
+   "meaning_zh": "重大的；有深远影响的",
+   "count": 2,
+   "dates": [
+    "2026-12-04",
+    "2026-12-11"
    ]
   },
   {
@@ -437,6 +459,16 @@
    ]
   },
   {
+   "word": "all but",
+   "pos": "phr.",
+   "phonetic": "/ˌɔːl ˈbʌt/",
+   "meaning_zh": "几乎是、差不多等于（程度副词，不是“所有但是”）",
+   "count": 1,
+   "dates": [
+    "2026-12-11"
+   ]
+  },
+  {
    "word": "allay",
    "pos": "v.",
    "phonetic": "/əˈleɪ/",
@@ -527,6 +559,16 @@
    ]
   },
   {
+   "word": "at odds (on/over sth)",
+   "pos": "phr.",
+   "phonetic": "/ət ˈɑːdz/",
+   "meaning_zh": "（在某事上）意见不一致、有分歧",
+   "count": 1,
+   "dates": [
+    "2026-12-11"
+   ]
+  },
+  {
    "word": "at stake",
    "pos": "phrase",
    "phonetic": "/ət ˈsteɪk/",
@@ -607,6 +649,16 @@
    ]
   },
   {
+   "word": "balk at",
+   "pos": "phr. v.",
+   "phonetic": "/bɔːk æt/",
+   "meaning_zh": "（因顾虑而）拒绝、不愿接受某事",
+   "count": 1,
+   "dates": [
+    "2026-12-11"
+   ]
+  },
+  {
    "word": "ballooning",
    "pos": "adj.",
    "phonetic": "/bəˈluːnɪŋ/",
@@ -674,16 +726,6 @@
    "count": 1,
    "dates": [
     "2026-12-07"
-   ]
-  },
-  {
-   "word": "be set to do sth",
-   "pos": "phrase",
-   "phonetic": "/biː set tuː/",
-   "meaning_zh": "预定、即将（发生某事）",
-   "count": 1,
-   "dates": [
-    "2026-10-21"
    ]
   },
   {
@@ -1247,16 +1289,6 @@
    ]
   },
   {
-   "word": "consequential",
-   "pos": "adj.",
-   "phonetic": "/ˌkɒnsɪˈkwenʃl/",
-   "meaning_zh": "重大的；有深远影响的",
-   "count": 1,
-   "dates": [
-    "2026-12-04"
-   ]
-  },
-  {
    "word": "contentious",
    "pos": "adj.",
    "phonetic": "/kənˈtenʃəs/",
@@ -1767,6 +1799,16 @@
    ]
   },
   {
+   "word": "exempt sb from sth",
+   "pos": "v.",
+   "phonetic": "/ɪɡˈzempt frəm/",
+   "meaning_zh": "免除某人的（义务、费用等）",
+   "count": 1,
+   "dates": [
+    "2026-12-11"
+   ]
+  },
+  {
    "word": "exemption",
    "pos": "n.",
    "phonetic": "/ɪɡˈzempʃn/",
@@ -2024,6 +2066,16 @@
    "count": 1,
    "dates": [
     "2026-12-01"
+   ]
+  },
+  {
+   "word": "forge ahead",
+   "pos": "phr. v.",
+   "phonetic": "/fɔːrdʒ əˈhed/",
+   "meaning_zh": "强行推进、一意向前（不顾分歧或阻力）",
+   "count": 1,
+   "dates": [
+    "2026-12-11"
    ]
   },
   {
@@ -3917,6 +3969,16 @@
    ]
   },
   {
+   "word": "resonate with",
+   "pos": "phr. v.",
+   "phonetic": "/ˈrezəneɪt wɪð/",
+   "meaning_zh": "引起……的共鸣、在……中受欢迎",
+   "count": 1,
+   "dates": [
+    "2026-12-11"
+   ]
+  },
+  {
    "word": "resounding",
    "pos": "adj.",
    "phonetic": "/rɪˈzaʊndɪŋ/",
@@ -4437,6 +4499,16 @@
    ]
   },
   {
+   "word": "stopgap",
+   "pos": "adj.",
+   "phonetic": "/ˈstɑːpɡæp/",
+   "meaning_zh": "临时应急的、过渡性的（常修饰 measure/bill/deal）",
+   "count": 1,
+   "dates": [
+    "2026-12-11"
+   ]
+  },
+  {
    "word": "strangle",
    "pos": "v.",
    "phonetic": "/ˈstræŋɡl/",
@@ -4924,6 +4996,16 @@
    "count": 1,
    "dates": [
     "2026-11-12"
+   ]
+  },
+  {
+   "word": "veer into",
+   "pos": "phr. v.",
+   "phonetic": "/vɪr ˈɪntu/",
+   "meaning_zh": "（话题、内容）转向、拐到某个方向",
+   "count": 1,
+   "dates": [
+    "2026-12-11"
    ]
   },
   {
