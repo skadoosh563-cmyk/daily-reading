@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T11:07:38",
- "count": 521,
+ "updated": "2026-12-12T11:30:11",
+ "count": 528,
  "vocab": [
   {
    "word": "amid",
@@ -234,6 +234,17 @@
    ]
   },
   {
+   "word": "subject to",
+   "pos": "adj. phrase",
+   "phonetic": "/ˈsʌbdʒɪkt tu/",
+   "meaning_zh": "受……约束、须服从……",
+   "count": 2,
+   "dates": [
+    "2026-11-25",
+    "2026-12-12"
+   ]
+  },
+  {
    "word": "successive",
    "pos": "adj.",
    "phonetic": "/səkˈsesɪv/",
@@ -376,6 +387,16 @@
    "count": 1,
    "dates": [
     "2026-10-22"
+   ]
+  },
+  {
+   "word": "acts of God",
+   "pos": "短语",
+   "phonetic": "/ækts əv ɡɑːd/",
+   "meaning_zh": "不可抗力，天灾",
+   "count": 1,
+   "dates": [
+    "2026-12-12"
    ]
   },
   {
@@ -1549,6 +1570,16 @@
    ]
   },
   {
+   "word": "dictate",
+   "pos": "v.",
+   "phonetic": "/ˈdɪkteɪt/",
+   "meaning_zh": "强行规定，支配",
+   "count": 1,
+   "dates": [
+    "2026-12-12"
+   ]
+  },
+  {
    "word": "discourage sb from doing sth",
    "pos": "phrase",
    "phonetic": "/dɪsˈkɜːrɪdʒ/",
@@ -2069,6 +2100,16 @@
    ]
   },
   {
+   "word": "force for",
+   "pos": "短语",
+   "phonetic": "/fɔːrs fɔːr/",
+   "meaning_zh": "推动…的力量",
+   "count": 1,
+   "dates": [
+    "2026-12-12"
+   ]
+  },
+  {
    "word": "forge ahead",
    "pos": "phr. v.",
    "phonetic": "/fɔːrdʒ əˈhed/",
@@ -2086,6 +2127,16 @@
    "count": 1,
    "dates": [
     "2026-11-27"
+   ]
+  },
+  {
+   "word": "front-row view",
+   "pos": "短语",
+   "phonetic": "/frʌnt roʊ vjuː/",
+   "meaning_zh": "前排视角，第一手观察",
+   "count": 1,
+   "dates": [
+    "2026-12-12"
    ]
   },
   {
@@ -3349,6 +3400,16 @@
    ]
   },
   {
+   "word": "pass muster",
+   "pos": "短语",
+   "phonetic": "/pæs ˈmʌstər/",
+   "meaning_zh": "通过检验，符合要求",
+   "count": 1,
+   "dates": [
+    "2026-12-12"
+   ]
+  },
+  {
    "word": "pass the pub test",
    "pos": "phr.",
    "phonetic": "/pɑːs ðə pʌb test/",
@@ -4079,6 +4140,16 @@
    ]
   },
   {
+   "word": "sacrifice",
+   "pos": "v.",
+   "phonetic": "/ˈsækrɪfaɪs/",
+   "meaning_zh": "牺牲，这里指故意毁坏以进行测试",
+   "count": 1,
+   "dates": [
+    "2026-12-12"
+   ]
+  },
+  {
    "word": "sacrifice on the altar of",
    "pos": "idiom",
    "phonetic": "/ˈsækrɪfaɪs ɒn ði ˈɔːltə əv/",
@@ -4559,16 +4630,6 @@
    ]
   },
   {
-   "word": "subject to",
-   "pos": "adj. phrase",
-   "phonetic": "/ˈsʌbdʒɪkt tu/",
-   "meaning_zh": "受……约束、须服从……",
-   "count": 1,
-   "dates": [
-    "2026-11-25"
-   ]
-  },
-  {
    "word": "subpar",
    "pos": "adj.",
    "phonetic": "/ˌsʌbˈpɑː(r)/",
@@ -4626,6 +4687,16 @@
    "count": 1,
    "dates": [
     "2026-11-21"
+   ]
+  },
+  {
+   "word": "sword of Damocles",
+   "pos": "短语",
+   "phonetic": "/sɔːrd əv ˈdæməkliːz/",
+   "meaning_zh": "达摩克利斯之剑，比喻随时可能降临的危险",
+   "count": 1,
+   "dates": [
+    "2026-12-12"
    ]
   },
   {

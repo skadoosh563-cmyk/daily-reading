@@ -1,7 +1,82 @@
 {
- "updated": "2026-12-11T11:07:38",
- "count": 54,
+ "updated": "2026-12-12T11:30:11",
+ "count": 55,
  "items": [
+  {
+   "id": "how-insurance-quietly-reshapes-our-homes",
+   "date": "2026-12-12",
+   "title_zh": "保险如何悄然重塑我们的家园",
+   "summary": "本文来自 NPR 的 Planet Money 节目，探讨了保险业如何通过推动创新来减少灾害风险，从而悄然塑造我们的居住环境。文章以 IBHS 的实验基地为例，回顾了保险业历史上推动安全标准（如 UL 认证）和汽车安全设计的先例，指出面对气候变化带来的巨大财务风险，保险公司正积极寻找新方法促使社会采用更安全的建筑方式。文章语言生动，包含一些实用表达和复杂句式，适合 B2 学习者精读。",
+   "vocab": [
+    {
+     "word": "force for",
+     "pos": "短语",
+     "phonetic": "/fɔːrs fɔːr/",
+     "meaning_zh": "推动…的力量",
+     "example_en": "It's how insurance becomes a force for a more affordable world.",
+     "example_zh": "这就是保险如何成为推动世界更可负担的力量。"
+    },
+    {
+     "word": "subject to",
+     "pos": "短语",
+     "phonetic": "/ˈsʌbdʒɪkt tu/",
+     "meaning_zh": "使遭受，使经历",
+     "example_en": "Here, scientists like Chief Engineer Anne Cope subject houses not only to trials by fire, but also artificially manufactured hail and hurricane force wind.",
+     "example_zh": "在这里，像首席工程师安妮·科普这样的科学家不仅让房屋经受火灾考验，还让它们遭受人造冰雹和飓风级强风的侵袭。"
+    },
+    {
+     "word": "front-row view",
+     "pos": "短语",
+     "phonetic": "/frʌnt roʊ vjuː/",
+     "meaning_zh": "前排视角，第一手观察",
+     "example_en": "So you really have, like, a front-row view of Mother Nature's worst.",
+     "example_zh": "所以你真的就像在前排观看大自然最糟糕的一面。"
+    },
+    {
+     "word": "acts of God",
+     "pos": "短语",
+     "phonetic": "/ækts əv ɡɑːd/",
+     "meaning_zh": "不可抗力，天灾",
+     "example_en": "OK, it's like a machine for creating acts of God.",
+     "example_zh": "好吧，这就像一台制造天灾的机器。"
+    },
+    {
+     "word": "sacrifice",
+     "pos": "v.",
+     "phonetic": "/ˈsækrɪfaɪs/",
+     "meaning_zh": "牺牲，这里指故意毁坏以进行测试",
+     "example_en": "We want to sacrifice the structures here in the lab so that we can burn fewer of our neighborhoods.",
+     "example_zh": "我们想在实验室里牺牲这些建筑，这样我们就能少烧毁一些我们的社区。"
+    },
+    {
+     "word": "pass muster",
+     "pos": "短语",
+     "phonetic": "/pæs ˈmʌstər/",
+     "meaning_zh": "通过检验，符合要求",
+     "example_en": "Underwriters' laboratories would test different wiring and appliances to determine which were more or less dangerous, and they'd stamp a little UL logo on the ones that passed muster.",
+     "example_zh": "保险商实验室会测试不同的电线和电器，以确定哪些更危险或更安全，并在通过检验的产品上印上一个小小的 UL 标志。"
+    },
+    {
+     "word": "dictate",
+     "pos": "v.",
+     "phonetic": "/ˈdɪkteɪt/",
+     "meaning_zh": "强行规定，支配",
+     "example_en": "And while insurance companies didn't have the power to dictate new safety regulations, they could deny coverage to buildings that did not choose UL-certified wiring.",
+     "example_zh": "虽然保险公司无权强制规定新的安全法规，但它们可以拒绝为那些不选择 UL 认证电线的建筑提供保险。"
+    },
+    {
+     "word": "sword of Damocles",
+     "pos": "短语",
+     "phonetic": "/sɔːrd əv ˈdæməkliːz/",
+     "meaning_zh": "达摩克利斯之剑，比喻随时可能降临的危险",
+     "example_en": "That financial sword of Damocles is the threat that motivates insurers to find new ways to make the rest of us safer and then to pass on the financial incentive or pressure to adopt the fixes.",
+     "example_zh": "那把财务上的达摩克利斯之剑，正是促使保险公司寻找新方法让我们其他人更安全，然后传递财务激励或压力来采用这些解决方案的威胁。"
+    }
+   ],
+   "source": "NPR · Business",
+   "word_count": 749,
+   "level": "B2"
+  },
   {
    "id": "gop-leaders-at-odds-on-how-to-fund-gover",
    "date": "2026-12-11",
