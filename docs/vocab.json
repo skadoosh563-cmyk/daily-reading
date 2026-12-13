@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T11:30:11",
- "count": 528,
+ "updated": "2026-12-13T09:19:53",
+ "count": 536,
  "vocab": [
   {
    "word": "amid",
@@ -179,6 +179,17 @@
    ]
   },
   {
+   "word": "pushback",
+   "pos": "n.",
+   "phonetic": "/ˈpʊʃbæk/",
+   "meaning_zh": "抵制、反对、反弹（不可数，常搭配 there is pushback from / against）",
+   "count": 2,
+   "dates": [
+    "2026-11-17",
+    "2026-12-13"
+   ]
+  },
+  {
    "word": "raise the alarm",
    "pos": "phrase",
    "phonetic": "/reɪz ði əˈlɑːm/",
@@ -297,6 +308,16 @@
    "dates": [
     "2026-10-27",
     "2026-11-18"
+   ]
+  },
+  {
+   "word": "a haven for",
+   "pos": "n.",
+   "phonetic": "/ˈheɪvn/",
+   "meaning_zh": "（某类人的）乐园、避风港；常搭配 a haven for sb.",
+   "count": 1,
+   "dates": [
+    "2026-12-13"
    ]
   },
   {
@@ -470,6 +491,16 @@
    ]
   },
   {
+   "word": "agency",
+   "pos": "n.",
+   "phonetic": "/ˈeɪdʒənsi/",
+   "meaning_zh": "（做决定的）自主权、能动性，不是“代理机构”的意思",
+   "count": 1,
+   "dates": [
+    "2026-12-13"
+   ]
+  },
+  {
    "word": "alienate",
    "pos": "v.",
    "phonetic": "/ˈeɪliəneɪt/",
@@ -557,6 +588,16 @@
    "count": 1,
    "dates": [
     "2026-10-22"
+   ]
+  },
+  {
+   "word": "antithetical to",
+   "pos": "adj.",
+   "phonetic": "/ˌæntɪˈθetɪkl/",
+   "meaning_zh": "与……相对立、相抵触的（比 opposite 更书面）",
+   "count": 1,
+   "dates": [
+    "2026-12-13"
    ]
   },
   {
@@ -1120,6 +1161,16 @@
    ]
   },
   {
+   "word": "cash in",
+   "pos": "phr. v.",
+   "phonetic": "/kæʃ ɪn/",
+   "meaning_zh": "趁机获利、变现（常带“趁热度捞钱”的贬义色彩）",
+   "count": 1,
+   "dates": [
+    "2026-12-13"
+   ]
+  },
+  {
    "word": "cement",
    "pos": "v.",
    "phonetic": "/sɪˈment/",
@@ -1427,6 +1478,16 @@
    "count": 1,
    "dates": [
     "2026-12-05"
+   ]
+  },
+  {
+   "word": "curb appeal",
+   "pos": "n.",
+   "phonetic": "/ˈkɜːrb əpiːl/",
+   "meaning_zh": "（建筑、房产的）外观吸引力、街边颜值；引申为整体观感",
+   "count": 1,
+   "dates": [
+    "2026-12-13"
    ]
   },
   {
@@ -2570,6 +2631,16 @@
    ]
   },
   {
+   "word": "hulking",
+   "pos": "adj.",
+   "phonetic": "/ˈhʌlkɪŋ/",
+   "meaning_zh": "庞大笨重的、庞然大物般的（多含贬义或压迫感）",
+   "count": 1,
+   "dates": [
+    "2026-12-13"
+   ]
+  },
+  {
    "word": "hyper-capitalist",
    "pos": "n./adj.",
    "phonetic": "/ˌhaɪpərˈkæpɪtəlɪst/",
@@ -2970,6 +3041,16 @@
    ]
   },
   {
+   "word": "lipstick on a pig",
+   "pos": "idiom",
+   "phonetic": "/ˈlɪpstɪk ɒn ə pɪɡ/",
+   "meaning_zh": "“给猪涂口红”，指只做表面粉饰、掩盖不了本质问题",
+   "count": 1,
+   "dates": [
+    "2026-12-13"
+   ]
+  },
+  {
    "word": "lobby",
    "pos": "v.",
    "phonetic": "/ˈlɑːbi/",
@@ -3007,6 +3088,16 @@
    "count": 1,
    "dates": [
     "2026-11-01"
+   ]
+  },
+  {
+   "word": "lucrative",
+   "pos": "adj.",
+   "phonetic": "/ˈluːkrətɪv/",
+   "meaning_zh": "利润丰厚的、赚钱的（多形容生意、市场、业务）",
+   "count": 1,
+   "dates": [
+    "2026-12-13"
    ]
   },
   {
@@ -3817,16 +3908,6 @@
    "count": 1,
    "dates": [
     "2026-10-29"
-   ]
-  },
-  {
-   "word": "pushback",
-   "pos": "n.",
-   "phonetic": "/ˈpʊʃbæk/",
-   "meaning_zh": "抵制、反对、反弹（不可数，常搭配 there is pushback from / against）",
-   "count": 1,
-   "dates": [
-    "2026-11-17"
    ]
   },
   {

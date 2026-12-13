@@ -1,7 +1,90 @@
 {
- "updated": "2026-12-12T11:30:11",
- "count": 55,
+ "updated": "2026-12-13T09:19:53",
+ "count": 56,
  "items": [
+  {
+   "id": "data-centers-are-eyesores-better-design",
+   "date": "2026-12-13",
+   "title_zh": "数据中心很煞风景。更好的设计能改善的不只是外观",
+   "summary": "AI 热潮让数据中心在美国北弗吉尼亚等地成片拔地而起，它们体量巨大、外观单调，被建筑评论家称为“建筑上的失败”。文章采访了摄影师、建筑评论家、建筑师和当地居民，指出问题的根源是开发商急于变现、压缩工期，建筑师在开发流程中被边缘化成“施工顾问”。文中也介绍了开发商尝试的“谷仓风”“亮蓝色外墙”等外观设计，以及居民“给猪涂口红”的评价。文章最后强调：好的数据中心设计不只是好看，更关乎能耗、噪音、选址与社区融合，而这些需要政策和建筑师共同参与。",
+   "vocab": [
+    {
+     "word": "a haven for",
+     "pos": "n.",
+     "phonetic": "/ˈheɪvn/",
+     "meaning_zh": "（某类人的）乐园、避风港；常搭配 a haven for sb.",
+     "example_en": "The Washington and Old Dominion Trail in Northern Virginia is a haven for walkers and bikers.",
+     "example_zh": "北弗吉尼亚的华盛顿与老自治领步道是徒步者和骑行者的乐园。"
+    },
+    {
+     "word": "hulking",
+     "pos": "adj.",
+     "phonetic": "/ˈhʌlkɪŋ/",
+     "meaning_zh": "庞大笨重的、庞然大物般的（多含贬义或压迫感）",
+     "example_en": "Dozens of the hulking structures flank the trail on both sides, only partially masked by the trees.",
+     "example_zh": "数十座庞然大物夹道而立，只被树木部分遮挡。"
+    },
+    {
+     "word": "curb appeal",
+     "pos": "n.",
+     "phonetic": "/ˈkɜːrb əpiːl/",
+     "meaning_zh": "（建筑、房产的）外观吸引力、街边颜值；引申为整体观感",
+     "example_en": "But, Voss said, he wishes the enormous buildings had more curb appeal.",
+     "example_zh": "但沃斯说，他希望这些巨型建筑能有更高的“颜值”。"
+    },
+    {
+     "word": "antithetical to",
+     "pos": "adj.",
+     "phonetic": "/ˌæntɪˈθetɪkl/",
+     "meaning_zh": "与……相对立、相抵触的（比 opposite 更书面）",
+     "example_en": "The primary concern is cashing in as quickly as possible, and so that's antithetical to good design thinking.",
+     "example_zh": "首要关注点就是尽快变现，这与好的设计思维是相悖的。"
+    },
+    {
+     "word": "cash in",
+     "pos": "phr. v.",
+     "phonetic": "/kæʃ ɪn/",
+     "meaning_zh": "趁机获利、变现（常带“趁热度捞钱”的贬义色彩）",
+     "example_en": "The primary concern is cashing in as quickly as possible, and so that's antithetical to good design thinking.",
+     "example_zh": "首要关注点就是尽快变现，这与好的设计思维是相悖的。"
+    },
+    {
+     "word": "lucrative",
+     "pos": "adj.",
+     "phonetic": "/ˈluːkrətɪv/",
+     "meaning_zh": "利润丰厚的、赚钱的（多形容生意、市场、业务）",
+     "example_en": "Corgan has been designing data centers since 1979, and they are a lucrative part of the firm's output.",
+     "example_zh": "Corgan 从 1979 年起就开始设计数据中心，这是事务所收入丰厚的一块业务。"
+    },
+    {
+     "word": "pushback",
+     "pos": "n.",
+     "phonetic": "/ˈpʊʃbæk/",
+     "meaning_zh": "（来自公众、员工等的）反对、抵制、反弹",
+     "example_en": "The developers, especially nowadays with pushback, find that they are putting a lot of effort into making these buildings as design-forward as they can.",
+     "example_zh": "开发商，尤其是如今面对反对声音，发现他们正投入大量精力让这些建筑尽可能有设计感。"
+    },
+    {
+     "word": "agency",
+     "pos": "n.",
+     "phonetic": "/ˈeɪdʒənsi/",
+     "meaning_zh": "（做决定的）自主权、能动性，不是“代理机构”的意思",
+     "example_en": "And some experts, like University of Virginia architecture professor Ali Fard, said architects should have more agency in the data center design process.",
+     "example_zh": "而一些专家，比如弗吉尼亚大学建筑学教授阿里·法尔德，说建筑师在数据中心设计过程中应拥有更多主导权。"
+    },
+    {
+     "word": "lipstick on a pig",
+     "pos": "idiom",
+     "phonetic": "/ˈlɪpstɪk ɒn ə pɪɡ/",
+     "meaning_zh": "“给猪涂口红”，指只做表面粉饰、掩盖不了本质问题",
+     "example_en": "\"It's like putting lipstick on a pig,\" said Greg Pirio.",
+     "example_zh": "“这就像是给猪涂口红，”格雷格·皮里奥说。"
+    }
+   ],
+   "source": "NPR · Business",
+   "word_count": 1103,
+   "level": "B2（部分词汇接近"
+  },
   {
    "id": "how-insurance-quietly-reshapes-our-homes",
    "date": "2026-12-12",
