@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T09:19:53",
- "count": 536,
+ "updated": "2026-12-14T09:45:38",
+ "count": 545,
  "vocab": [
   {
    "word": "amid",
@@ -176,6 +176,17 @@
    "dates": [
     "2026-11-01",
     "2026-11-14"
+   ]
+  },
+  {
+   "word": "mitigate",
+   "pos": "v.",
+   "phonetic": "/ˈmɪtɪɡeɪt/",
+   "meaning_zh": "减轻，缓解（风险、损失、危害等）",
+   "count": 2,
+   "dates": [
+    "2026-11-26",
+    "2026-12-14"
    ]
   },
   {
@@ -378,6 +389,16 @@
    "count": 1,
    "dates": [
     "2026-11-18"
+   ]
+  },
+  {
+   "word": "accrue",
+   "pos": "v.",
+   "phonetic": "/əˈkruː/",
+   "meaning_zh": "（逐渐）积累、聚拢（支持、利益、权利等）",
+   "count": 1,
+   "dates": [
+    "2026-12-14"
    ]
   },
   {
@@ -708,6 +729,16 @@
    "count": 1,
    "dates": [
     "2026-11-12"
+   ]
+  },
+  {
+   "word": "baggage",
+   "pos": "n.",
+   "phonetic": "/ˈbæɡɪdʒ/",
+   "meaning_zh": "（比喻）历史包袱、负面遗留问题；本义“行李”",
+   "count": 1,
+   "dates": [
+    "2026-12-14"
    ]
   },
   {
@@ -3181,16 +3212,6 @@
    ]
   },
   {
-   "word": "mitigate",
-   "pos": "v.",
-   "phonetic": "/ˈmɪtɪɡeɪt/",
-   "meaning_zh": "减轻，缓解（风险、损失、危害等）",
-   "count": 1,
-   "dates": [
-    "2026-11-26"
-   ]
-  },
-  {
    "word": "mixed",
    "pos": "adj.",
    "phonetic": "/mɪkst/",
@@ -3268,6 +3289,16 @@
    "count": 1,
    "dates": [
     "2026-11-28"
+   ]
+  },
+  {
+   "word": "notwithstanding",
+   "pos": "prep.",
+   "phonetic": "/ˌnɒtwɪθˈstændɪŋ/",
+   "meaning_zh": "尽管、虽然（较正式，可置于句首或句末）",
+   "count": 1,
+   "dates": [
+    "2026-12-14"
    ]
   },
   {
@@ -3541,6 +3572,16 @@
    ]
   },
   {
+   "word": "pay tribute to",
+   "pos": "phrase",
+   "phonetic": "/peɪ ˈtrɪbjuːt tə/",
+   "meaning_zh": "向……致敬、公开赞扬（常用于悼念或纪念场合）",
+   "count": 1,
+   "dates": [
+    "2026-12-14"
+   ]
+  },
+  {
    "word": "pediatric",
    "pos": "adj.",
    "phonetic": "/ˌpiːdiˈætrɪk/",
@@ -3568,6 +3609,16 @@
    "count": 1,
    "dates": [
     "2026-11-16"
+   ]
+  },
+  {
+   "word": "persona",
+   "pos": "n.",
+   "phonetic": "/pəˈsəʊnə/",
+   "meaning_zh": "（公众面前的）形象、人格面具",
+   "count": 1,
+   "dates": [
+    "2026-12-14"
    ]
   },
   {
@@ -3718,6 +3769,16 @@
    "count": 1,
    "dates": [
     "2026-10-26"
+   ]
+  },
+  {
+   "word": "precarious",
+   "pos": "adj.",
+   "phonetic": "/prɪˈkeəriəs/",
+   "meaning_zh": "不稳固的、随时可能出问题的",
+   "count": 1,
+   "dates": [
+    "2026-12-14"
    ]
   },
   {
@@ -4731,6 +4792,16 @@
    ]
   },
   {
+   "word": "substantive",
+   "pos": "adj.",
+   "phonetic": "/səbˈstæntɪv/",
+   "meaning_zh": "实质性的、有实际内容的（相对“形式上的”）",
+   "count": 1,
+   "dates": [
+    "2026-12-14"
+   ]
+  },
+  {
    "word": "sway",
    "pos": "v.",
    "phonetic": "/sweɪ/",
@@ -4838,6 +4909,16 @@
    "count": 1,
    "dates": [
     "2026-11-09"
+   ]
+  },
+  {
+   "word": "the cards were stacked against sb",
+   "pos": "idiom",
+   "phonetic": "/ðə kɑːdz wə stækt əˈɡenst/",
+   "meaning_zh": "形势对某人极为不利；某人从一开始就处在劣势（字面“牌被人做了手脚”）",
+   "count": 1,
+   "dates": [
+    "2026-12-14"
    ]
   },
   {
@@ -5278,6 +5359,16 @@
    "count": 1,
    "dates": [
     "2026-12-07"
+   ]
+  },
+  {
+   "word": "wait in the wings",
+   "pos": "idiom",
+   "phonetic": "/weɪt ɪn ðə wɪŋz/",
+   "meaning_zh": "（在幕后）静候时机、随时准备接位（源自舞台的“侧幕”）",
+   "count": 1,
+   "dates": [
+    "2026-12-14"
    ]
   },
   {

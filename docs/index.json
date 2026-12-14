@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-13T09:19:53",
- "count": 56,
+ "updated": "2026-12-14T09:45:38",
+ "count": 57,
  "items": [
+  {
+   "id": "paul-martin-canada-s-21st-prime-minister",
+   "date": "2026-12-14",
+   "title_zh": "保罗·马丁：加拿大第21任总理、“G20之父”逝世，享年88岁",
+   "summary": "这是 The Conversation 为加拿大前总理保罗·马丁去世所写的评述性讣闻。文章按时间线交代了他从财政部长到总理的政治轨迹：任财长时消灭赤字、连年盈余；任总理却只执掌两年零56天，任内经历少数政府、2004年大选与2006年败选。作者的核心判断是——他接手时“牌面”本就极差（选民求变、执政党包袱沉重、右翼完成合并），而他本人也始终没能把“偏左的自由党人”和“大幅削减开支的财长”两种身份整合起来。值得读的地方在于：它示范了英语外刊如何用习语（the cards were stacked against、wait in the wings）和评价性措辞，在不直接表态的情况下给出对政治人物的盖棺定论。",
+   "vocab": [
+    {
+     "word": "the cards were stacked against sb",
+     "pos": "idiom",
+     "phonetic": "/ðə kɑːdz wə stækt əˈɡenst/",
+     "meaning_zh": "形势对某人极为不利；某人从一开始就处在劣势（字面“牌被人做了手脚”）",
+     "example_en": "Like some others who stepped into the Prime Minister's Office immediately following the retirement of a long-serving leader of the same party — such as Liberal John Turner in 1984 and Conservative Kim Campbell in 1993 — the cards were stacked against Martin.",
+     "example_zh": "与另外一些人的处境相似——比如1984年的自由党人约翰·特纳、1993年的保守党人金·坎贝尔，他们都是在本党一位长期执政的领袖退休后立刻接掌总理府的——马丁面对的形势同样不利。"
+    },
+    {
+     "word": "mitigate",
+     "pos": "v.",
+     "phonetic": "/ˈmɪtɪɡeɪt/",
+     "meaning_zh": "减轻、缓解（不良后果或影响）",
+     "example_en": "Voters were itching for a change of governing party, and there was little Martin could do to mitigate the baggage accumulated by a party in power for a decade in three successive majority governments.",
+     "example_zh": "选民渴望换一个执政党，而一个连续三届多数政府、执政长达十年的政党所积累的包袱，马丁几乎无力化解。"
+    },
+    {
+     "word": "baggage",
+     "pos": "n.",
+     "phonetic": "/ˈbæɡɪdʒ/",
+     "meaning_zh": "（比喻）历史包袱、负面遗留问题；本义“行李”",
+     "example_en": "Voters were itching for a change of governing party, and there was little Martin could do to mitigate the baggage accumulated by a party in power for a decade in three successive majority governments.",
+     "example_zh": "选民渴望换一个执政党，而一个连续三届多数政府、执政长达十年的政党所积累的包袱，马丁几乎无力化解。"
+    },
+    {
+     "word": "pay tribute to",
+     "pos": "phrase",
+     "phonetic": "/peɪ ˈtrɪbjuːt tə/",
+     "meaning_zh": "向……致敬、公开赞扬（常用于悼念或纪念场合）",
+     "example_en": "Prime Minister Mark Carney paid tribute to Martin in a statement.",
+     "example_zh": "总理马克·卡尼在一份声明中向马丁致敬。"
+    },
+    {
+     "word": "accrue",
+     "pos": "v.",
+     "phonetic": "/əˈkruː/",
+     "meaning_zh": "（逐渐）积累、聚拢（支持、利益、权利等）",
+     "example_en": "As the second most powerful Liberal, Martin gradually accrued support from MPs and party members in the hope of ascending to the party leadership and the Prime Minister's Office.",
+     "example_zh": "作为自由党内的二号人物，马丁逐渐积累了议员和党员的支持，希望有朝一日登上党魁之位、入主总理府。"
+    },
+    {
+     "word": "precarious",
+     "pos": "adj.",
+     "phonetic": "/prɪˈkeəriəs/",
+     "meaning_zh": "不稳固的、随时可能出问题的",
+     "example_en": "Although Martin frequently clashed with Chretien, the two men saw enough benefit to their precarious partnership for it to last nearly a decade.",
+     "example_zh": "尽管马丁与克雷蒂安屡有冲突，但两人都从这段脆弱的伙伴关系中看到了足够的好处，使它维持了近十年。"
+    },
+    {
+     "word": "notwithstanding",
+     "pos": "prep.",
+     "phonetic": "/ˌnɒtwɪθˈstændɪŋ/",
+     "meaning_zh": "尽管、虽然（较正式，可置于句首或句末）",
+     "example_en": "Notwithstanding the cuts, Martin — like his father — believed in an activist role for government and represented the progressive wing of the Liberal Party.",
+     "example_zh": "尽管削减开支，马丁和父亲一样，相信政府应发挥积极作用，代表着自由党内的进步派。"
+    },
+    {
+     "word": "wait in the wings",
+     "pos": "idiom",
+     "phonetic": "/weɪt ɪn ðə wɪŋz/",
+     "meaning_zh": "（在幕后）静候时机、随时准备接位（源自舞台的“侧幕”）",
+     "example_en": "By 2002, Martin had lost patience waiting in the wings and resigned as finance minister when it become obvious that Chretien would not voluntarily leave office, especially after winning a third majority government.",
+     "example_zh": "到2002年，马丁已失去“坐等机会”的耐心；当克雷蒂安显然不会主动卸任——尤其是在赢得第三届多数政府之后——他辞去了财长职务。"
+    },
+    {
+     "word": "persona",
+     "pos": "n.",
+     "phonetic": "/pəˈsəʊnə/",
+     "meaning_zh": "（公众面前的）形象、人格面具",
+     "example_en": "Martin Jr. will be remembered for his Janus-like persona while in Ottawa.",
+     "example_zh": "小马丁在渥太华任职期间，将因其“两面神”般的形象被人记住。"
+    },
+    {
+     "word": "substantive",
+     "pos": "adj.",
+     "phonetic": "/səbˈstæntɪv/",
+     "meaning_zh": "实质性的、有实际内容的（相对“形式上的”）",
+     "example_en": "The substantive achievement of the Martin government was a set of agreements between the federal government, provinces and many Indigenous nations.",
+     "example_zh": "马丁政府最实质的成就是联邦政府、各省与许多原住民族达成的一系列协议。"
+    }
+   ],
+   "source": "The Conversation",
+   "word_count": 885,
+   "level": "C1"
+  },
   {
    "id": "data-centers-are-eyesores-better-design",
    "date": "2026-12-13",
