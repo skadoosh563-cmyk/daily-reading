@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-14T09:45:38",
- "count": 57,
+ "updated": "2026-12-15T15:43:20",
+ "count": 58,
  "items": [
+  {
+   "id": "cyberattack-leaves-shelves-empty-and-hal",
+   "date": "2026-12-15",
+   "title_zh": "网络攻击导致澳大利亚 Woolworths 超市货架空空并暂停网购",
+   "summary": "文章报道澳大利亚最大连锁超市 Woolworths 遭网络攻击，约1400万客户记录被泄露并出现在暗网。公司为控制风险关闭部分系统，导致网购暂停、物流和超市供货受扰，货架出现空缺，并造成巨额损失。影响还波及上游食品供应商，如鸡肉供应商撤回利润预期、蔬菜种植者被迫打折。新西兰虽未泄露消费者信息，也出现网购不可用和供应中断，政府还发布技术中断应急指南。文章适合学习商业、网络安全和供应链报道中的常用表达。",
+   "vocab": [
+    {
+     "word": "wrought havoc on",
+     "pos": "phr.",
+     "phonetic": "/rɔːt ˈhævək ɒn/",
+     "meaning_zh": "对……造成严重破坏",
+     "example_en": "Australian shoppers are facing empty shelves at the country's biggest grocery store chain a week after cyberattacks targeting Woolworths exposed customer data and wrought havoc on logistics.",
+     "example_zh": "在针对 Woolworths 的网络攻击暴露客户数据并严重扰乱物流一周后，澳大利亚消费者正面临该国最大连锁超市货架空空的问题。"
+    },
+    {
+     "word": "contain",
+     "pos": "v.",
+     "phonetic": "/kənˈteɪn/",
+     "meaning_zh": "控制，遏制（数据泄露）",
+     "example_en": "The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars.",
+     "example_zh": "公司为控制数据泄露所做的努力迫使其暂停网购，扰乱了向超市配送食品，并使其损失数千万美元。"
+    },
+    {
+     "word": "halt",
+     "pos": "v.",
+     "phonetic": "/hɔːlt/",
+     "meaning_zh": "停止，暂停",
+     "example_en": "The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars.",
+     "example_zh": "公司为控制数据泄露所做的努力迫使其暂停网购，扰乱了向超市配送食品，并使其损失数千万美元。"
+    },
+    {
+     "word": "take a hit",
+     "pos": "phr.",
+     "phonetic": "/teɪk ə hɪt/",
+     "meaning_zh": "遭受损失，受到打击",
+     "example_en": "The company told the Australian Stock Exchange on Monday that it had taken a hit of 180 million Australian dollars ($116 million) since the breach and warned of ongoing losses until ecommerce and logistics operations were restored.",
+     "example_zh": "该公司周一向澳大利亚证券交易所表示，自泄露事件以来已遭受1.8亿澳元（1.16亿美元）的损失，并警告在电子商务和物流业务恢复之前损失仍将持续。"
+    },
+    {
+     "word": "ongoing",
+     "pos": "adj.",
+     "phonetic": "/ˈɒnɡəʊɪŋ/",
+     "meaning_zh": "持续的，仍在进行的",
+     "example_en": "The company told the Australian Stock Exchange on Monday that it had taken a hit of 180 million Australian dollars ($116 million) since the breach and warned of ongoing losses until ecommerce and logistics operations were restored.",
+     "example_zh": "该公司周一向澳大利亚证券交易所表示，自泄露事件以来已遭受1.8亿澳元（1.16亿美元）的损失，并警告在电子商务和物流业务恢复之前损失仍将持续。"
+    },
+    {
+     "word": "shuttered",
+     "pos": "adj.",
+     "phonetic": "/ˈʃʌtəd/",
+     "meaning_zh": "关闭的，停业的",
+     "example_en": "The company is not related to the now-shuttered Woolworth department stores in the U.S.",
+     "example_zh": "该公司与美国现已关闭的 Woolworth 百货商店无关。"
+    },
+    {
+     "word": "draw attention",
+     "pos": "phr.",
+     "phonetic": "/drɔː əˈtenʃn/",
+     "meaning_zh": "引起关注",
+     "example_en": "However, the Woolworths breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves.",
+     "example_zh": "然而，Woolworths 的泄露事件在澳大利亚全国及邻国新西兰引起关注，因为它威胁到一件最基本的事：超市货架上的食品。"
+    },
+    {
+     "word": "scarce",
+     "pos": "adj.",
+     "phonetic": "/skeəs/",
+     "meaning_zh": "短缺的，稀缺的",
+     "example_en": "Fruit, vegetables, milk and meat are most scarce",
+     "example_zh": "水果、蔬菜、牛奶和肉类最为短缺。"
+    },
+    {
+     "word": "retract",
+     "pos": "v.",
+     "phonetic": "/rɪˈtrækt/",
+     "meaning_zh": "撤回，收回",
+     "example_en": "Australia's biggest chicken supplier Inghams on Tuesday retracted its November profit outlook for the fiscal year ending in June 2027, saying in a statement to the Australian Stock Exchange that it expected to take a hit of up to AU$20 million largely due to the Woolworths attack.",
+     "example_zh": "澳大利亚最大鸡肉供应商 Inghams 周二撤回了其截至2027年6月的财年11月利润预期，并在给澳大利亚证券交易所的声明中表示，预计将遭受最高2000万澳元的损失，主要原因是 Woolworths 遭攻击。"
+    },
+    {
+     "word": "bound for",
+     "pos": "phr.",
+     "phonetic": "/baʊnd fɔː/",
+     "meaning_zh": "运往，开往",
+     "example_en": "Some Australian vegetable growers told local news outlets that truckloads of produce bound for Woolworths distribution centers had been returned, forcing producers to sell it at a discount or risk letting it spoil.",
+     "example_zh": "一些澳大利亚蔬菜种植者告诉当地媒体，运往 Woolworths 配送中心的数卡车农产品被退回，迫使生产商打折出售，否则就要冒农产品腐烂的风险。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 638,
+   "level": "B2"
+  },
   {
    "id": "paul-martin-canada-s-21st-prime-minister",
    "date": "2026-12-14",

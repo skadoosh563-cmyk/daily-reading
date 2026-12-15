@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T09:45:38",
- "count": 545,
+ "updated": "2026-12-15T15:43:20",
+ "count": 554,
  "vocab": [
   {
    "word": "amid",
@@ -275,6 +275,17 @@
    "dates": [
     "2026-11-14",
     "2026-11-21"
+   ]
+  },
+  {
+   "word": "take a hit",
+   "pos": "phrase",
+   "phonetic": "/teɪk ə hɪt/",
+   "meaning_zh": "遭受打击；受到负面影响",
+   "count": 2,
+   "dates": [
+    "2026-10-24",
+    "2026-12-15"
    ]
   },
   {
@@ -1002,6 +1013,16 @@
    ]
   },
   {
+   "word": "bound for",
+   "pos": "phr.",
+   "phonetic": "/baʊnd fɔː/",
+   "meaning_zh": "运往，开往",
+   "count": 1,
+   "dates": [
+    "2026-12-15"
+   ]
+  },
+  {
    "word": "breach",
    "pos": "n.",
    "phonetic": "/briːtʃ/",
@@ -1389,6 +1410,16 @@
    "count": 1,
    "dates": [
     "2026-12-08"
+   ]
+  },
+  {
+   "word": "contain",
+   "pos": "v.",
+   "phonetic": "/kənˈteɪn/",
+   "meaning_zh": "控制，遏制（数据泄露）",
+   "count": 1,
+   "dates": [
+    "2026-12-15"
    ]
   },
   {
@@ -1789,6 +1820,16 @@
    "count": 1,
    "dates": [
     "2026-11-09"
+   ]
+  },
+  {
+   "word": "draw attention",
+   "pos": "phr.",
+   "phonetic": "/drɔː əˈtenʃn/",
+   "meaning_zh": "引起关注",
+   "count": 1,
+   "dates": [
+    "2026-12-15"
    ]
   },
   {
@@ -2429,6 +2470,16 @@
    "count": 1,
    "dates": [
     "2026-10-29"
+   ]
+  },
+  {
+   "word": "halt",
+   "pos": "v.",
+   "phonetic": "/hɔːlt/",
+   "meaning_zh": "停止，暂停",
+   "count": 1,
+   "dates": [
+    "2026-12-15"
    ]
   },
   {
@@ -3392,6 +3443,16 @@
    ]
   },
   {
+   "word": "ongoing",
+   "pos": "adj.",
+   "phonetic": "/ˈɒnɡəʊɪŋ/",
+   "meaning_zh": "持续的，仍在进行的",
+   "count": 1,
+   "dates": [
+    "2026-12-15"
+   ]
+  },
+  {
    "word": "opportunity cost",
    "pos": "n. phr.",
    "phonetic": "/ˌɒpəˈtjuːnəti kɒst/",
@@ -4212,6 +4273,16 @@
    ]
   },
   {
+   "word": "retract",
+   "pos": "v.",
+   "phonetic": "/rɪˈtrækt/",
+   "meaning_zh": "撤回，收回",
+   "count": 1,
+   "dates": [
+    "2026-12-15"
+   ]
+  },
+  {
    "word": "revise",
    "pos": "v.",
    "phonetic": "/rɪˈvaɪz/",
@@ -4309,6 +4380,16 @@
    "count": 1,
    "dates": [
     "2026-11-13"
+   ]
+  },
+  {
+   "word": "scarce",
+   "pos": "adj.",
+   "phonetic": "/skeəs/",
+   "meaning_zh": "短缺的，稀缺的",
+   "count": 1,
+   "dates": [
+    "2026-12-15"
    ]
   },
   {
@@ -4489,6 +4570,16 @@
    "count": 1,
    "dates": [
     "2026-10-23"
+   ]
+  },
+  {
+   "word": "shuttered",
+   "pos": "adj.",
+   "phonetic": "/ˈʃʌtəd/",
+   "meaning_zh": "关闭的，停业的",
+   "count": 1,
+   "dates": [
+    "2026-12-15"
    ]
   },
   {
@@ -4869,16 +4960,6 @@
    "count": 1,
    "dates": [
     "2026-11-02"
-   ]
-  },
-  {
-   "word": "take a hit",
-   "pos": "phrase",
-   "phonetic": "/teɪk ə hɪt/",
-   "meaning_zh": "遭受打击；受到负面影响",
-   "count": 1,
-   "dates": [
-    "2026-10-24"
    ]
   },
   {
@@ -5479,6 +5560,16 @@
    "count": 1,
    "dates": [
     "2026-10-30"
+   ]
+  },
+  {
+   "word": "wrought havoc on",
+   "pos": "phr.",
+   "phonetic": "/rɔːt ˈhævək ɒn/",
+   "meaning_zh": "对……造成严重破坏",
+   "count": 1,
+   "dates": [
+    "2026-12-15"
    ]
   }
  ]
