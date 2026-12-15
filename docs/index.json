@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-15T15:43:20",
- "count": 58,
+ "updated": "2026-12-15T17:08:08",
+ "count": 59,
  "items": [
+  {
+   "id": "a-fake-job-offer-led-a-couple-into-the-w",
+   "date": "2026-12-16",
+   "title_zh": "一份虚假的工作邀约，把一对情侣带进了东南亚的诈骗园区",
+   "summary": "文章以一对泰国年轻情侣的亲身经历切入：他们被一则看似普通的社交媒体招聘广告骗到柬埔寨，被关押七天，被迫交出银行账户用于转移诈骗赃款。报道随后把镜头拉远，说明这类诈骗园区已发展成建立在人口贩运之上的数十亿美元产业，受害者来自至少80个国家，美国人的损失逐年攀升。文章还介绍了美国成立打击特遣队、实施制裁等应对措施，以及缅甸内战如何让救援工作难上加难。全文叙事与数据结合，是练习外刊新闻英语、积累犯罪与执法类词汇的好材料。",
+   "vocab": [
+    {
+     "word": "ordeal",
+     "pos": "n.",
+     "phonetic": "/ɔːrˈdiːl/",
+     "meaning_zh": "磨难；痛苦的经历",
+     "example_en": "The couple told NPR about their ordeal at the Bangkok headquarters of Thailand's Department of Special Investigation, the country's equivalent of the FBI.",
+     "example_zh": "这对情侣在泰国特别调查厅（相当于美国的联邦调查局）曼谷总部向 NPR 讲述了他们的遭遇。"
+    },
+    {
+     "word": "reprisal",
+     "pos": "n.",
+     "phonetic": "/rɪˈpraɪzl/",
+     "meaning_zh": "报复；报复行动",
+     "example_en": "They asked not to be identified because they feared reprisals from the criminal gang involved.",
+     "example_zh": "他们要求匿名，因为担心遭到涉案犯罪团伙的报复。"
+    },
+    {
+     "word": "syndicate",
+     "pos": "n.",
+     "phonetic": "/ˈsɪndɪkət/",
+     "meaning_zh": "（犯罪）集团；辛迪加",
+     "example_en": "They were now unwilling participants in a sprawling crime network run largely by Chinese syndicates, which traffics people into compounds across Southeast Asia and then forces them to defraud victims worldwide.",
+     "example_zh": "他们如今成了一场庞大犯罪网络中不情愿的参与者——这个网络主要由中国的犯罪集团操控，把人口贩运到东南亚各地的园区，再强迫他们对全球的受害者实施诈骗。"
+    },
+    {
+     "word": "defraud",
+     "pos": "v.",
+     "phonetic": "/dɪˈfrɔːd/",
+     "meaning_zh": "诈骗；骗取（某人）财物",
+     "example_en": "…which traffics people into compounds across Southeast Asia and then forces them to defraud victims worldwide.",
+     "example_zh": "……把人口贩运到东南亚各地的园区，再强迫他们对全球的受害者实施诈骗。"
+    },
+    {
+     "word": "racket",
+     "pos": "n.",
+     "phonetic": "/ˈrækɪt/",
+     "meaning_zh": "非法勾当；诈骗行当",
+     "example_en": "The racket has grown into a multibillion-dollar industry with a global reach, increasingly targeting victims in the United States.",
+     "example_zh": "这门“生意”已经发展成一个触角遍及全球、规模达数十亿美元的产业，并且越来越多地把目标对准美国的受害者。"
+    },
+    {
+     "word": "bogus",
+     "pos": "adj.",
+     "phonetic": "/ˈboʊɡəs/",
+     "meaning_zh": "虚假的；伪造的",
+     "example_en": "Many of these scams begin by building relationships with victims, before persuading them to invest in bogus financial opportunities.",
+     "example_zh": "许多这类骗局都从与受害者建立关系开始，然后说服他们投资虚假的金融项目。"
+    },
+    {
+     "word": "lure",
+     "pos": "v.",
+     "phonetic": "/lʊr/",
+     "meaning_zh": "引诱；诱骗",
+     "example_en": "…says more than 10,000 Thais have ended up in scam compounds after being lured by fake job offers.",
+     "example_zh": "……说已有超过 1 万名泰国人在被虚假招聘诱骗后落入诈骗园区。"
+    },
+    {
+     "word": "captor",
+     "pos": "n.",
+     "phonetic": "/ˈkæptər/",
+     "meaning_zh": "抓捕者；看守者",
+     "example_en": "Workers who refuse to participate in the scams or fail to meet targets imposed by their captors can face beatings, electric shocks, confinement and other forms of abuse.",
+     "example_zh": "拒绝参与诈骗或达不到看守所设指标的工人，可能遭到殴打、电击、关禁闭以及其他形式的虐待。"
+    },
+    {
+     "word": "junta",
+     "pos": "n.",
+     "phonetic": "/ˈhʊntə/",
+     "meaning_zh": "军政府；军人执政团",
+     "example_en": "Myanmar's military-led junta did raid and demolish some scam compound buildings from late 2025 to mid-2026.",
+     "example_zh": "缅甸军政府确实在 2025 年底至 2026 年中突击搜查并拆毁了一些诈骗园区建筑。"
+    },
+    {
+     "word": "crackdown",
+     "pos": "n.",
+     "phonetic": "/ˈkrækdaʊn/",
+     "meaning_zh": "严厉打击；整治行动",
+     "example_en": "Jinmonca says the targeted compounds had simply relocated after the raids, adding that the crackdown \"wasn't 100% genuine.\"",
+     "example_zh": "金蒙卡说，被打击的园区只是转移了地方，并称这场打击“并非百分之百真心”。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 877,
+   "level": "B2"
+  },
   {
    "id": "cyberattack-leaves-shelves-empty-and-hal",
    "date": "2026-12-15",

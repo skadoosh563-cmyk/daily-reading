@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T15:43:20",
- "count": 554,
+ "updated": "2026-12-15T17:08:08",
+ "count": 564,
  "vocab": [
   {
    "word": "amid",
@@ -1003,6 +1003,16 @@
    ]
   },
   {
+   "word": "bogus",
+   "pos": "adj.",
+   "phonetic": "/ˈboʊɡəs/",
+   "meaning_zh": "虚假的；伪造的",
+   "count": 1,
+   "dates": [
+    "2026-12-16"
+   ]
+  },
+  {
    "word": "bollards",
    "pos": "n.",
    "phonetic": "/ˈbɒlədz/",
@@ -1200,6 +1210,16 @@
    "count": 1,
    "dates": [
     "2026-10-27"
+   ]
+  },
+  {
+   "word": "captor",
+   "pos": "n.",
+   "phonetic": "/ˈkæptər/",
+   "meaning_zh": "抓捕者；看守者",
+   "count": 1,
+   "dates": [
+    "2026-12-16"
    ]
   },
   {
@@ -1473,6 +1493,16 @@
    ]
   },
   {
+   "word": "crackdown",
+   "pos": "n.",
+   "phonetic": "/ˈkrækdaʊn/",
+   "meaning_zh": "严厉打击；整治行动",
+   "count": 1,
+   "dates": [
+    "2026-12-16"
+   ]
+  },
+  {
    "word": "creaking",
    "pos": "adj.",
    "phonetic": "/ˈkriːkɪŋ/",
@@ -1600,6 +1630,16 @@
    "count": 1,
    "dates": [
     "2026-10-23"
+   ]
+  },
+  {
+   "word": "defraud",
+   "pos": "v.",
+   "phonetic": "/dɪˈfrɔːd/",
+   "meaning_zh": "诈骗；骗取（某人）财物",
+   "count": 1,
+   "dates": [
+    "2026-12-16"
    ]
   },
   {
@@ -2963,6 +3003,16 @@
    ]
   },
   {
+   "word": "junta",
+   "pos": "n.",
+   "phonetic": "/ˈhʊntə/",
+   "meaning_zh": "军政府；军人执政团",
+   "count": 1,
+   "dates": [
+    "2026-12-16"
+   ]
+  },
+  {
    "word": "keep a low profile",
    "pos": "phrase",
    "phonetic": "/kiːp ə ləʊ ˈprəʊfaɪl/",
@@ -3180,6 +3230,16 @@
    "count": 1,
    "dates": [
     "2026-12-13"
+   ]
+  },
+  {
+   "word": "lure",
+   "pos": "v.",
+   "phonetic": "/lʊr/",
+   "meaning_zh": "引诱；诱骗",
+   "count": 1,
+   "dates": [
+    "2026-12-16"
    ]
   },
   {
@@ -3480,6 +3540,16 @@
    "count": 1,
    "dates": [
     "2026-11-15"
+   ]
+  },
+  {
+   "word": "ordeal",
+   "pos": "n.",
+   "phonetic": "/ɔːrˈdiːl/",
+   "meaning_zh": "磨难；痛苦的经历",
+   "count": 1,
+   "dates": [
+    "2026-12-16"
    ]
   },
   {
@@ -4043,6 +4113,16 @@
    ]
   },
   {
+   "word": "racket",
+   "pos": "n.",
+   "phonetic": "/ˈrækɪt/",
+   "meaning_zh": "非法勾当；诈骗行当",
+   "count": 1,
+   "dates": [
+    "2026-12-16"
+   ]
+  },
+  {
    "word": "rally behind",
    "pos": "phrasal v.",
    "phonetic": "/ˈræli bɪˈhaɪnd/",
@@ -4220,6 +4300,16 @@
    "count": 1,
    "dates": [
     "2026-10-21"
+   ]
+  },
+  {
+   "word": "reprisal",
+   "pos": "n.",
+   "phonetic": "/rɪˈpraɪzl/",
+   "meaning_zh": "报复；报复行动",
+   "count": 1,
+   "dates": [
+    "2026-12-16"
    ]
   },
   {
@@ -4950,6 +5040,16 @@
    "count": 1,
    "dates": [
     "2026-11-07"
+   ]
+  },
+  {
+   "word": "syndicate",
+   "pos": "n.",
+   "phonetic": "/ˈsɪndɪkət/",
+   "meaning_zh": "（犯罪）集团；辛迪加",
+   "count": 1,
+   "dates": [
+    "2026-12-16"
    ]
   },
   {
