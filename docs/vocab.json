@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-15T17:08:08",
- "count": 564,
+ "updated": "2026-12-17T01:56:58",
+ "count": 573,
  "vocab": [
+  {
+   "word": "set aside",
+   "pos": "phrase",
+   "phonetic": "/set əˈsaɪd/",
+   "meaning_zh": "搁置；保留（以备处理）",
+   "count": 3,
+   "dates": [
+    "2026-11-03",
+    "2026-11-08",
+    "2026-12-17"
+   ]
+  },
   {
    "word": "amid",
    "pos": "prep.",
@@ -220,17 +232,6 @@
    "dates": [
     "2026-10-24",
     "2026-10-26"
-   ]
-  },
-  {
-   "word": "set aside",
-   "pos": "phrase",
-   "phonetic": "/set əˈsaɪd/",
-   "meaning_zh": "搁置；保留（以备处理）",
-   "count": 2,
-   "dates": [
-    "2026-11-03",
-    "2026-11-08"
    ]
   },
   {
@@ -770,6 +771,16 @@
    "count": 1,
    "dates": [
     "2026-12-06"
+   ]
+  },
+  {
+   "word": "bar",
+   "pos": "v.",
+   "phonetic": "/bɑːr/",
+   "meaning_zh": "禁止（某人）参加；阻止",
+   "count": 1,
+   "dates": [
+    "2026-12-17"
    ]
   },
   {
@@ -3093,6 +3104,16 @@
    ]
   },
   {
+   "word": "lavish",
+   "pos": "adj.",
+   "phonetic": "/ˈlævɪʃ/",
+   "meaning_zh": "奢华的；盛大的",
+   "count": 1,
+   "dates": [
+    "2026-12-17"
+   ]
+  },
+  {
    "word": "lawful permanent resident",
    "pos": "n.",
    "phonetic": "/ˈlɔːfl ˈpɜːmənənt ˈrezɪdənt/",
@@ -3120,6 +3141,16 @@
    "count": 1,
    "dates": [
     "2026-11-28"
+   ]
+  },
+  {
+   "word": "leave ... in place",
+   "pos": "v. phrase",
+   "phonetic": "/liːv ɪn pleɪs/",
+   "meaning_zh": "保留（法律、措施等）不动；维持现状",
+   "count": 1,
+   "dates": [
+    "2026-12-17"
    ]
   },
   {
@@ -3263,6 +3294,16 @@
    ]
   },
   {
+   "word": "make its way into",
+   "pos": "v. phrase",
+   "phonetic": "/meɪk ɪts weɪ ˈɪntuː/",
+   "meaning_zh": "逐渐进入；得以进入",
+   "count": 1,
+   "dates": [
+    "2026-12-17"
+   ]
+  },
+  {
    "word": "make landfall",
    "pos": "phrase",
    "phonetic": "/meɪk ˈlændfɔːl/",
@@ -3363,6 +3404,16 @@
    ]
   },
   {
+   "word": "navigate",
+   "pos": "v.",
+   "phonetic": "/ˈnævɪɡeɪt/",
+   "meaning_zh": "应对；在复杂情况中摸索前行",
+   "count": 1,
+   "dates": [
+    "2026-12-17"
+   ]
+  },
+  {
    "word": "neck and neck",
    "pos": "phrase",
    "phonetic": "/ˌnek ən ˈnek/",
@@ -3390,6 +3441,16 @@
    "count": 1,
    "dates": [
     "2026-11-04"
+   ]
+  },
+  {
+   "word": "notable absences",
+   "pos": "n. phrase",
+   "phonetic": "/ˈnoʊtəbəl ˈæbsənsɪz/",
+   "meaning_zh": "引人注目的缺席；多位重要人物未到场",
+   "count": 1,
+   "dates": [
+    "2026-12-17"
    ]
   },
   {
@@ -4093,6 +4154,16 @@
    ]
   },
   {
+   "word": "pursue a prosecution",
+   "pos": "v. phrase",
+   "phonetic": "/pərˈsuː ə ˌprɑːsɪˈkjuːʃən/",
+   "meaning_zh": "提起或推进起诉",
+   "count": 1,
+   "dates": [
+    "2026-12-17"
+   ]
+  },
+  {
    "word": "push back against",
    "pos": "phrase",
    "phonetic": "/pʊʃ bæk əˈɡenst/",
@@ -4533,6 +4604,16 @@
    ]
   },
   {
+   "word": "secure an indictment",
+   "pos": "v. phrase",
+   "phonetic": "/sɪˈkjʊr ən ɪnˈdaɪtmənt/",
+   "meaning_zh": "获得（大陪审团）正式起诉；争取到起诉书",
+   "count": 1,
+   "dates": [
+    "2026-12-17"
+   ]
+  },
+  {
    "word": "seek to do sth",
    "pos": "phrase",
    "phonetic": "/siːk tuː/",
@@ -4800,6 +4881,16 @@
    "count": 1,
    "dates": [
     "2026-11-19"
+   ]
+  },
+  {
+   "word": "statute of limitations",
+   "pos": "n. phrase",
+   "phonetic": "/ˈstætʃuːt əv ˌlɪmɪˈteɪʃənz/",
+   "meaning_zh": "诉讼时效",
+   "count": 1,
+   "dates": [
+    "2026-12-17"
    ]
   },
   {

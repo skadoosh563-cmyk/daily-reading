@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-15T17:08:08",
- "count": 59,
+ "updated": "2026-12-17T01:56:58",
+ "count": 60,
  "items": [
+  {
+   "id": "g20-begins-with-notable-absences-and-tee",
+   "date": "2026-12-17",
+   "title_zh": "G20峰会开幕，多位重要人物缺席；梁杰才案中一名青少年将以成年人身份受审",
+   "summary": "这是一篇NPR《Up First》早间新闻通讯，先汇总G20迈阿密峰会、科米案、公立学校张贴《十诫》和梁杰才案等当日头条，再介绍实验室培养肉的原理与争议，并给出中年自我关怀的写信练习。它值得读，因为内容覆盖政治、法律、移民案件与科技健康等多个外刊高频话题，能集中练习新闻报道中的指称、引述和背景补充表达。文章语言整体清晰，但含若干法律与政治背景词，适合B2学习者做新闻精读和句式仿写。",
+   "vocab": [
+    {
+     "word": "notable absences",
+     "pos": "n. phrase",
+     "phonetic": "/ˈnoʊtəbəl ˈæbsənsɪz/",
+     "meaning_zh": "引人注目的缺席；多位重要人物未到场",
+     "example_en": "This year's summit has notable absences, including Saudi Crown Prince Mohammed bin Salman, who skipped the event to address ongoing attacks from Iran-backed Houthi rebels in Yemen.",
+     "example_zh": "今年的峰会有多位重要人物缺席，其中包括沙特王储穆罕默德·本·萨勒曼，他因要处理伊朗支持的胡塞武装在也门持续发动的袭击而跳过此次峰会。"
+    },
+    {
+     "word": "bar",
+     "pos": "v.",
+     "phonetic": "/bɑːr/",
+     "meaning_zh": "禁止（某人）参加；阻止",
+     "example_en": "President Trump barred South Africa's President Cyril Ramaphosa from attending after a dispute over race politics.",
+     "example_zh": "特朗普总统在与南非总统西里尔·拉马福萨就种族政治发生争执后，禁止其参会。"
+    },
+    {
+     "word": "lavish",
+     "pos": "adj.",
+     "phonetic": "/ˈlævɪʃ/",
+     "meaning_zh": "奢华的；盛大的",
+     "example_en": "Trump aimed to make the summit about himself by hosting it at his Miami golf resort and throwing a lavish black-tie dinner at his Mar-a-Lago home, NPR's Emily Feng tells Up First.",
+     "example_zh": "NPR的艾米丽·冯告诉《Up First》，特朗普把峰会设在自己的迈阿密高尔夫度假村，并在海湖庄园举办盛大的黑领结晚宴，意在让峰会围绕他本人展开。"
+    },
+    {
+     "word": "pursue a prosecution",
+     "pos": "v. phrase",
+     "phonetic": "/pərˈsuː ə ˌprɑːsɪˈkjuːʃən/",
+     "meaning_zh": "提起或推进起诉",
+     "example_en": "NPR's Ryan Lucas says it is noteworthy that the Justice Department pursued a prosecution against Comey without securing a grand jury indictment, opting instead for a \"criminal information\" on the last day of the statute of limitations.",
+     "example_zh": "NPR的瑞安·卢卡斯说，值得注意的是，司法部在未获得大陪审团起诉书的情况下就推进对科米的起诉，而是在诉讼时效最后一天选择提交“刑事起诉书”。"
+    },
+    {
+     "word": "secure an indictment",
+     "pos": "v. phrase",
+     "phonetic": "/sɪˈkjʊr ən ɪnˈdaɪtmənt/",
+     "meaning_zh": "获得（大陪审团）正式起诉；争取到起诉书",
+     "example_en": "Comey's attorneys argued that the law requires the government to secure an indictment within a 10-year period.",
+     "example_zh": "科米的律师辩称，法律要求政府在10年期限内取得大陪审团起诉书。"
+    },
+    {
+     "word": "statute of limitations",
+     "pos": "n. phrase",
+     "phonetic": "/ˈstætʃuːt əv ˌlɪmɪˈteɪʃənz/",
+     "meaning_zh": "诉讼时效",
+     "example_en": "NPR's Ryan Lucas says it is noteworthy that the Justice Department pursued a prosecution against Comey without securing a grand jury indictment, opting instead for a \"criminal information\" on the last day of the statute of limitations.",
+     "example_zh": "NPR的瑞安·卢卡斯说，值得注意的是，司法部在未获得大陪审团起诉书的情况下就推进对科米的起诉，而是在诉讼时效最后一天选择提交“刑事起诉书”。"
+    },
+    {
+     "word": "leave ... in place",
+     "pos": "v. phrase",
+     "phonetic": "/liːv ɪn pleɪs/",
+     "meaning_zh": "保留（法律、措施等）不动；维持现状",
+     "example_en": "The Supreme Court left Texas and Louisiana laws in place requiring the posting of the Ten Commandments in public school classrooms.",
+     "example_zh": "最高法院保留了得克萨斯州和路易斯安那州要求在公立学校教室张贴《十诫》的法律。"
+    },
+    {
+     "word": "navigate",
+     "pos": "v.",
+     "phonetic": "/ˈnævɪɡeɪt/",
+     "meaning_zh": "应对；在复杂情况中摸索前行",
+     "example_en": "Until the Supreme Court addresses their Constitutionality, state and local courts must navigate a mix of laws, NPR's Luke Garrett says.",
+     "example_zh": "NPR的卢克·加勒特说，在最高法院解决其合宪性问题之前，州和地方法院必须在多种法律并存的情况下摸索前行。"
+    },
+    {
+     "word": "make its way into",
+     "pos": "v. phrase",
+     "phonetic": "/meɪk ɪts weɪ ˈɪntuː/",
+     "meaning_zh": "逐渐进入；得以进入",
+     "example_en": "Cultivated meat, which is grown in labs without live animals, is making its way into some restaurants.",
+     "example_zh": "实验室培养肉无需活体动物，而是在实验室中培育，如今正进入一些餐厅。"
+    },
+    {
+     "word": "set aside",
+     "pos": "phr. v.",
+     "phonetic": "/set əˈsaɪd/",
+     "meaning_zh": "放下；搁置",
+     "example_en": "Set aside perfectionism and remember it doesn't need to be beautiful.",
+     "example_zh": "放下完美主义，记住它不需要写得漂亮。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 1095,
+   "level": "B2"
+  },
   {
    "id": "a-fake-job-offer-led-a-couple-into-the-w",
    "date": "2026-12-16",
