@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-17T01:56:58",
- "count": 60,
+ "updated": "2026-12-18T01:04:44",
+ "count": 61,
  "items": [
+  {
+   "id": "commerce-secretary-howard-lutnick-testif",
+   "date": "2026-12-18",
+   "title_zh": "商务部长霍华德·卢特尼克在英伟达丑闻中出席参议院听证会",
+   "summary": "文章报道的是美国商务部长卢特尼克在参议院银行委员会听证会上接受两党议员质询的场面：围绕出口管制是否失守、监管疏漏是否纵容英伟达先进AI芯片流入中国，议员们的追问非常集中而激烈。卢特尼克在开场陈述中为特朗普政府辩护，坚称自己已收紧出口管制规则；英伟达CEO黄仁勋则卷入婚外情与走私丑闻，且本人经历辞职又复职的风波。文章还交代了国会打算在年度国防授权法案中加入三项进一步限制AI芯片出口的措施。本文政治术语密集、长句嵌套多，很适合练习处理复杂后置定语和并列介词宾语，也是理解美国出口管制议题的好材料。",
+   "vocab": [
+    {
+     "word": "a barrage of",
+     "pos": "n.",
+     "phonetic": "/ə bəˈrɑːʒ əv/",
+     "meaning_zh": "一连串的（批评、提问、指责），像接连炮轰",
+     "example_en": "Commerce Secretary Howard Lutnick is facing a barrage of bipartisan criticism at a high-stakes Senate Banking Committee hearing on Thursday.",
+     "example_zh": "商务部长霍华德·卢特尼克周四在一场备受瞩目的参议院银行委员会听证会上遭到两党人士的连番批评。"
+    },
+    {
+     "word": "high-stakes",
+     "pos": "adj.",
+     "phonetic": "/ˌhaɪ ˈsteɪks/",
+     "meaning_zh": "高风险的，影响重大、输不起的",
+     "example_en": "Commerce Secretary Howard Lutnick is facing a barrage of bipartisan criticism at a high-stakes Senate Banking Committee hearing on Thursday.",
+     "example_zh": "商务部长霍华德·卢特尼克周四在一场备受瞩目的参议院银行委员会听证会上遭到两党人士的连番批评。"
+    },
+    {
+     "word": "bipartisan",
+     "pos": "adj.",
+     "phonetic": "/ˌbaɪˈpɑːrtɪzn/",
+     "meaning_zh": "两党共同的，两党都支持的",
+     "example_en": "Three measures with bipartisan support that would further restrict sales of AI chips and related equipment have been added to a draft of the annual defense authorization bill that lawmakers hope to pass before the end of the year.",
+     "example_zh": "三项得到两党支持、将进一步限制AI芯片及相关设备销售的措施，已被加入年度国防授权法案草案，议员们希望在今年年底前通过该法案。"
+    },
+    {
+     "word": "under oath",
+     "pos": "prep. phr.",
+     "phonetic": "/ˌʌndər ˈoʊθ/",
+     "meaning_zh": "在宣誓后（作证）；依法宣誓，说假话要担法律责任",
+     "example_en": "Lutnick is the first Trump official to face questions under oath amid a widening national security scandal enveloping chipmaker Nvidia.",
+     "example_zh": "卢特尼克是首位在宣誓状态下接受质询的特朗普政府官员，此时一场不断扩大的国家安全丑闻正笼罩着芯片制造商英伟达。"
+    },
+    {
+     "word": "press sb on sth",
+     "pos": "v. phr.",
+     "phonetic": "/pres ˈsʌmbədi ɑːn/",
+     "meaning_zh": "就某事向某人紧追不放地追问、施压",
+     "example_en": "Senators are pressing Lutnick on the Commerce Department's decisions about export controls and whether oversight lapses enabled Nvidia's advanced artificial intelligence chips to be smuggled into China.",
+     "example_zh": "参议员们就商务部在出口管制方面的决定，以及监管疏漏是否让英伟达先进的人工智能芯片得以被走私到中国，向卢特尼克追问。"
+    },
+    {
+     "word": "oversight lapse",
+     "pos": "n. phr.",
+     "phonetic": "/ˈoʊvərsaɪt læps/",
+     "meaning_zh": "监管疏漏，监督上的失职或过失",
+     "example_en": "Senators are pressing Lutnick on the Commerce Department's decisions about export controls and whether oversight lapses enabled Nvidia's advanced artificial intelligence chips to be smuggled into China.",
+     "example_zh": "参议员们就商务部在出口管制方面的决定，以及监管疏漏是否让英伟达先进的人工智能芯片得以被走私到中国，向卢特尼克追问。"
+    },
+    {
+     "word": "turmoil",
+     "pos": "n.",
+     "phonetic": "/ˈtɜːrmɔɪl/",
+     "meaning_zh": "动荡，混乱，一片局面的失控",
+     "example_en": "Huang and his company have been in turmoil since the CEO admitted to an affair with a former executive at a company accused of chip smuggling, whom U.S. officials say had contact with Chinese intelligence.",
+     "example_zh": "自这位CEO承认与一家被指进行芯片走私的公司的一名前高管有婚外情以来，黄仁勋和他的公司就一直处于动荡之中；美国官员称，该前高管曾与中国情报部门有接触。"
+    },
+    {
+     "word": "reinstate",
+     "pos": "v.",
+     "phonetic": "/ˌriːɪnˈsteɪt/",
+     "meaning_zh": "使复职，恢复（某人的职位或某状态的效力）",
+     "example_en": "Huang briefly resigned from Nvidia in November but the company's board reinstated him 11 days later after the White House intervened.",
+     "example_zh": "黄仁勋曾在11月短暂辞去英伟达职务，但11天后，在白宫介入后，公司董事会恢复了其职位。"
+    },
+    {
+     "word": "compliance",
+     "pos": "n.",
+     "phonetic": "/kəmˈplaɪəns/",
+     "meaning_zh": "合规，遵守（法规、规定）；服从",
+     "example_en": "Lawmakers said Huang's testimony to multiple House and Senate committees left them with more questions than answers about Nvidia's security practices and compliance with U.S. export controls on its top chips, which are used to train and run cutting-edge AI models.",
+     "example_zh": "议员们表示，黄仁勋向众议院和参议院多个委员会所作的证词，让他们对英伟达的安全做法及其是否遵守美国对其顶级芯片的出口管制，留下的疑问多于答案；这些芯片用于训练和运行前沿AI模型。"
+    },
+    {
+     "word": "loophole",
+     "pos": "n.",
+     "phonetic": "/ˈluːphoʊl/",
+     "meaning_zh": "（法律、规定中的）漏洞，空子",
+     "example_en": "Pressure is also mounting on the Trump administration over its role in setting rules meant to prevent sensitive technology from reaching Chinese AI firms and military, and why it didn't move sooner to close loopholes that have allowed China to access restricted chips.",
+     "example_zh": "特朗普政府面临的压力也在不断加大：人们质疑它在制定旨在防止敏感技术流向中国AI企业和军队的规则方面所扮演的角色，以及它为何没有更早出手堵住那些让中国得以获取受限芯片的漏洞。"
+    }
+   ],
+   "source": "NPR · Business",
+   "word_count": 343,
+   "level": "C1"
+  },
   {
    "id": "g20-begins-with-notable-absences-and-tee",
    "date": "2026-12-17",
@@ -5402,97 +5493,6 @@
    "source": "The Guardian · World",
    "word_count": 571,
    "level": "B2"
-  },
-  {
-   "id": "we-re-still-figuring-out-the-side-effect",
-   "date": "2026-10-13",
-   "title_zh": "GLP-1 减肥药的副作用，至今仍未完全弄清",
-   "summary": "礼来与诺和诺德公布的数据显示，服用 GLP-1 类药物的超重和糖尿病人群，生物学年龄比服用安慰剂的同类人群年轻两到三岁，这让它被一些人称作“长寿药”。但与此同时，这类药物的副作用清单还在变长：胃肠道反应最常见，此外还与胰腺炎、胆结石有关，并有个案称会损伤视神经。围绕脱发、指甲异常的关联也在研究中，不过因果关系远未确立。作者特别提醒，儿童用药的数据尤其稀薄——而美国 8 至 11 岁儿童的处方量在六年间增长了 310 倍。",
-   "vocab": [
-    {
-     "word": "a raft of",
-     "pos": "量词短语",
-     "phonetic": "/ə rɑːft əv/",
-     "meaning_zh": "大量；一连串（外刊极高频，比 a lot of 正式）",
-     "example_en": "This latest announcement comes after we've seen a raft of other benefits associated with taking these drugs.",
-     "example_zh": "这则最新消息之前，我们已经看到一连串与服用这类药物相关的其他益处。"
-    },
-    {
-     "word": "placebo",
-     "pos": "n.",
-     "phonetic": "/pləˈsiːbəʊ/",
-     "meaning_zh": "安慰剂",
-     "example_en": "Overweight and diabetic people who take GLP-1s have a biological age around two to three years younger than similar individuals who take a placebo.",
-     "example_zh": "服用 GLP-1 的超重者和糖尿病患者，其生物学年龄比服用安慰剂的同类人群大约年轻两到三岁。"
-    },
-    {
-     "word": "repress",
-     "pos": "v.",
-     "phonetic": "/rɪˈpres/",
-     "meaning_zh": "抑制；压制（情绪或生理机能）",
-     "example_en": "So far, GLP-1 agonist drugs—which repress hunger—have been approved for treating diabetes, chronic kidney disease, and obesity.",
-     "example_zh": "迄今为止，能够抑制饥饿感的 GLP-1 激动剂类药物已获批用于治疗糖尿病、慢性肾病和肥胖症。"
-    },
-    {
-     "word": "gastrointestinal",
-     "pos": "adj.",
-     "phonetic": "/ˌɡæstrəʊɪnˈtestɪnl/",
-     "meaning_zh": "胃肠的",
-     "example_en": "The most common side effects are gastrointestinal—nausea, vomiting, diarrhea, and constipation.",
-     "example_zh": "最常见的副作用是胃肠道反应——恶心、呕吐、腹泻和便秘。"
-    },
-    {
-     "word": "get to grips with",
-     "pos": "短语",
-     "phonetic": "/ɡet tə ɡrɪps wɪð/",
-     "meaning_zh": "着手应对；努力弄懂（英式固定搭配，比 understand 更有“下功夫”的意味）",
-     "example_en": "We're still getting to grips with the effects of weight-loss drugs on hair and nails, too.",
-     "example_zh": "对于减肥药对头发和指甲的影响，我们也仍在摸索。"
-    },
-    {
-     "word": "adverse",
-     "pos": "adj.",
-     "phonetic": "/ˈædvɜːs/",
-     "meaning_zh": "不利的；有害的。adverse events 是药品监管领域的标准用语，即“不良事件”",
-     "example_en": "This recommendation accounts for the lack of evidence on both benefits and the potential adverse events of the different medications.",
-     "example_zh": "该建议考虑到了以下证据的缺乏：不同药物所带来的益处，以及潜在的不良事件。"
-    },
-    {
-     "word": "pediatric",
-     "pos": "adj.",
-     "phonetic": "/ˌpiːdiˈætrɪk/",
-     "meaning_zh": "儿科的（英式拼作 paediatric）",
-     "example_en": "Still, pediatric side effects will be something to watch.",
-     "example_zh": "尽管如此，儿科副作用仍值得关注。"
-    },
-    {
-     "word": "pharmacological",
-     "pos": "adj.",
-     "phonetic": "/ˌfɑːməkəˈlɒdʒɪkl/",
-     "meaning_zh": "药物（学）的；药理上的",
-     "example_en": "The organization explicitly says it does not recommend pharmacological treatment for kids under 10.",
-     "example_zh": "该组织明确表示，不建议对 10 岁以下儿童进行药物治疗。"
-    },
-    {
-     "word": "longevity",
-     "pos": "n.",
-     "phonetic": "/lɒnˈdʒevəti/",
-     "meaning_zh": "长寿；寿命",
-     "example_en": "I've heard people in the aging field describe GLP-1s as longevity drugs for a while now.",
-     "example_zh": "近来我常听衰老研究领域的人把 GLP-1 称为“长寿药”。"
-    },
-    {
-     "word": "mixed",
-     "pos": "adj.",
-     "phonetic": "/mɪkst/",
-     "meaning_zh": "（研究结果）不一致的；（评价）褒贬不一的。这个用法很多学习者不熟，外刊里极常见",
-     "example_en": "Both companies dispute the claims. Research into the link is mixed.",
-     "example_zh": "两家公司均否认上述说法。关于二者关联的研究结论并不一致。"
-    }
-   ],
-   "source": "MIT Technology Review",
-   "word_count": 699,
-   "level": "C1"
   }
  ]
 }

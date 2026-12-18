@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T01:56:58",
- "count": 573,
+ "updated": "2026-12-18T01:04:44",
+ "count": 582,
  "vocab": [
   {
    "word": "set aside",
@@ -224,6 +224,17 @@
    ]
   },
   {
+   "word": "reinstate",
+   "pos": "v.",
+   "phonetic": "/ˌriːɪnˈsteɪt/",
+   "meaning_zh": "恢复（某人）的职位",
+   "count": 2,
+   "dates": [
+    "2026-11-25",
+    "2026-12-18"
+   ]
+  },
+  {
    "word": "seize on",
    "pos": "phrase",
    "phonetic": "/siːz ɑːn/",
@@ -331,6 +342,16 @@
    "dates": [
     "2026-10-27",
     "2026-11-18"
+   ]
+  },
+  {
+   "word": "a barrage of",
+   "pos": "n.",
+   "phonetic": "/ə bəˈrɑːʒ əv/",
+   "meaning_zh": "一连串的（批评、提问、指责），像接连炮轰",
+   "count": 1,
+   "dates": [
+    "2026-12-18"
    ]
   },
   {
@@ -974,6 +995,16 @@
    ]
   },
   {
+   "word": "bipartisan",
+   "pos": "adj.",
+   "phonetic": "/ˌbaɪˈpɑːrtɪzn/",
+   "meaning_zh": "两党共同的，两党都支持的",
+   "count": 1,
+   "dates": [
+    "2026-12-18"
+   ]
+  },
+  {
    "word": "bittersweet",
    "pos": "adj.",
    "phonetic": "/ˌbɪtəˈswiːt/",
@@ -1361,6 +1392,16 @@
    "count": 1,
    "dates": [
     "2026-10-21"
+   ]
+  },
+  {
+   "word": "compliance",
+   "pos": "n.",
+   "phonetic": "/kəmˈplaɪəns/",
+   "meaning_zh": "合规，遵守（法规、规定）；服从",
+   "count": 1,
+   "dates": [
+    "2026-12-18"
    ]
   },
   {
@@ -2694,6 +2735,16 @@
    ]
   },
   {
+   "word": "high-stakes",
+   "pos": "adj.",
+   "phonetic": "/ˌhaɪ ˈsteɪks/",
+   "meaning_zh": "高风险的，影响重大、输不起的",
+   "count": 1,
+   "dates": [
+    "2026-12-18"
+   ]
+  },
+  {
    "word": "hit the ground running",
    "pos": "idiom",
    "phonetic": "/hɪt ðə ɡraʊnd ˈrʌnɪŋ/",
@@ -3244,6 +3295,16 @@
    ]
   },
   {
+   "word": "loophole",
+   "pos": "n.",
+   "phonetic": "/ˈluːphoʊl/",
+   "meaning_zh": "（法律、规定中的）漏洞，空子",
+   "count": 1,
+   "dates": [
+    "2026-12-18"
+   ]
+  },
+  {
    "word": "low pressure",
    "pos": "n.",
    "phonetic": "/ˌləʊ ˈpreʃə(r)/",
@@ -3684,6 +3745,16 @@
    ]
   },
   {
+   "word": "oversight lapse",
+   "pos": "n. phr.",
+   "phonetic": "/ˈoʊvərsaɪt læps/",
+   "meaning_zh": "监管疏漏，监督上的失职或过失",
+   "count": 1,
+   "dates": [
+    "2026-12-18"
+   ]
+  },
+  {
    "word": "overture",
    "pos": "n.",
    "phonetic": "/ˈoʊvərtʃər/",
@@ -4024,6 +4095,16 @@
    ]
   },
   {
+   "word": "press sb on sth",
+   "pos": "v. phr.",
+   "phonetic": "/pres ˈsʌmbədi ɑːn/",
+   "meaning_zh": "就某事向某人紧追不放地追问、施压",
+   "count": 1,
+   "dates": [
+    "2026-12-18"
+   ]
+  },
+  {
    "word": "pretext",
    "pos": "n.",
    "phonetic": "/ˈpriːtekst/",
@@ -4321,16 +4402,6 @@
    "count": 1,
    "dates": [
     "2026-11-17"
-   ]
-  },
-  {
-   "word": "reinstate",
-   "pos": "v.",
-   "phonetic": "/ˌriːɪnˈsteɪt/",
-   "meaning_zh": "恢复（某人）的职位",
-   "count": 1,
-   "dates": [
-    "2026-11-25"
    ]
   },
   {
@@ -5354,6 +5425,16 @@
    ]
   },
   {
+   "word": "turmoil",
+   "pos": "n.",
+   "phonetic": "/ˈtɜːrmɔɪl/",
+   "meaning_zh": "动荡，混乱，一片局面的失控",
+   "count": 1,
+   "dates": [
+    "2026-12-18"
+   ]
+  },
+  {
    "word": "turn of phrase",
    "pos": "n. phrase",
    "phonetic": "/tɜːrn əv freɪz/",
@@ -5371,6 +5452,16 @@
    "count": 1,
    "dates": [
     "2026-11-25"
+   ]
+  },
+  {
+   "word": "under oath",
+   "pos": "prep. phr.",
+   "phonetic": "/ˌʌndər ˈoʊθ/",
+   "meaning_zh": "在宣誓后（作证）；依法宣誓，说假话要担法律责任",
+   "count": 1,
+   "dates": [
+    "2026-12-18"
    ]
   },
   {
