@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T01:04:44",
- "count": 582,
+ "updated": "2026-12-19T01:01:27",
+ "count": 592,
  "vocab": [
   {
    "word": "set aside",
@@ -342,6 +342,16 @@
    "dates": [
     "2026-10-27",
     "2026-11-18"
+   ]
+  },
+  {
+   "word": "AI slop",
+   "pos": "n.",
+   "phonetic": "/ˌeɪ ˈaɪ slɒp/",
+   "meaning_zh": "AI 生成的垃圾内容；粗制滥造的 AI 内容",
+   "count": 1,
+   "dates": [
+    "2026-12-19"
    ]
   },
   {
@@ -1265,6 +1275,16 @@
    ]
   },
   {
+   "word": "capture the zeitgeist",
+   "pos": "phrase",
+   "phonetic": "/ˈkæptʃə ðə ˈzaɪtɡaɪst/",
+   "meaning_zh": "抓住时代精神；反映时代情绪",
+   "count": 1,
+   "dates": [
+    "2026-12-19"
+   ]
+  },
+  {
    "word": "carve-up",
    "pos": "n.",
    "phonetic": "/ˈkɑːv ʌp/",
@@ -2185,6 +2205,16 @@
    ]
   },
   {
+   "word": "feast one's eyes on",
+   "pos": "phrase",
+   "phonetic": "/fiːst wʌnz aɪz ɒn/",
+   "meaning_zh": "尽情欣赏；大饱眼福",
+   "count": 1,
+   "dates": [
+    "2026-12-19"
+   ]
+  },
+  {
    "word": "ferry",
    "pos": "v.",
    "phonetic": "/ˈferi/",
@@ -2565,6 +2595,16 @@
    ]
   },
   {
+   "word": "hail",
+   "pos": "v.",
+   "phonetic": "/heɪl/",
+   "meaning_zh": "称赞；把……誉为",
+   "count": 1,
+   "dates": [
+    "2026-12-19"
+   ]
+  },
+  {
    "word": "halt",
    "pos": "v.",
    "phonetic": "/hɔːlt/",
@@ -2895,6 +2935,16 @@
    ]
   },
   {
+   "word": "in passing",
+   "pos": "phrase",
+   "phonetic": "/ɪn ˈpæsɪŋ/",
+   "meaning_zh": "顺便地；随口地",
+   "count": 1,
+   "dates": [
+    "2026-12-19"
+   ]
+  },
+  {
    "word": "in plain sight",
    "pos": "phr.",
    "phonetic": "/ɪn pleɪn saɪt/",
@@ -2902,6 +2952,16 @@
    "count": 1,
    "dates": [
     "2026-11-27"
+   ]
+  },
+  {
+   "word": "in rapid succession",
+   "pos": "phrase",
+   "phonetic": "/ɪn ˈræpɪd səkˈseʃn/",
+   "meaning_zh": "接连不断地；一口气地",
+   "count": 1,
+   "dates": [
+    "2026-12-19"
    ]
   },
   {
@@ -3552,6 +3612,16 @@
    "count": 1,
    "dates": [
     "2026-10-26"
+   ]
+  },
+  {
+   "word": "off-beat",
+   "pos": "adj.",
+   "phonetic": "/ˌɒf ˈbiːt/",
+   "meaning_zh": "另类的；非传统的",
+   "count": 1,
+   "dates": [
+    "2026-12-19"
    ]
   },
   {
@@ -4582,6 +4652,16 @@
    "count": 1,
    "dates": [
     "2026-10-31"
+   ]
+  },
+  {
+   "word": "run with it",
+   "pos": "phrase",
+   "phonetic": "/rʌn wɪð ɪt/",
+   "meaning_zh": "采纳并付诸行动；放手去做",
+   "count": 1,
+   "dates": [
+    "2026-12-19"
    ]
   },
   {
@@ -5675,6 +5755,16 @@
    ]
   },
   {
+   "word": "virality",
+   "pos": "n.",
+   "phonetic": "/vaɪˈræləti/",
+   "meaning_zh": "病毒式传播；走红",
+   "count": 1,
+   "dates": [
+    "2026-12-19"
+   ]
+  },
+  {
    "word": "volatile",
    "pos": "adj.",
    "phonetic": "/ˈvɒlətaɪl/",
@@ -5762,6 +5852,16 @@
    "count": 1,
    "dates": [
     "2026-11-25"
+   ]
+  },
+  {
+   "word": "weigh in",
+   "pos": "phrase",
+   "phonetic": "/weɪ ɪn/",
+   "meaning_zh": "发表意见；加入讨论",
+   "count": 1,
+   "dates": [
+    "2026-12-19"
    ]
   },
   {

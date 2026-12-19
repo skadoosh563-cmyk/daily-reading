@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-18T01:04:44",
- "count": 61,
+ "updated": "2026-12-19T01:01:27",
+ "count": 62,
  "items": [
+  {
+   "id": "a-blue-5-gallon-bucket-went-viral-over-t",
+   "date": "2026-12-19",
+   "title_zh": "一个蓝色五加仑水桶周末走红网络。没错，就是一个水桶",
+   "summary": "这篇 NPR 商业报道讲的是：一款名为 MultiPail 的蓝色五加仑水桶在 Bluesky 上意外走红，网友从调侃变成近乎崇拜。创始人卡特·纳尔逊介绍了它的六项改进，比如内置簸箕口、油漆托盘、壶嘴和防卡叠设计，并称这是标准橙色水桶至少 45 年来首次被改进。文章还提到它售价 11.99 美元、几天卖出超过 1 万个，以及沃顿教授乔纳·伯杰对“为什么一个水桶能抓住时代精神”的分析。值得读的地方在于：它既是一篇轻松的社会现象报道，也提供了大量外刊常用表达，适合练习产品描述、引用观点和解释流行原因。",
+   "vocab": [
+    {
+     "word": "hail",
+     "pos": "v.",
+     "phonetic": "/heɪl/",
+     "meaning_zh": "称赞；把……誉为",
+     "example_en": "Carter Nelson, the 26-year-old founder of MultiPail, hails the pail as a \"new generation 5-gallon bucket\" with six improved features.",
+     "example_zh": "MultiPail 26 岁的创始人卡特·纳尔逊称赞这款桶是“新一代五加仑水桶”，有六项改进功能。"
+    },
+    {
+     "word": "feast one's eyes on",
+     "pos": "phrase",
+     "phonetic": "/fiːst wʌnz aɪz ɒn/",
+     "meaning_zh": "尽情欣赏；大饱眼福",
+     "example_en": "Once users on the social media app Bluesky feasted their eyes on the blue 5-gallon MultiPail, the reactions varied from appreciation to near-worship:",
+     "example_zh": "社交媒体应用 Bluesky 上的用户一看到这款蓝色五加仑的 MultiPail，反应从欣赏到近乎崇拜，各不相同："
+    },
+    {
+     "word": "in rapid succession",
+     "pos": "phrase",
+     "phonetic": "/ɪn ˈræpɪd səkˈseʃn/",
+     "meaning_zh": "接连不断地；一口气地",
+     "example_en": "Nelson, an entrepreneur from Minnesota, can list them off in rapid succession: a dustpan to sweep in dirt, a paint tray inside, a spout to pour liquids easily, better grip at the bottom for fingers, measurements on the inside and outside, and airflow so multiple buckets do not stick on top of each other when stacked.",
+     "example_zh": "纳尔逊是来自明尼苏达州的企业家，他能一口气把这些功能列出来：一个可以把脏东西扫进去的簸箕口、内置的油漆托盘、方便倒液体的壶嘴、底部更方便手指抓握的凹槽、桶内和桶外的刻度，以及让多个水桶叠放时不会彼此卡住的透气设计。"
+    },
+    {
+     "word": "weigh in",
+     "pos": "phrase",
+     "phonetic": "/weɪ ɪn/",
+     "meaning_zh": "发表意见；加入讨论",
+     "example_en": "Two and a Half Men actor Jon Cryer weighed in to say that the MultiPail inventor should be wealthier than Elon Musk.",
+     "example_zh": "《好汉两个半》演员乔恩·克莱尔也发表看法，说 MultiPail 的发明者应该比埃隆·马斯克还有钱。"
+    },
+    {
+     "word": "run with it",
+     "pos": "phrase",
+     "phonetic": "/rʌn wɪð ɪt/",
+     "meaning_zh": "采纳并付诸行动；放手去做",
+     "example_en": "But he thought it was a \"really cool idea\" — and ran with it.",
+     "example_zh": "但他觉得这是个“非常酷的想法”——并且把它付诸实践了。"
+    },
+    {
+     "word": "virality",
+     "pos": "n.",
+     "phonetic": "/vaɪˈræləti/",
+     "meaning_zh": "病毒式传播；走红",
+     "example_en": "He acknowledges the virality (and even has saved a few memes to enjoy from time to time), but he knows it will fade with time.",
+     "example_zh": "他承认这波病毒式传播（甚至还存了几个表情包，时不时拿出来乐一乐），但他知道它会随着时间消退。"
+    },
+    {
+     "word": "capture the zeitgeist",
+     "pos": "phrase",
+     "phonetic": "/ˈkæptʃə ðə ˈzaɪtɡaɪst/",
+     "meaning_zh": "抓住时代精神；反映时代情绪",
+     "example_en": "So why did a bucket capture the zeitgeist?",
+     "example_zh": "那么，为什么一个水桶能抓住时代精神？"
+    },
+    {
+     "word": "off-beat",
+     "pos": "adj.",
+     "phonetic": "/ˌɒf ˈbiːt/",
+     "meaning_zh": "另类的；非传统的",
+     "example_en": "He also says the pail stands out as an off-beat innovation.",
+     "example_zh": "他还说，这款桶之所以突出，是因为它是一项另类的创新。"
+    },
+    {
+     "word": "in passing",
+     "pos": "phrase",
+     "phonetic": "/ɪn ˈpæsɪŋ/",
+     "meaning_zh": "顺便地；随口地",
+     "example_en": "He just mentioned it to me in passing and he said, 'You know, why isn't there a flat edge on one of these things?'",
+     "example_zh": "他只是顺口跟我提了一句，说：“你说，为什么这东西的一边没有做成平的？”"
+    },
+    {
+     "word": "AI slop",
+     "pos": "n.",
+     "phonetic": "/ˌeɪ ˈaɪ slɒp/",
+     "meaning_zh": "AI 生成的垃圾内容；粗制滥造的 AI 内容",
+     "example_en": "She says that, for a moment, it was nice to appreciate something simple yet practical when the internet is full of \"AI slop.\"",
+     "example_zh": "她说，当互联网上充斥着“AI 垃圾内容”时，能有一刻去欣赏某种简单却实用的东西，感觉很好。"
+    }
+   ],
+   "source": "NPR · Business",
+   "word_count": 622,
+   "level": "B2"
+  },
   {
    "id": "commerce-secretary-howard-lutnick-testif",
    "date": "2026-12-18",
@@ -5402,97 +5493,6 @@
    "source": "The Guardian · World",
    "word_count": 844,
    "level": "C1"
-  },
-  {
-   "id": "us-grants-deportation-reprieve-to-migran",
-   "date": "2026-10-21",
-   "title_zh": "美国给予乌克兰和苏丹移民暂缓遣返待遇",
-   "summary": "本文报道美国国土安全部在乌克兰和苏丹移民的临时保护身份即将到期之际，宣布暂不终止其保护，超过10万人得以暂时免于被遣返。文章梳理了政策背景：特朗普政府此前已终止13个国家逾百万人的临时保护身份，但最近对萨尔瓦多人也采取了类似的“延期但不定期限”做法。文章引用支持移民的公益组织负责人和主张减少移民的智库专家的对立观点，并指出这一决定出台于中期选举前两周，移民政策将成为选票考验。文章信息密集、引语丰富，适合练习新闻报道中的被动语态、插入语和态度表达。",
-   "vocab": [
-    {
-     "word": "reprieve",
-     "pos": "n.",
-     "phonetic": "/rɪˈpriːv/",
-     "meaning_zh": "暂缓、缓刑；（处罚的）暂时解除",
-     "example_en": "More than 100,000 people from Ukraine and Sudan can stay in the United States without immediate risk of deportation, the Department of Homeland Security said, in what amounts to a temporary reprieve after their right to stay in the country was set to expire on Monday.",
-     "example_zh": "美国国土安全部表示，来自乌克兰和苏丹的超过10万人可以留在美国，暂时没有立即被遣返的风险；在他们留美的权利原定于周一到期之后，这实际上相当于一次暂缓。"
-    },
-    {
-     "word": "be set to do sth",
-     "pos": "phrase",
-     "phonetic": "/biː set tuː/",
-     "meaning_zh": "预定、即将（发生某事）",
-     "example_en": "Temporary protected status was set to end on Monday for about 101,000 Ukrainians and 1,800 Sudanese.",
-     "example_zh": "约10.1万名乌克兰人和1800名苏丹人的临时保护身份原定于周一终止。"
-    },
-    {
-     "word": "retain",
-     "pos": "v.",
-     "phonetic": "/rɪˈteɪn/",
-     "meaning_zh": "保留、继续拥有",
-     "example_en": "Until then, the department said in a written statement, Ukrainians and Sudanese in the US covered by those temporary measures “retain protection”.",
-     "example_zh": "国土安全部在一份书面声明中说，在那之前，受这些临时措施覆盖的在美国的乌克兰人和苏丹人“保留保护”。"
-    },
-    {
-     "word": "in effect",
-     "pos": "phrase",
-     "phonetic": "/ɪn ɪˈfekt/",
-     "meaning_zh": "有效、在实施中",
-     "example_en": "The DHS did not respond to a question about whether they can keep their work permits, but TPS generally allows people to work while their protections remain in effect.",
-     "example_zh": "国土安全部没有回应他们能否保留工作许可的问题，但TPS通常允许人们在保护仍然有效期间工作。"
-    },
-    {
-     "word": "seek to do sth",
-     "pos": "phrase",
-     "phonetic": "/siːk tuː/",
-     "meaning_zh": "试图、力求做某事",
-     "example_en": "The decision marks another incident where the Trump administration, which has previously sought to end these temporary protections from deportation and send people back to their home countries, has allowed people covered by the temporary status to stay in the country but without giving any guidance as to how long.",
-     "example_zh": "这一决定标志着又一起这样的事件：特朗普政府此前曾试图终止这些免于遣返的临时保护并将人们送回本国，而这次却允许受临时身份覆盖的人留在美国，却没有给出任何关于能留多久的指引。"
-    },
-    {
-     "word": "last-minute",
-     "pos": "adj.",
-     "phonetic": "/ˌlɑːst ˈmɪnɪt/",
-     "meaning_zh": "最后一刻的、临到最后才做的",
-     "example_en": "Yuriy Boyechko, CEO of Hope For Ukraine, a non-profit that provides humanitarian aid in Ukraine and helps resettle newcomers in the US, described the government’s announcement as “last-minute patches”.",
-     "example_zh": "“希望乌克兰”是一家在乌克兰提供人道援助、并帮助新到美国者重新安置的非营利组织，其首席执行官尤里·博耶奇科将政府的这一宣布形容为“最后一刻的补丁”。"
-    },
-    {
-     "word": "path to permanent residency",
-     "pos": "phrase",
-     "phonetic": "/pɑːθ tuː ˈpɜːmənənt ˈrezɪdənsi/",
-     "meaning_zh": "获得永久居留权的途径",
-     "example_en": "“It’s time for US to come up with some normal path to permanent residency for all these people,” Boyechko noted.",
-     "example_zh": "博耶奇科指出：“美国是时候为所有这些人拿出一个正常的获得永久居留权的途径了。”"
-    },
-    {
-     "word": "beyond cavil",
-     "pos": "phrase",
-     "phonetic": "/bɪˈjɒnd ˈkævɪl/",
-     "meaning_zh": "无可争辩、不容置疑（cavil 指无谓的挑剔）",
-     "example_en": "“It’s beyond cavil that both Sudan and Ukraine are experiencing ongoing armed conflict, and therefore the secretary is well within his authority to continue TPS for each of them.”",
-     "example_zh": "“苏丹和乌克兰都在经历持续的武装冲突，这一点无可争辩，因此部长完全在其权限范围内继续为两国维持TPS。”"
-    },
-    {
-     "word": "terminate",
-     "pos": "v.",
-     "phonetic": "/ˈtɜːmɪneɪt/",
-     "meaning_zh": "终止、结束",
-     "example_en": "The Trump administration has already terminated TPS for more than 1 million people from 13 countries, including Venezuela, Haiti, Honduras, Nicaragua, Afghanistan and Syria.",
-     "example_zh": "特朗普政府已经终止了来自13个国家、超过100万人的TPS，包括委内瑞拉、海地、洪都拉斯、尼加拉瓜、阿富汗和叙利亚。"
-    },
-    {
-     "word": "raise the alarm",
-     "pos": "phrase",
-     "phonetic": "/reɪz ði əˈlɑːm/",
-     "meaning_zh": "发出警告、敲响警钟",
-     "example_en": "Activists and a bipartisan group of lawmakers have been raising the alarm over the upcoming deadline for TPS to expire for Ukrainians, arguing that conditions remain unsafe for them to return home amid the war with Russia.",
-     "example_zh": "活动人士和一个两党议员团体一直就乌克兰人TPS即将到期的期限发出警告，认为在与俄罗斯的战争期间，他们回国的条件仍不安全。"
-    }
-   ],
-   "source": "The Guardian · World",
-   "word_count": 571,
-   "level": "B2"
   }
  ]
 }
