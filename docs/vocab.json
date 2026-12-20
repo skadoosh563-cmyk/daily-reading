@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T01:01:27",
- "count": 592,
+ "updated": "2026-12-20T00:05:06",
+ "count": 602,
  "vocab": [
   {
    "word": "set aside",
@@ -1415,6 +1415,16 @@
    ]
   },
   {
+   "word": "compel",
+   "pos": "v.",
+   "phonetic": "/kəmˈpel/",
+   "meaning_zh": "迫使、强制（某人做某事），常用 compel sb. to do sth. 或 compel the release of sth.",
+   "count": 1,
+   "dates": [
+    "2026-12-20"
+   ]
+  },
+  {
    "word": "compliance",
    "pos": "n.",
    "phonetic": "/kəmˈplaɪəns/",
@@ -1682,6 +1692,26 @@
    "count": 1,
    "dates": [
     "2026-11-12"
+   ]
+  },
+  {
+   "word": "deem",
+   "pos": "v.",
+   "phonetic": "/diːm/",
+   "meaning_zh": "认定、视为（正式用词，常见结构 deem sth. + 形容词/名词）",
+   "count": 1,
+   "dates": [
+    "2026-12-20"
+   ]
+  },
+  {
+   "word": "defame",
+   "pos": "v.",
+   "phonetic": "/dɪˈfeɪm/",
+   "meaning_zh": "诽谤、污蔑（损害他人名誉），名词形式 defamation",
+   "count": 1,
+   "dates": [
+    "2026-12-20"
    ]
   },
   {
@@ -2152,6 +2182,16 @@
    "count": 1,
    "dates": [
     "2026-10-30"
+   ]
+  },
+  {
+   "word": "fabricate",
+   "pos": "v.",
+   "phonetic": "/ˈfæbrɪkeɪt/",
+   "meaning_zh": "捏造、编造（谎言、指控等）；本义是“制造、装配”",
+   "count": 1,
+   "dates": [
+    "2026-12-20"
    ]
   },
   {
@@ -2922,6 +2962,16 @@
    "count": 1,
    "dates": [
     "2026-10-26"
+   ]
+  },
+  {
+   "word": "in one's official capacity",
+   "pos": "phrase",
+   "phonetic": "/ɪn wʌnz əˈfɪʃl kəˈpæsəti/",
+   "meaning_zh": "以……的官方身份（履行公职时）；反义表达是 in a personal capacity",
+   "count": 1,
+   "dates": [
+    "2026-12-20"
    ]
   },
   {
@@ -3795,6 +3845,16 @@
    ]
   },
   {
+   "word": "override",
+   "pos": "v.",
+   "phonetic": "/ˌoʊvərˈraɪd/",
+   "meaning_zh": "（以多数票）推翻、使（否决）失效；也可泛指“凌驾于……之上”",
+   "count": 1,
+   "dates": [
+    "2026-12-20"
+   ]
+  },
+  {
    "word": "overshadow",
    "pos": "v.",
    "phonetic": "/ˌəʊvəˈʃædəʊ/",
@@ -3812,6 +3872,16 @@
    "count": 1,
    "dates": [
     "2026-11-08"
+   ]
+  },
+  {
+   "word": "oversight",
+   "pos": "n.",
+   "phonetic": "/ˈoʊvərsaɪt/",
+   "meaning_zh": "监管、监督（此处 oversight shortcomings 指“监管缺失”）；另一常用义是“疏忽、疏漏”",
+   "count": 1,
+   "dates": [
+    "2026-12-20"
    ]
   },
   {
@@ -4032,6 +4102,16 @@
    "count": 1,
    "dates": [
     "2026-10-28"
+   ]
+  },
+  {
+   "word": "pledge",
+   "pos": "v.",
+   "phonetic": "/pledʒ/",
+   "meaning_zh": "郑重承诺、保证（做某事），新闻中常用来报道政党的表态",
+   "count": 1,
+   "dates": [
+    "2026-12-20"
    ]
   },
   {
@@ -4995,6 +5075,16 @@
    ]
   },
   {
+   "word": "speak out against",
+   "pos": "phrase",
+   "phonetic": "/spiːk aʊt əˈɡenst/",
+   "meaning_zh": "公开反对、发声批评（比 oppose 更有“站出来说话”的意味）",
+   "count": 1,
+   "dates": [
+    "2026-12-20"
+   ]
+  },
+  {
    "word": "speculate about",
    "pos": "v. phr.",
    "phonetic": "/ˈspekjuleɪt əˈbaʊt/",
@@ -5702,6 +5792,16 @@
    "count": 1,
    "dates": [
     "2026-10-21"
+   ]
+  },
+  {
+   "word": "veto",
+   "pos": "v.",
+   "phonetic": "/ˈviːtoʊ/",
+   "meaning_zh": "否决（法案）；也可作名词“否决权、否决票”",
+   "count": 1,
+   "dates": [
+    "2026-12-20"
    ]
   },
   {
