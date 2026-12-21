@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-20T00:05:06",
- "count": 63,
+ "updated": "2026-12-21T00:46:14",
+ "count": 64,
  "items": [
+  {
+   "id": "thousands-gather-for-israel-s-biggest-pr",
+   "date": "2026-12-21",
+   "title_zh": "数千人聚集，参加以色列自总理艾森科特上任以来规模最大的抗议",
+   "summary": "这篇 NPR 报道讲的是以色列政坛的一次剧烈震荡：新总理加迪·艾森科特本月上台后，前总理内塔尼亚胡拒绝承认新政府，并鼓动支持者上街。周六晚特拉维夫的示威成为艾森科特任内最大规模的反政府集会，示威者封路、纵火、与警察冲突，六十多人受伤。艾森科特公开谴责暴力但捍卫示威权，其公共安全部长则直接指责内塔尼亚胡为政治利益煽动暴力。文章还交代了关键背景：新政府是依赖阿拉伯人领导政党支持票的少数派政府，这正是内塔尼亚胡阵营攻击其“合法性”的抓手。值得读的理由是：它篇幅不长，却把“政治极化、街头暴力、少数派政府的合法性争议”三层信息压缩在四百多词里，非常适合练习外刊常见的同位语插入、分隔定语从句和分词状语。",
+   "vocab": [
+    {
+     "word": "condemn",
+     "pos": "v.",
+     "phonetic": "/kənˈdem/",
+     "meaning_zh": "谴责，公开指责（比 criticize 语气重，常用于官方表态）",
+     "example_en": "Israel's new prime minister, Gadi Eisenkot, on Sunday condemned the violence that erupted during a mass demonstration.",
+     "example_zh": "以色列新总理加迪·艾森科特周日谴责了在大规模示威中爆发的暴力事件。"
+    },
+    {
+     "word": "predecessor",
+     "pos": "n.",
+     "phonetic": "/ˈpredəsesər/",
+     "meaning_zh": "前任（与 successor“继任者”相对）",
+     "example_en": "…a mass demonstration by supporters of his predecessor, Benjamin Netanyahu.",
+     "example_zh": "……一场由其前任本雅明·内塔尼亚胡的支持者举行的大规模示威。"
+    },
+    {
+     "word": "illegitimate",
+     "pos": "adj.",
+     "phonetic": "/ˌɪlɪˈdʒɪtɪmət/",
+     "meaning_zh": "不合法的，缺乏正当性的（政治报道里常指“政权/政府不被承认”）",
+     "example_en": "Netanyahu has called the new government illegitimate and encouraged his religious and nationalist base to rally against it.",
+     "example_zh": "内塔尼亚胡称新政府不合法，并鼓动他的宗教与民族主义基本盘集会反对它。"
+    },
+    {
+     "word": "rally against",
+     "pos": "v. phr.",
+     "phonetic": "/ˈræli əˈɡenst/",
+     "meaning_zh": "集会反对，动员起来反对（rally 作动词指“聚集、集结”）",
+     "example_en": "Netanyahu has called the new government illegitimate and encouraged his religious and nationalist base to rally against it.",
+     "example_zh": "内塔尼亚胡称新政府不合法，并鼓动他的宗教与民族主义基本盘集会反对它。"
+    },
+    {
+     "word": "clash with",
+     "pos": "v. phr.",
+     "phonetic": "/klæʃ wɪð/",
+     "meaning_zh": "与……发生冲突（示威报道的高频搭配：clash with police）",
+     "example_en": "Demonstrators blocked a major highway, set fires and clashed with police during Saturday's protest.",
+     "example_zh": "示威者封堵了一条主要公路，点燃火堆，并在周六的抗议中与警察发生冲突。"
+    },
+    {
+     "word": "law enforcement",
+     "pos": "n. phr.",
+     "phonetic": "/lɔː ɪnˈfɔːrsmənt/",
+     "meaning_zh": "执法部门、执法人员（新闻里常用来替代 police，显得中性）",
+     "example_en": "Some of the previous protests also saw violence against law enforcement…",
+     "example_zh": "此前的一些抗议中也出现了针对执法人员的暴力……"
+    },
+    {
+     "word": "turn out",
+     "pos": "v. phr.",
+     "phonetic": "/tɜːrn aʊt/",
+     "meaning_zh": "出席、参加（投票）；turnout 名词即“投票率、出席人数”",
+     "example_en": "…they turned out at the polls in historic numbers.",
+     "example_zh": "……他们以历史性的投票人数参加了投票。"
+    },
+    {
+     "word": "oust",
+     "pos": "v.",
+     "phonetic": "/aʊst/",
+     "meaning_zh": "把……赶下台、罢黜（常指通过投票或政变让掌权者下台）",
+     "example_en": "Eisenkot ousted Netanyahu, Israel's longest-serving prime minister, in a parliamentary vote on Dec. 10.",
+     "example_zh": "艾森科特在12月10日的议会投票中把以色列任职时间最长的总理内塔尼亚胡赶下了台。"
+    },
+    {
+     "word": "escalate",
+     "pos": "v.",
+     "phonetic": "/ˈeskəleɪt/",
+     "meaning_zh": "（局势、冲突）升级、加剧",
+     "example_en": "Even before the new government was formed, tensions had escalated…",
+     "example_zh": "甚至在新政府组建之前，紧张局势就已经升级……"
+    },
+    {
+     "word": "for political gain",
+     "pos": "phr.",
+     "phonetic": "/fər pəˈlɪtɪkl ɡeɪn/",
+     "meaning_zh": "为了政治利益、为捞取政治好处（外刊评论政治动机的固定说法）",
+     "example_en": "…accused the former prime minister of encouraging violence for political gain.",
+     "example_zh": "……指责这位前总理为政治利益而煽动暴力。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 442,
+   "level": "B2"
+  },
   {
    "id": "trump-vetoes-epstein-bill-and-scotus-to",
    "date": "2026-12-20",
@@ -5401,97 +5492,6 @@
    ],
    "source": "The Guardian · World",
    "word_count": 801,
-   "level": "B2"
-  },
-  {
-   "id": "labor-coalition-and-crossbench-mps-afrai",
-   "date": "2026-10-22",
-   "title_zh": "海伦·海恩斯遇袭后，工党、联盟党及中立议员对家中和工作场所安全感到担忧",
-   "summary": "文章报道了澳大利亚议员海伦·海恩斯遇袭后，多名联邦政界人士在安全简报会上向警方和情报机构表达了对威胁扩大的担忧。安全机构将审查议员住宅和办公室的安全措施，但大规模审查目前不太可能。许多议员自掏腰包安装安全设备，认为后座议员资源不足。文章还提到针对公职人员的骚扰和威胁报告数量上升，并引用了多位议员和官员的言论。",
-   "vocab": [
-    {
-     "word": "precautions",
-     "pos": "n.",
-     "phonetic": "/prɪˈkɔːʃnz/",
-     "meaning_zh": "预防措施",
-     "example_en": "Security agencies will review safety precautions for MPs’ homes and offices",
-     "example_zh": "安全机构将审查议员住宅和办公室的安全预防措施"
-    },
-    {
-     "word": "floated",
-     "pos": "v.",
-     "phonetic": "/ˈfləʊtɪd/",
-     "meaning_zh": "提出（想法、建议等）供讨论",
-     "example_en": "ideas being floated including a new committee on MPs’ safety",
-     "example_zh": "提出的想法包括成立一个新的议员安全委员会"
-    },
-    {
-     "word": "condolence",
-     "pos": "n.",
-     "phonetic": "/kənˈdəʊləns/",
-     "meaning_zh": "哀悼；慰问",
-     "example_en": "motions of condolence for Haines",
-     "example_zh": "对海恩斯的哀悼动议"
-    },
-    {
-     "word": "crossbench",
-     "pos": "n./adj.",
-     "phonetic": "/ˈkrɒsbentʃ/",
-     "meaning_zh": "中立议员（席位）（不属执政党或反对党的议员）",
-     "example_en": "Renewed calls from the crossbench for reforms to question time",
-     "example_zh": "中立议员再次呼吁改革质询时间"
-    },
-    {
-     "word": "under-resourced",
-     "pos": "adj.",
-     "phonetic": "/ˌʌndə rɪˈsɔːst/",
-     "meaning_zh": "资源不足的",
-     "example_en": "numerous backbenchers said they felt under-resourced",
-     "example_zh": "许多后座议员表示他们感到资源不足"
-    },
-    {
-     "word": "homogenous",
-     "pos": "adj.",
-     "phonetic": "/həˈmɒdʒənəs/",
-     "meaning_zh": "同质的；同类的",
-     "example_en": "may see all politicians as a homogenous group",
-     "example_zh": "可能把所有政客看作一个同质的群体"
-    },
-    {
-     "word": "activated",
-     "pos": "adj.",
-     "phonetic": "/ˈæktɪveɪtɪd/",
-     "meaning_zh": "被激起的；被动员起来的",
-     "example_en": "People are getting activated now because they see us as part of the government.",
-     "example_zh": "人们现在被激起来了，因为他们把我看作政府的一部分。"
-    },
-    {
-     "word": "harassing",
-     "pos": "adj.",
-     "phonetic": "/ˈhærəsɪŋ/",
-     "meaning_zh": "骚扰性的",
-     "example_en": "the AFP recorded 951 reports of harassing and threatening behaviour against office holders",
-     "example_zh": "澳大利亚联邦警察记录了951起针对公职人员的骚扰和威胁行为报告"
-    },
-    {
-     "word": "anonymously",
-     "pos": "adv.",
-     "phonetic": "/əˈnɒnɪməsli/",
-     "meaning_zh": "匿名地",
-     "example_en": "A number of politicians asked to speak anonymously to discuss reflections from the briefings.",
-     "example_zh": "一些政客要求匿名发言，讨论简报会上的反思。"
-    },
-    {
-     "word": "bollards",
-     "pos": "n.",
-     "phonetic": "/ˈbɒlədz/",
-     "meaning_zh": "护柱（用于阻止车辆进入的短柱）",
-     "example_en": "If it makes my team feel better and safer to have bollards out the front, I’m happy",
-     "example_zh": "如果在门前设置护柱能让我的团队感觉更好、更安全，我很乐意"
-    }
-   ],
-   "source": "The Guardian · World",
-   "word_count": 888,
    "level": "B2"
   }
  ]

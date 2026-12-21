@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T00:05:06",
- "count": 602,
+ "updated": "2026-12-21T00:46:14",
+ "count": 610,
  "vocab": [
   {
    "word": "set aside",
@@ -103,6 +103,17 @@
    ]
   },
   {
+   "word": "condemn",
+   "pos": "v.",
+   "phonetic": "/kənˈdem/",
+   "meaning_zh": "公开谴责、强烈指责（外交新闻高频词）",
+   "count": 2,
+   "dates": [
+    "2026-12-06",
+    "2026-12-21"
+   ]
+  },
+  {
    "word": "consequential",
    "pos": "adj.",
    "phonetic": "/ˌkɒnsɪˈkwenʃl/",
@@ -199,6 +210,17 @@
    "dates": [
     "2026-11-26",
     "2026-12-14"
+   ]
+  },
+  {
+   "word": "oust",
+   "pos": "v.",
+   "phonetic": "/aʊst/",
+   "meaning_zh": "罢黜、赶下台（常用于政治人物被迫去职）",
+   "count": 2,
+   "dates": [
+    "2026-11-28",
+    "2026-12-21"
    ]
   },
   {
@@ -1365,6 +1387,16 @@
    ]
   },
   {
+   "word": "clash with",
+   "pos": "v. phr.",
+   "phonetic": "/klæʃ wɪð/",
+   "meaning_zh": "与……发生冲突（示威报道的高频搭配：clash with police）",
+   "count": 1,
+   "dates": [
+    "2026-12-21"
+   ]
+  },
+  {
    "word": "co-opt",
    "pos": "v.",
    "phonetic": "/kəʊˈɒpt/",
@@ -1452,16 +1484,6 @@
    "count": 1,
    "dates": [
     "2026-11-22"
-   ]
-  },
-  {
-   "word": "condemn",
-   "pos": "v.",
-   "phonetic": "/kənˈdem/",
-   "meaning_zh": "公开谴责、强烈指责（外交新闻高频词）",
-   "count": 1,
-   "dates": [
-    "2026-12-06"
    ]
   },
   {
@@ -2075,6 +2097,16 @@
    ]
   },
   {
+   "word": "escalate",
+   "pos": "v.",
+   "phonetic": "/ˈeskəleɪt/",
+   "meaning_zh": "（局势、冲突）升级、加剧",
+   "count": 1,
+   "dates": [
+    "2026-12-21"
+   ]
+  },
+  {
    "word": "escalation",
    "pos": "n.",
    "phonetic": "/ˌeskəˈleɪʃn/",
@@ -2392,6 +2424,16 @@
    "count": 1,
    "dates": [
     "2026-12-01"
+   ]
+  },
+  {
+   "word": "for political gain",
+   "pos": "phr.",
+   "phonetic": "/fər pəˈlɪtɪkl ɡeɪn/",
+   "meaning_zh": "为了政治利益、为捞取政治好处（外刊评论政治动机的固定说法）",
+   "count": 1,
+   "dates": [
+    "2026-12-21"
    ]
   },
   {
@@ -2935,6 +2977,16 @@
    ]
   },
   {
+   "word": "illegitimate",
+   "pos": "adj.",
+   "phonetic": "/ˌɪlɪˈdʒɪtɪmət/",
+   "meaning_zh": "不合法的，缺乏正当性的（政治报道里常指“政权/政府不被承认”）",
+   "count": 1,
+   "dates": [
+    "2026-12-21"
+   ]
+  },
+  {
    "word": "impasse",
    "pos": "n.",
    "phonetic": "/ˈɪmpæs/",
@@ -3272,6 +3324,16 @@
    "count": 1,
    "dates": [
     "2026-12-17"
+   ]
+  },
+  {
+   "word": "law enforcement",
+   "pos": "n. phr.",
+   "phonetic": "/lɔː ɪnˈfɔːrsmənt/",
+   "meaning_zh": "执法部门、执法人员（新闻里常用来替代 police，显得中性）",
+   "count": 1,
+   "dates": [
+    "2026-12-21"
    ]
   },
   {
@@ -3805,16 +3867,6 @@
    ]
   },
   {
-   "word": "oust",
-   "pos": "v.",
-   "phonetic": "/aʊst/",
-   "meaning_zh": "罢黜、赶下台（常用于政治人物被迫去职）",
-   "count": 1,
-   "dates": [
-    "2026-11-28"
-   ]
-  },
-  {
    "word": "out of respect for",
    "pos": "prep. phrase",
    "phonetic": "/aʊt əv rɪˈspekt fər/",
@@ -4225,6 +4277,16 @@
    ]
   },
   {
+   "word": "predecessor",
+   "pos": "n.",
+   "phonetic": "/ˈpredəsesər/",
+   "meaning_zh": "前任（与 successor“继任者”相对）",
+   "count": 1,
+   "dates": [
+    "2026-12-21"
+   ]
+  },
+  {
    "word": "preliminary",
    "pos": "adj.",
    "phonetic": "/prɪˈlɪmɪnəri/",
@@ -4422,6 +4484,16 @@
    "count": 1,
    "dates": [
     "2026-12-16"
+   ]
+  },
+  {
+   "word": "rally against",
+   "pos": "v. phr.",
+   "phonetic": "/ˈræli əˈɡenst/",
+   "meaning_zh": "集会反对，动员起来反对（rally 作动词指“聚集、集结”）",
+   "count": 1,
+   "dates": [
+    "2026-12-21"
    ]
   },
   {
@@ -5612,6 +5684,16 @@
    "count": 1,
    "dates": [
     "2026-11-26"
+   ]
+  },
+  {
+   "word": "turn out",
+   "pos": "v. phr.",
+   "phonetic": "/tɜːrn aʊt/",
+   "meaning_zh": "出席、参加（投票）；turnout 名词即“投票率、出席人数”",
+   "count": 1,
+   "dates": [
+    "2026-12-21"
    ]
   },
   {
