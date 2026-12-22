@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T00:46:14",
- "count": 610,
+ "updated": "2026-12-22T02:55:07",
+ "count": 620,
  "vocab": [
   {
    "word": "set aside",
@@ -1157,6 +1157,16 @@
    ]
   },
   {
+   "word": "bullish",
+   "pos": "adj.",
+   "phonetic": "/ˈbʊlɪʃ/",
+   "meaning_zh": "看涨的；此处指“过于乐观的、盲目看好的”",
+   "count": 1,
+   "dates": [
+    "2026-12-22"
+   ]
+  },
+  {
    "word": "bunk with",
    "pos": "phr. v.",
    "phonetic": "/ˈbʌŋk wɪð/",
@@ -1697,6 +1707,16 @@
    ]
   },
   {
+   "word": "cut back",
+   "pos": "v. phrase",
+   "phonetic": "/kʌt bæk/",
+   "meaning_zh": "削减（开支）、收缩消费",
+   "count": 1,
+   "dates": [
+    "2026-12-22"
+   ]
+  },
+  {
    "word": "debut",
    "pos": "n.",
    "phonetic": "/ˈdeɪbjuː/",
@@ -1864,6 +1884,16 @@
    "count": 1,
    "dates": [
     "2026-12-12"
+   ]
+  },
+  {
+   "word": "dip into debt",
+   "pos": "v. phrase",
+   "phonetic": "/dɪp ˈɪntuː det/",
+   "meaning_zh": "开始动用债务、小幅举债",
+   "count": 1,
+   "dates": [
+    "2026-12-22"
    ]
   },
   {
@@ -2734,6 +2764,16 @@
    "count": 1,
    "dates": [
     "2026-11-06"
+   ]
+  },
+  {
+   "word": "hangover",
+   "pos": "n.",
+   "phonetic": "/ˈhæŋoʊvər/",
+   "meaning_zh": "（本指）宿醉；（此处比喻）大肆消费后的“后遗症”",
+   "count": 1,
+   "dates": [
+    "2026-12-22"
    ]
   },
   {
@@ -4167,6 +4207,16 @@
    ]
   },
   {
+   "word": "plot twist",
+   "pos": "n. phrase",
+   "phonetic": "/plɑːt twɪst/",
+   "meaning_zh": "（本指影视里的）剧情反转；此处指“出乎意料的转折”",
+   "count": 1,
+   "dates": [
+    "2026-12-22"
+   ]
+  },
+  {
    "word": "point to",
    "pos": "phrasal v.",
    "phonetic": "/pɔɪnt tuː/",
@@ -4464,6 +4514,16 @@
    "count": 1,
    "dates": [
     "2026-10-29"
+   ]
+  },
+  {
+   "word": "put off",
+   "pos": "v. phrase",
+   "phonetic": "/pʊt ɔːf/",
+   "meaning_zh": "推迟、拖延",
+   "count": 1,
+   "dates": [
+    "2026-12-22"
    ]
   },
   {
@@ -5167,6 +5227,16 @@
    ]
   },
   {
+   "word": "split reality",
+   "pos": "n. phrase",
+   "phonetic": "/splɪt riˈæləti/",
+   "meaning_zh": "分裂的现实（指联邦数据与民调互相矛盾、指向相反方向的现状）",
+   "count": 1,
+   "dates": [
+    "2026-12-22"
+   ]
+  },
+  {
    "word": "sportswashing",
    "pos": "n.",
    "phonetic": "/ˈspɔːtswɒʃɪŋ/",
@@ -5314,6 +5384,16 @@
    "count": 1,
    "dates": [
     "2026-10-25"
+   ]
+  },
+  {
+   "word": "strapped",
+   "pos": "adj.",
+   "phonetic": "/stræpt/",
+   "meaning_zh": "手头紧的、缺钱的",
+   "count": 1,
+   "dates": [
+    "2026-12-22"
    ]
   },
   {
@@ -5524,6 +5604,16 @@
    "count": 1,
    "dates": [
     "2026-11-08"
+   ]
+  },
+  {
+   "word": "thrifty",
+   "pos": "adj.",
+   "phonetic": "/ˈθrɪfti/",
+   "meaning_zh": "节俭的、精打细算的",
+   "count": 1,
+   "dates": [
+    "2026-12-22"
    ]
   },
   {
@@ -6134,6 +6224,16 @@
    "count": 1,
    "dates": [
     "2026-12-15"
+   ]
+  },
+  {
+   "word": "year over year",
+   "pos": "adv. phrase",
+   "phonetic": "/jɪr ˈoʊvər jɪr/",
+   "meaning_zh": "同比（与去年同期相比）",
+   "count": 1,
+   "dates": [
+    "2026-12-22"
    ]
   }
  ]

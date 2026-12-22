@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-21T00:46:14",
- "count": 64,
+ "updated": "2026-12-22T02:55:07",
+ "count": 65,
  "items": [
+  {
+   "id": "consumer-expert-katie-thomas-on-what-hol",
+   "date": "2026-12-22",
+   "title_zh": "消费者专家 Katie Thomas 谈假日消费能反映经济的哪些信息",
+   "summary": "这是一段 NPR 访谈，主持人 Alina Selyukh 与科尔尼消费者研究所的 Katie Thomas 讨论今年的假日消费数据。她的核心观点是：假日消费强劲并不等于整体消费者健康——季节性支出往往伴随借贷或“先买后付”，且同比增长里仍有约一半来自价格与通胀，也就是“同样的钱买得更少”。她还用“K 型经济”拆解谁在花钱，指出真正最可能削减预算的是“不太稳的中层”。访谈最后谈到零售业最被低估的“剧情反转”（人们比想象中更享受购物），以及对新年“购物宿醉”的担忧。全文口语化、夹杂商业术语，适合练习新闻访谈的常用表达和长句理解。",
+   "vocab": [
+    {
+     "word": "split reality",
+     "pos": "n. phrase",
+     "phonetic": "/splɪt riˈæləti/",
+     "meaning_zh": "分裂的现实（指联邦数据与民调互相矛盾、指向相反方向的现状）",
+     "example_en": "So I want to start with this split reality.",
+     "example_zh": "所以我想先从这种“分裂的现实”说起。"
+    },
+    {
+     "word": "cut back",
+     "pos": "v. phrase",
+     "phonetic": "/kʌt bæk/",
+     "meaning_zh": "削减（开支）、收缩消费",
+     "example_en": "...but lots of surveys also point to consumers cutting back and worrying about their budgets.",
+     "example_zh": "……但很多调查也指向消费者正在削减开支、担心自己的预算。"
+    },
+    {
+     "word": "dip into debt",
+     "pos": "v. phrase",
+     "phonetic": "/dɪp ˈɪntuː det/",
+     "meaning_zh": "开始动用债务、小幅举债",
+     "example_en": "...they're likely also dipping into debt a little bit or using programs like buy-now, pay-later.",
+     "example_zh": "……他们很可能也在稍微举债，或用“先买后付”之类的服务。"
+    },
+    {
+     "word": "year over year",
+     "pos": "adv. phrase",
+     "phonetic": "/jɪr ˈoʊvər jɪr/",
+     "meaning_zh": "同比（与去年同期相比）",
+     "example_en": "And one of the bigger challenges, too, is when we see the growth year over year, most analyses show that that's about 50% price and inflation still...",
+     "example_zh": "另一个更大的挑战是，当我们看同比增长时，多数分析显示其中仍约有一半来自价格和通胀……"
+    },
+    {
+     "word": "thrifty",
+     "pos": "adj.",
+     "phonetic": "/ˈθrɪfti/",
+     "meaning_zh": "节俭的、精打细算的",
+     "example_en": "The very bottom of the K always tends to be relatively thrifty.",
+     "example_zh": "K 的最底部始终倾向于相对节俭。"
+    },
+    {
+     "word": "strapped",
+     "pos": "adj.",
+     "phonetic": "/stræpt/",
+     "meaning_zh": "手头紧的、缺钱的",
+     "example_en": "When you're in the bottom of the K is folks that are a little bit unstable and feeling a little bit strapped...",
+     "example_zh": "处在 K 底部的人，是那些有点不稳定、感觉有点手头紧的人……"
+    },
+    {
+     "word": "bullish",
+     "pos": "adj.",
+     "phonetic": "/ˈbʊlɪʃ/",
+     "meaning_zh": "看涨的；此处指“过于乐观的、盲目看好的”",
+     "example_en": "...one of the biggest ones is just a little bit how bullish we get on things like AI and agentic commerce...",
+     "example_zh": "……最大的反转之一，就是我们对待 AI 和“智能体电商”之类的态度有点过于乐观……"
+    },
+    {
+     "word": "plot twist",
+     "pos": "n. phrase",
+     "phonetic": "/plɑːt twɪst/",
+     "meaning_zh": "（本指影视里的）剧情反转；此处指“出乎意料的转折”",
+     "example_en": "When you think back to the past year, what are some of the plot twists in retail that you did not see coming?",
+     "example_zh": "回想过去一年，零售业中有哪些你没预料到的“剧情反转”？"
+    },
+    {
+     "word": "put off",
+     "pos": "v. phrase",
+     "phonetic": "/pʊt ɔːf/",
+     "meaning_zh": "推迟、拖延",
+     "example_en": "People are sacrificing some of those bigger decisions or putting them off...",
+     "example_zh": "人们正在牺牲其中一些更大的决定，或把它们推迟……"
+    },
+    {
+     "word": "hangover",
+     "pos": "n.",
+     "phonetic": "/ˈhæŋoʊvər/",
+     "meaning_zh": "（本指）宿醉；（此处比喻）大肆消费后的“后遗症”",
+     "example_en": "...if that also means we're in for a record-setting crash or a big shopping hangover to kick off the new year.",
+     "example_zh": "……这是否也意味着我们要迎来一场创纪录的大崩盘，或是新一年开头的一场大规模“购物宿醉”。"
+    }
+   ],
+   "source": "NPR · Business",
+   "word_count": 1076,
+   "level": "B2"
+  },
   {
    "id": "thousands-gather-for-israel-s-biggest-pr",
    "date": "2026-12-21",
@@ -5402,97 +5493,6 @@
    "source": "The Guardian · World",
    "word_count": 704,
    "level": "C1"
-  },
-  {
-   "id": "lewis-hamilton-aims-to-extend-career-til",
-   "date": "2026-10-23",
-   "title_zh": "刘易斯·汉密尔顿希望将职业生涯延续到2030年代初，以便参加非洲大奖赛",
-   "summary": "本文报道汉密尔顿希望坚持比赛到2030年代初，以参加将在卢旺达举行的非洲大奖赛。文章介绍F1与卢旺达的十年协议及赛道尚未建成的情况，也呈现人权组织对“体育洗白”的批评。汉密尔顿回应称应谦逊看待问题、增加对非洲的教育，并提到殖民主义遗留。最后一段交代安东内利有望夺得首个F1年度冠军的条件。",
-   "vocab": [
-    {
-     "word": "purpose-built",
-     "pos": "adj.",
-     "phonetic": "/ˌpɜːpəs ˈbɪlt/",
-     "meaning_zh": "专门建造的；为特定用途而建的",
-     "example_en": "Last week F1 confirmed Rwanda was to host the African Grand Prix having concluded a 10-year agreement for the meeting on a purpose-built circuit, with the first race set for the early 2030s.",
-     "example_zh": "上周，F1确认卢旺达将主办非洲大奖赛，此前双方已就该赛事在一座专门建造的赛道上举行达成了一项为期10年的协议，首场比赛定于2030年代初举行。"
-    },
-    {
-     "word": "be lined up to",
-     "pos": "phrase",
-     "phonetic": "/biː laɪnd ʌp tuː/",
-     "meaning_zh": "被安排将……；预定将……",
-     "example_en": "It is lined up to be held on a circuit in Bugesera, 25 miles south of the capital, Kigali, which has yet to be constructed and marks a return to the African continent for the first time since it last held a race at Kyalami, South Africa in 1993.",
-     "example_zh": "该赛事计划在首都基加利以南25英里的布格塞拉的一条赛道上举行，该赛道尚未建成，这标志着F1自1993年在南非基亚拉米举行比赛以来首次重返非洲大陆。"
-    },
-    {
-     "word": "champion",
-     "pos": "v.",
-     "phonetic": "/ˈtʃæmpiən/",
-     "meaning_zh": "支持；拥护；倡导",
-     "example_en": "Hamilton has been championing a race in Africa for some time.",
-     "example_zh": "汉密尔顿一段时间以来一直在倡导在非洲举办比赛。"
-    },
-    {
-     "word": "be understood to",
-     "pos": "phrase",
-     "phonetic": "/biː ˌʌndəˈstʊd tuː/",
-     "meaning_zh": "据信；据了解",
-     "example_en": "The 41-year-old is understood to be currently contracted with Ferrari until the end of the 2027 season, and speaking before this weekend’s US Grand Prix he said he would like to continue racing for at least another four years in order to make it to the meeting in Rwanda.",
-     "example_zh": "据了解，这位41岁的车手目前与法拉利的合同持续到2027赛季结束；在本周末美国大奖赛前发言时，他表示希望至少再继续比赛四年，以便赶上在卢旺达举行的这场比赛。"
-    },
-    {
-     "word": "make it to",
-     "pos": "phrase",
-     "phonetic": "/meɪk ɪt tuː/",
-     "meaning_zh": "成功赶上；设法到达/参加",
-     "example_en": "The 41-year-old is understood to be currently contracted with Ferrari until the end of the 2027 season, and speaking before this weekend’s US Grand Prix he said he would like to continue racing for at least another four years in order to make it to the meeting in Rwanda.",
-     "example_zh": "据了解，这位41岁的车手目前与法拉利的合同持续到2027赛季结束；在本周末美国大奖赛前发言时，他表示希望至少再继续比赛四年，以便赶上在卢旺达举行的这场比赛。"
-    },
-    {
-     "word": "sportswashing",
-     "pos": "n.",
-     "phonetic": "/ˈspɔːtswɒʃɪŋ/",
-     "meaning_zh": "体育洗白（借举办体育赛事改善形象、转移对不良记录的关注）",
-     "example_en": "“A 10-year grand prix ‘presented by Visit Rwanda’ is a sportswashing prize for the Rwandan authorities,” said Felix Jakens, Amnesty UK’s head of campaigns.",
-     "example_zh": "“一场由‘Visit Rwanda’冠名的十年大奖赛，对卢旺达当局来说是一份体育洗白的奖品，”国际特赦组织英国分部运动负责人费利克斯·贾肯斯说。"
-    },
-    {
-     "word": "deflect from",
-     "pos": "phrase",
-     "phonetic": "/dɪˈflekt frəm/",
-     "meaning_zh": "转移对……的注意力；使人不去关注",
-     "example_en": "Rwanda is buying into the world’s biggest sports to polish its image and deflect from its appalling human rights record.",
-     "example_zh": "卢旺达正投入世界最大体育项目，以美化形象、转移人们对其骇人的人权记录的关注。"
-    },
-    {
-     "word": "ring hollow",
-     "pos": "phrase",
-     "phonetic": "/rɪŋ ˈhɒləʊ/",
-     "meaning_zh": "听起来空洞；显得虚伪",
-     "example_en": "That rings hollow if F1 shrugs off who it is partnering with.",
-     "example_zh": "如果F1对自己与谁合作不以为意，那这话听起来就很空洞。"
-    },
-    {
-     "word": "shrug off",
-     "pos": "phrase",
-     "phonetic": "/ʃrʌɡ ɒf/",
-     "meaning_zh": "对……不以为意；置之不理",
-     "example_en": "That rings hollow if F1 shrugs off who it is partnering with.",
-     "example_zh": "如果F1对自己与谁合作不以为意，那这话听起来就很空洞。"
-    },
-    {
-     "word": "prolific",
-     "pos": "adj.",
-     "phonetic": "/prəˈlɪfɪk/",
-     "meaning_zh": "（在坏事上）频繁的；大量的",
-     "example_en": "Rwanda’s authorities are prolific in arbitrary detention, torture and the repression of free speech.",
-     "example_zh": "卢旺达当局在任意拘留、酷刑和压制言论自由方面行为频仍。"
-    }
-   ],
-   "source": "The Guardian · World",
-   "word_count": 801,
-   "level": "B2"
   }
  ]
 }
