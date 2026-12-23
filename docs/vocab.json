@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T02:55:07",
- "count": 620,
+ "updated": "2026-12-23T01:43:16",
+ "count": 627,
  "vocab": [
   {
    "word": "set aside",
@@ -202,6 +202,17 @@
    ]
   },
   {
+   "word": "leverage",
+   "pos": "n.",
+   "phonetic": "/ˈlevərɪdʒ/",
+   "meaning_zh": "筹码、可施压的影响力（不可数，常搭配 increase/gain leverage in dealings with sb）",
+   "count": 2,
+   "dates": [
+    "2026-12-01",
+    "2026-12-23"
+   ]
+  },
+  {
    "word": "mitigate",
    "pos": "v.",
    "phonetic": "/ˈmɪtɪɡeɪt/",
@@ -224,6 +235,17 @@
    ]
   },
   {
+   "word": "overture",
+   "pos": "n.",
+   "phonetic": "/ˈoʊvərtʃər/",
+   "meaning_zh": "（为开启对话、改善关系而作出的）示好姿态、提议；常用复数",
+   "count": 2,
+   "dates": [
+    "2026-12-01",
+    "2026-12-23"
+   ]
+  },
+  {
    "word": "pushback",
    "pos": "n.",
    "phonetic": "/ˈpʊʃbæk/",
@@ -243,6 +265,17 @@
    "dates": [
     "2026-10-21",
     "2026-11-15"
+   ]
+  },
+  {
+   "word": "rebuff",
+   "pos": "v.",
+   "phonetic": "/rɪˈbʌf/",
+   "meaning_zh": "断然拒绝；驳回",
+   "count": 2,
+   "dates": [
+    "2026-11-03",
+    "2026-12-23"
    ]
   },
   {
@@ -837,6 +870,16 @@
    ]
   },
   {
+   "word": "bargaining chip",
+   "pos": "n.",
+   "phonetic": "/ˈbɑːrɡənɪŋ tʃɪp/",
+   "meaning_zh": "谈判筹码（可数，常说 use sth as a bargaining chip）",
+   "count": 1,
+   "dates": [
+    "2026-12-23"
+   ]
+  },
+  {
    "word": "batter",
    "pos": "v.",
    "phonetic": "/ˈbætə(r)/",
@@ -1094,6 +1137,16 @@
    "count": 1,
    "dates": [
     "2026-10-22"
+   ]
+  },
+  {
+   "word": "bolster (up)",
+   "pos": "phr. v.",
+   "phonetic": "/ˈboʊlstər ʌp/",
+   "meaning_zh": "加强；提振（军事、经济、信心等都可搭配，up 可省）",
+   "count": 1,
+   "dates": [
+    "2026-12-23"
    ]
   },
   {
@@ -2094,6 +2147,16 @@
    "count": 1,
    "dates": [
     "2026-11-27"
+   ]
+  },
+  {
+   "word": "enshrine",
+   "pos": "v.",
+   "phonetic": "/ɪnˈʃraɪn/",
+   "meaning_zh": "把……奉为神圣；把……正式写入（宪法、法律）",
+   "count": 1,
+   "dates": [
+    "2026-12-23"
    ]
   },
   {
@@ -3427,16 +3490,6 @@
    ]
   },
   {
-   "word": "leverage",
-   "pos": "n.",
-   "phonetic": "/ˈlevərɪdʒ/",
-   "meaning_zh": "筹码、可施压的影响力（不可数，常搭配 increase/gain leverage in dealings with sb）",
-   "count": 1,
-   "dates": [
-    "2026-12-01"
-   ]
-  },
-  {
    "word": "levy",
    "pos": "n.",
    "phonetic": "/ˈlevi/",
@@ -3644,6 +3697,16 @@
    "count": 1,
    "dates": [
     "2026-10-13"
+   ]
+  },
+  {
+   "word": "mobilize",
+   "pos": "v.",
+   "phonetic": "/ˈmoʊbəlaɪz/",
+   "meaning_zh": "动员；调动（人力、资源）",
+   "count": 1,
+   "dates": [
+    "2026-12-23"
    ]
   },
   {
@@ -3987,16 +4050,6 @@
    ]
   },
   {
-   "word": "overture",
-   "pos": "n.",
-   "phonetic": "/ˈoʊvərtʃər/",
-   "meaning_zh": "（为开启对话、改善关系而作出的）示好姿态、提议；常用复数",
-   "count": 1,
-   "dates": [
-    "2026-12-01"
-   ]
-  },
-  {
    "word": "pageantry",
    "pos": "n.",
    "phonetic": "/ˈpædʒəntri/",
@@ -4204,6 +4257,16 @@
    "count": 1,
    "dates": [
     "2026-12-20"
+   ]
+  },
+  {
+   "word": "plenary",
+   "pos": "adj.",
+   "phonetic": "/ˈpliːnəri/",
+   "meaning_zh": "全体的；全体出席的（plenary meeting/session 全体会议，是报道党代会、议会的高频词）",
+   "count": 1,
+   "dates": [
+    "2026-12-23"
    ]
   },
   {
@@ -4614,16 +4677,6 @@
    "count": 1,
    "dates": [
     "2026-10-25"
-   ]
-  },
-  {
-   "word": "rebuff",
-   "pos": "v.",
-   "phonetic": "/rɪˈbʌf/",
-   "meaning_zh": "断然拒绝；驳回",
-   "count": 1,
-   "dates": [
-    "2026-11-03"
    ]
   },
   {
@@ -5817,6 +5870,16 @@
    ]
   },
   {
+   "word": "undermine",
+   "pos": "v.",
+   "phonetic": "/ˌʌndərˈmaɪn/",
+   "meaning_zh": "削弱；暗中破坏（常搭配 status / position / credibility / efforts）",
+   "count": 1,
+   "dates": [
+    "2026-12-23"
+   ]
+  },
+  {
    "word": "underway",
    "pos": "adj.",
    "phonetic": "/ˌʌndəˈweɪ/",
@@ -6054,6 +6117,16 @@
    "count": 1,
    "dates": [
     "2026-11-20"
+   ]
+  },
+  {
+   "word": "vow",
+   "pos": "v.",
+   "phonetic": "/vaʊ/",
+   "meaning_zh": "誓言；郑重宣称（比 say 更强调决心和公开承诺）",
+   "count": 1,
+   "dates": [
+    "2026-12-23"
    ]
   },
   {

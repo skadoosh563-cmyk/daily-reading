@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-22T02:55:07",
- "count": 65,
+ "updated": "2026-12-23T01:43:16",
+ "count": 66,
  "items": [
+  {
+   "id": "north-korean-leader-kim-calls-for-furthe",
+   "date": "2026-12-23",
+   "title_zh": "朝鲜领导人金正恩呼吁在2027年进一步扩充核力量",
+   "summary": "朝鲜劳动党年终全会结束后，金正恩要求继续“无条件”扩充核力量，并誓言抵制外界削弱其“核武器国家战略地位”的企图。报道同时盘点了朝鲜这一年密集的军事展示，并引用韩国专家解读：把核武库写进宪法、说成“国家认同与存亡”，意味着平壤不仅拒绝无核化，连核冻结这类中间方案也不接受。文章还梳理了朝美对话自2019年破裂后的僵局、特朗普明年会面的表态，以及朝鲜通过援俄、亲华来增加筹码的策略。这是一篇典型的外媒半岛局势分析报道，适合学习政治外交类高频表达和长难句结构。",
+   "vocab": [
+    {
+     "word": "vow",
+     "pos": "v.",
+     "phonetic": "/vaʊ/",
+     "meaning_zh": "誓言；郑重宣称（比 say 更强调决心和公开承诺）",
+     "example_en": "Kim has repeatedly vowed to never give up North Korea's nuclear weapons, which he likely sees as his strongest guarantee of survival.",
+     "example_zh": "金正恩多次誓言绝不放弃朝鲜的核武器——他很可能是将其视为自身生存的最强保障。"
+    },
+    {
+     "word": "undermine",
+     "pos": "v.",
+     "phonetic": "/ˌʌndərˈmaɪn/",
+     "meaning_zh": "削弱；暗中破坏（常搭配 status / position / credibility / efforts）",
+     "example_en": "Kim stressed Pyongyang would \"never tolerate the unilateral moves of the hostile forces to change the constitution and strategic position,\" referring to efforts to undermine the country's nuclear status, according to KCNA.",
+     "example_zh": "据朝中社报道，金正恩强调平壤“绝不容忍敌对势力单方面改变宪法和战略地位的举动”，指的是破坏朝鲜核地位的各种企图。"
+    },
+    {
+     "word": "bolster (up)",
+     "pos": "phr. v.",
+     "phonetic": "/ˈboʊlstər ʌp/",
+     "meaning_zh": "加强；提振（军事、经济、信心等都可搭配，up 可省）",
+     "example_en": "Kim said his party and government remain committed to an \"unconditional development-oriented line of bolstering up the nuclear forces,\" the official Korean Central News Agency reported Tuesday.",
+     "example_zh": "据官方朝鲜中央通讯社周二报道，金正恩说党和政府仍致力于“无条件的发展导向的加强核力量路线”。"
+    },
+    {
+     "word": "plenary",
+     "pos": "adj.",
+     "phonetic": "/ˈpliːnəri/",
+     "meaning_zh": "全体的；全体出席的（plenary meeting/session 全体会议，是报道党代会、议会的高频词）",
+     "example_en": "In a speech during a four-day plenary meeting of the Workers' Party's Central Committee that ended Monday, Kim said his party and government remain committed to an \"unconditional development-oriented line of bolstering up the nuclear forces\".",
+     "example_zh": "金正恩在劳动党中央委员会为期四天、于周一结束的全体会议上发表讲话时说，党和政府仍致力于“无条件的发展导向的加强核力量路线”。"
+    },
+    {
+     "word": "mobilize",
+     "pos": "v.",
+     "phonetic": "/ˈmoʊbəlaɪz/",
+     "meaning_zh": "动员；调动（人力、资源）",
+     "example_en": "Kim also stressed internal unity and national development goals, including construction and industrial projects, as he continues to mobilize the population for economic development while directing resources toward the military.",
+     "example_zh": "金正恩还强调了内部团结和国家发展目标，包括建设和工业项目；他在把资源投向军事的同时，继续动员民众投入经济发展。"
+    },
+    {
+     "word": "enshrine",
+     "pos": "v.",
+     "phonetic": "/ɪnˈʃraɪn/",
+     "meaning_zh": "把……奉为神圣；把……正式写入（宪法、法律）",
+     "example_en": "Kim has repeatedly vowed to never give up North Korea's nuclear weapons, which he likely sees as his strongest guarantee of survival, and has enshrined the country's nuclear development goals in its constitution.",
+     "example_zh": "金正恩多次誓言绝不放弃朝鲜的核武器——他很可能是将其视为自身生存的最强保障——并把国家核发展目标写入宪法。"
+    },
+    {
+     "word": "bargaining chip",
+     "pos": "n.",
+     "phonetic": "/ˈbɑːrɡənɪŋ tʃɪp/",
+     "meaning_zh": "谈判筹码（可数，常说 use sth as a bargaining chip）",
+     "example_en": "\"By invoking North Korea's 'constitution and strategic position,' Kim is declaring that possessing and advancing the country's nuclear arsenal is not a policy choice or bargaining chip, but a matter of national identity and existence,\" said Lim Eul-chul.",
+     "example_zh": "林乙出说：“金正恩援引朝鲜的‘宪法和战略地位’，是在宣示：拥有并发展本国核武库不是一项政策选择或谈判筹码，而是关乎国家认同和存亡的问题。”"
+    },
+    {
+     "word": "rebuff",
+     "pos": "v.",
+     "phonetic": "/rɪˈbʌf/",
+     "meaning_zh": "断然拒绝；冷落（外交语境常指拒绝对方的示好或提议）",
+     "example_en": "Kim's government has rebuffed U.S. overtures since Trump began his second term, demanding that Washington drop its denuclearization demands as a precondition for talks.",
+     "example_zh": "自特朗普第二任期开始以来，金正恩政府一直拒绝美方示好，要求华盛顿放弃以无核化为对话前提条件。"
+    },
+    {
+     "word": "overture",
+     "pos": "n.",
+     "phonetic": "/ˈoʊvərtʃər/",
+     "meaning_zh": "（主动发出的）示好、试探性提议，通常用复数 overtures",
+     "example_en": "Kim's government has rebuffed U.S. overtures since Trump began his second term.",
+     "example_zh": "自特朗普第二任期开始以来，金正恩政府一直拒绝美方示好。"
+    },
+    {
+     "word": "leverage",
+     "pos": "n.",
+     "phonetic": "/ˈlevərɪdʒ/",
+     "meaning_zh": "筹码；影响力；讨价还价的本钱（不可数）",
+     "example_en": "Kim's government has rebuffed U.S. overtures since Trump began his second term, demanding that Washington drop its denuclearization demands as a precondition for talks, while seeking to strengthen its leverage through closer ties with Russia and China.",
+     "example_zh": "自特朗普第二任期开始以来，金正恩政府一直拒绝美方示好，要求华盛顿放弃以无核化为对话前提条件，同时寻求通过加强与俄罗斯和中国的关系来增强自身筹码。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 666,
+   "level": "B2"
+  },
   {
    "id": "consumer-expert-katie-thomas-on-what-hol",
    "date": "2026-12-22",
@@ -5402,97 +5493,6 @@
    "source": "NPR · World",
    "word_count": 1121,
    "level": "B2"
-  },
-  {
-   "id": "trump-drops-some-canada-tariffs-in-bid-t",
-   "date": "2026-10-24",
-   "title_zh": "特朗普取消部分对加拿大关税，以助缅因州陷入苦战的苏珊·柯林斯",
-   "summary": "文章报道特朗普政府以“更好地服务公共利益”为由，取消了对加拿大部分农产品和加工设备的关税，此举被视为对缅因州共和党参议员苏珊·柯林斯的选举助攻。柯林斯正面临与民主党人特洛伊·杰克逊的激烈选战，这场选举可能决定参议院控制权归属。文章分析了关税对缅因州经济的冲击、加美贸易战背景，以及民主党对特朗普此举政治动机的批评。",
-   "vocab": [
-    {
-     "word": "hand a win to",
-     "pos": "phrase",
-     "phonetic": "/hænd ə wɪn tə/",
-     "meaning_zh": "给某人送去一场胜利；让某人获益",
-     "example_en": "Donald Trump dropped some of the US’s tariffs on Canada on Friday to “better serve the public interest” the White House said, handing a win to Susan Collins.",
-     "example_zh": "白宫表示，唐纳德·特朗普周五取消了对加拿大部分商品的关税，以“更好地服务公共利益”，这给苏珊·柯林斯送去了一场胜利。"
-    },
-    {
-     "word": "embattled",
-     "pos": "adj.",
-     "phonetic": "/ɪmˈbætld/",
-     "meaning_zh": "陷入困境的；饱受批评或挑战的",
-     "example_en": "…handing a win to Susan Collins, the embattled Republican senator for Maine…",
-     "example_zh": "……给缅因州陷入苦战的共和党参议员苏珊·柯林斯送去了一场胜利……"
-    },
-    {
-     "word": "flip control of",
-     "pos": "phrase",
-     "phonetic": "/flɪp kənˈtroʊl əv/",
-     "meaning_zh": "翻转对……的控制权；夺取控制权",
-     "example_en": "…a tight re-election campaign that will help determine whether Democrats can flip control of Congress.",
-     "example_zh": "……一场激烈的连任竞选，这将有助于决定民主党能否翻转对国会的控制权。"
-    },
-    {
-     "word": "exemption",
-     "pos": "n.",
-     "phonetic": "/ɪɡˈzempʃn/",
-     "meaning_zh": "豁免；免除",
-     "example_en": "Collins announced that the exemptions would apply to nine agricultural products…",
-     "example_zh": "柯林斯宣布，豁免将适用于九种农产品……"
-    },
-    {
-     "word": "incur",
-     "pos": "v.",
-     "phonetic": "/ɪnˈkɜːr/",
-     "meaning_zh": "招致；遭受（损失、费用等）",
-     "example_en": "…that are “unavailable from American suppliers or cannot be replaced without incurring significant expense”.",
-     "example_zh": "……这些材料“无法从美国供应商处获得，或者替换它们将招致巨额费用”。"
-    },
-    {
-     "word": "refine the scope of",
-     "pos": "phrase",
-     "phonetic": "/rɪˈfaɪn ðə skoʊp əv/",
-     "meaning_zh": "调整……的范围",
-     "example_en": "“President Trump is further refining the scope of the July 20 and September 8 actions to better serve the public interest…”",
-     "example_zh": "“特朗普总统正在进一步调整7月20日和9月8日行动的范围，以更好地服务公共利益……”"
-    },
-    {
-     "word": "toss-up",
-     "pos": "n.",
-     "phonetic": "/ˈtɔːs ʌp/",
-     "meaning_zh": "胜负难料的局面；胶着的竞争",
-     "example_en": "The race is crucial for the Democratic party’s hopes of flipping control of the chamber, and is so far considered a toss-up.",
-     "example_zh": "这场竞选对民主党翻转参议院控制权的希望至关重要，而且到目前为止被认为胜负难料。"
-    },
-    {
-     "word": "touch a nerve",
-     "pos": "phrase",
-     "phonetic": "/tʌtʃ ə nɜːrv/",
-     "meaning_zh": "触动敏感神经；引起强烈反应",
-     "example_en": "The trade war between Canada and Maine has touched a nerve in the state, which relies heavily on commerce with Canada.",
-     "example_zh": "加拿大与缅因州之间的贸易战触动了该州的敏感神经，该州严重依赖与加拿大的商业往来。"
-    },
-    {
-     "word": "take a hit",
-     "pos": "phrase",
-     "phonetic": "/teɪk ə hɪt/",
-     "meaning_zh": "遭受打击；受到负面影响",
-     "example_en": "Many of the industries most entrenched in the state’s history – such as logging, lobstering and fishing – were expected to take a hit after Trump’s tariff announcements this year.",
-     "example_zh": "该州历史上最根深蒂固的许多产业——如伐木业、龙虾捕捞业和渔业——预计在特朗普今年宣布关税后将遭受打击。"
-    },
-    {
-     "word": "seize on",
-     "pos": "phrase",
-     "phonetic": "/siːz ɑːn/",
-     "meaning_zh": "抓住（机会、话题等）大做文章；利用",
-     "example_en": "Jackson has frequently seized on this line of attack since replacing Graham Platner on the Democratic ticket.",
-     "example_zh": "杰克逊自取代格雷厄姆·普拉特纳成为民主党候选人以来，经常抓住这一攻击线大做文章。"
-    }
-   ],
-   "source": "The Guardian · World",
-   "word_count": 704,
-   "level": "C1"
   }
  ]
 }
