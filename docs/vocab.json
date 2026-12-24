@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T01:43:16",
- "count": 627,
+ "updated": "2026-12-24T01:49:54",
+ "count": 638,
  "vocab": [
   {
    "word": "set aside",
@@ -122,6 +122,17 @@
    "dates": [
     "2026-12-04",
     "2026-12-11"
+   ]
+  },
+  {
+   "word": "downplay",
+   "pos": "v.",
+   "phonetic": "/ˌdaʊnˈpleɪ/",
+   "meaning_zh": "淡化，轻描淡写",
+   "count": 2,
+   "dates": [
+    "2026-11-09",
+    "2026-12-24"
    ]
   },
   {
@@ -1450,6 +1461,16 @@
    ]
   },
   {
+   "word": "clamp down on",
+   "pos": "phr. v.",
+   "phonetic": "/klæmp daʊn ɑːn/",
+   "meaning_zh": "打压；严加管制",
+   "count": 1,
+   "dates": [
+    "2026-12-24"
+   ]
+  },
+  {
    "word": "clash with",
    "pos": "v. phr.",
    "phonetic": "/klæʃ wɪð/",
@@ -1487,6 +1508,26 @@
    "count": 1,
    "dates": [
     "2026-11-16"
+   ]
+  },
+  {
+   "word": "combustible",
+   "pos": "adj.",
+   "phonetic": "/kəmˈbʌstəbl/",
+   "meaning_zh": "易燃的；（局势）一触即发的",
+   "count": 1,
+   "dates": [
+    "2026-12-24"
+   ]
+  },
+  {
+   "word": "come bearing gifts",
+   "pos": "phr.",
+   "phonetic": "/kʌm ˈberiɪŋ ɡɪfts/",
+   "meaning_zh": "带着礼物来（含“有备而来、示好”的意味）",
+   "count": 1,
+   "dates": [
+    "2026-12-24"
    ]
   },
   {
@@ -2060,16 +2101,6 @@
    ]
   },
   {
-   "word": "downplay",
-   "pos": "v.",
-   "phonetic": "/ˌdaʊnˈpleɪ/",
-   "meaning_zh": "淡化，轻描淡写",
-   "count": 1,
-   "dates": [
-    "2026-11-09"
-   ]
-  },
-  {
    "word": "draw attention",
    "pos": "phr.",
    "phonetic": "/drɔː əˈtenʃn/",
@@ -2490,6 +2521,16 @@
    ]
   },
   {
+   "word": "float",
+   "pos": "v.",
+   "phonetic": "/floʊt/",
+   "meaning_zh": "试探性地提出（想法、计划）",
+   "count": 1,
+   "dates": [
+    "2026-12-24"
+   ]
+  },
+  {
    "word": "floated",
    "pos": "v.",
    "phonetic": "/ˈfləʊtɪd/",
@@ -2667,6 +2708,16 @@
    "count": 1,
    "dates": [
     "2026-12-01"
+   ]
+  },
+  {
+   "word": "get on solid footing",
+   "pos": "phr.",
+   "phonetic": "/ɡet ɒn ˈsɑːlɪd ˈfʊtɪŋ/",
+   "meaning_zh": "建立稳固的关系或立足点",
+   "count": 1,
+   "dates": [
+    "2026-12-24"
    ]
   },
   {
@@ -2917,6 +2968,16 @@
    "count": 1,
    "dates": [
     "2026-11-28"
+   ]
+  },
+  {
+   "word": "headway",
+   "pos": "n.",
+   "phonetic": "/ˈhedweɪ/",
+   "meaning_zh": "进展；前进（常用于 make headway / look for headway）",
+   "count": 1,
+   "dates": [
+    "2026-12-24"
    ]
   },
   {
@@ -3847,6 +3908,26 @@
    "count": 1,
    "dates": [
     "2026-11-21"
+   ]
+  },
+  {
+   "word": "on hand",
+   "pos": "phr.",
+   "phonetic": "/ɑːn hænd/",
+   "meaning_zh": "在场；到场出席",
+   "count": 1,
+   "dates": [
+    "2026-12-24"
+   ]
+  },
+  {
+   "word": "on its heels",
+   "pos": "idiom",
+   "phonetic": "/ɑːn ɪts hiːlz/",
+   "meaning_zh": "节节败退；处于劣势，被逼得后退",
+   "count": 1,
+   "dates": [
+    "2026-12-24"
    ]
   },
   {
@@ -4960,6 +5041,16 @@
    ]
   },
   {
+   "word": "scale back",
+   "pos": "phr. v.",
+   "phonetic": "/skeɪl bæk/",
+   "meaning_zh": "缩减；收缩（规模、行动）",
+   "count": 1,
+   "dates": [
+    "2026-12-24"
+   ]
+  },
+  {
    "word": "scarce",
    "pos": "adj.",
    "phonetic": "/skeəs/",
@@ -5630,6 +5721,16 @@
    ]
   },
   {
+   "word": "talk up",
+   "pos": "phr. v.",
+   "phonetic": "/tɔːk ʌp/",
+   "meaning_zh": "大力吹捧；为……说好话",
+   "count": 1,
+   "dates": [
+    "2026-12-24"
+   ]
+  },
+  {
    "word": "the cards were stacked against sb",
    "pos": "idiom",
    "phonetic": "/ðə kɑːdz wə stækt əˈɡenst/",
@@ -5987,6 +6088,16 @@
    "count": 1,
    "dates": [
     "2026-11-11"
+   ]
+  },
+  {
+   "word": "vacillate",
+   "pos": "v.",
+   "phonetic": "/ˈvæsəleɪt/",
+   "meaning_zh": "摇摆不定；犹豫反复",
+   "count": 1,
+   "dates": [
+    "2026-12-24"
    ]
   },
   {
