@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T01:49:54",
- "count": 638,
+ "updated": "2026-12-25T01:50:14",
+ "count": 646,
  "vocab": [
   {
    "word": "set aside",
@@ -375,6 +375,17 @@
    "dates": [
     "2026-10-21",
     "2026-10-29"
+   ]
+  },
+  {
+   "word": "tit-for-tat",
+   "pos": "adj.",
+   "phonetic": "/ˌtɪt fə ˈtæt/",
+   "meaning_zh": "针锋相对的，以牙还牙的",
+   "count": 2,
+   "dates": [
+    "2026-11-02",
+    "2026-12-25"
    ]
   },
   {
@@ -1058,6 +1069,16 @@
    "count": 1,
    "dates": [
     "2026-10-21"
+   ]
+  },
+  {
+   "word": "bilateral",
+   "pos": "adj.",
+   "phonetic": "/ˌbaɪˈlætərəl/",
+   "meaning_zh": "双边的（涉及两个国家或两方的）",
+   "count": 1,
+   "dates": [
+    "2026-12-25"
    ]
   },
   {
@@ -1781,6 +1802,16 @@
    ]
   },
   {
+   "word": "curb",
+   "pos": "v.",
+   "phonetic": "/kɜːrb/",
+   "meaning_zh": "限制，抑制，约束",
+   "count": 1,
+   "dates": [
+    "2026-12-25"
+   ]
+  },
+  {
    "word": "curb appeal",
    "pos": "n.",
    "phonetic": "/ˈkɜːrb əpiːl/",
@@ -1971,6 +2002,16 @@
    ]
   },
   {
+   "word": "deviate from",
+   "pos": "v. phr.",
+   "phonetic": "/ˈdiːvieɪt frəm/",
+   "meaning_zh": "偏离，背离（原则、共识、计划等）",
+   "count": 1,
+   "dates": [
+    "2026-12-25"
+   ]
+  },
+  {
    "word": "dictate",
    "pos": "v.",
    "phonetic": "/ˈdɪkteɪt/",
@@ -2128,6 +2169,16 @@
    "count": 1,
    "dates": [
     "2026-10-25"
+   ]
+  },
+  {
+   "word": "ease",
+   "pos": "v.",
+   "phonetic": "/iːz/",
+   "meaning_zh": "放宽，放松（限制、管制等）；ease export restrictions 放宽出口限制",
+   "count": 1,
+   "dates": [
+    "2026-12-25"
    ]
   },
   {
@@ -3278,6 +3329,16 @@
    "count": 1,
    "dates": [
     "2026-11-22"
+   ]
+  },
+  {
+   "word": "in the wake of",
+   "pos": "prep. phr.",
+   "phonetic": "/ɪn ðə weɪk əv/",
+   "meaning_zh": "在……之后，紧随……而来（多用于事件、丑闻、危机之后）",
+   "count": 1,
+   "dates": [
+    "2026-12-25"
    ]
   },
   {
@@ -5801,16 +5862,6 @@
    ]
   },
   {
-   "word": "tit-for-tat",
-   "pos": "adj.",
-   "phonetic": "/ˌtɪt fə ˈtæt/",
-   "meaning_zh": "针锋相对的，以牙还牙的",
-   "count": 1,
-   "dates": [
-    "2026-11-02"
-   ]
-  },
-  {
    "word": "touch a nerve",
    "pos": "phrase",
    "phonetic": "/tʌtʃ ə nɜːrv/",
@@ -5818,6 +5869,16 @@
    "count": 1,
    "dates": [
     "2026-10-24"
+   ]
+  },
+  {
+   "word": "tout",
+   "pos": "v.",
+   "phonetic": "/taʊt/",
+   "meaning_zh": "吹捧、夸耀、大肆宣传（常含“自我推销”的意味）",
+   "count": 1,
+   "dates": [
+    "2026-12-25"
    ]
   },
   {
@@ -5888,6 +5949,16 @@
    "count": 1,
    "dates": [
     "2026-10-30"
+   ]
+  },
+  {
+   "word": "truce",
+   "pos": "n.",
+   "phonetic": "/truːs/",
+   "meaning_zh": "休战，停战（协定）；本文指中美之间的“贸易休战”",
+   "count": 1,
+   "dates": [
+    "2026-12-25"
    ]
   },
   {
@@ -6268,6 +6339,16 @@
    "count": 1,
    "dates": [
     "2026-12-07"
+   ]
+  },
+  {
+   "word": "wage",
+   "pos": "v.",
+   "phonetic": "/weɪdʒ/",
+   "meaning_zh": "发动、进行（战争、运动）；常见搭配 wage a war / campaign against",
+   "count": 1,
+   "dates": [
+    "2026-12-25"
    ]
   },
   {

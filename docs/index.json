@@ -1,7 +1,90 @@
 {
- "updated": "2026-12-24T01:49:54",
- "count": 67,
+ "updated": "2026-12-25T01:50:14",
+ "count": 68,
  "items": [
+  {
+   "id": "u-s-and-china-agree-to-extend-their-trad",
+   "date": "2026-12-25",
+   "title_zh": "美国与中国同意将贸易休战延长六个月",
+   "summary": "在特朗普与习近平上周会晤之后，中美宣布把2025年底在韩国达成的贸易休战再延长六个月，一直到2027年7月10日，双方承诺维持低关税、放宽稀土等出口限制。但文章同时指出，围绕高性能计算机芯片的摩擦仍在升级：美国国会本周通过法案，进一步限制中国获得高端芯片，北京则警告可能采取反制措施，而特朗普尚未决定是否签署该法案。文中引用了中国商务部与外交部、美国财长和贸易代表、智库专家卡特勒以及特朗普本人的表态。这篇报道非常适合B2学习者练习新闻体长句的切分、外交辞令里的委婉表达，以及如何在一篇短稿里同时呈现“合作”与“摩擦”两条线。",
+   "vocab": [
+    {
+     "word": "truce",
+     "pos": "n.",
+     "phonetic": "/truːs/",
+     "meaning_zh": "休战，停战（协定）；本文指中美之间的“贸易休战”",
+     "example_en": "The one-year trade truce, agreed to by Trump and Xi in South Korea in late 2025, was set to expire on Jan. 10 after being extended.",
+     "example_zh": "这项为期一年的贸易休战是特朗普与习近平2025年底在韩国达成的，此前已延长过一次，原定于1月10日到期。"
+    },
+    {
+     "word": "bilateral",
+     "pos": "adj.",
+     "phonetic": "/ˌbaɪˈlætərəl/",
+     "meaning_zh": "双边的（涉及两个国家或两方的）",
+     "example_en": "China calls for stable bilateral economic relations",
+     "example_zh": "中国呼吁稳定的双边经济关系"
+    },
+    {
+     "word": "wage",
+     "pos": "v.",
+     "phonetic": "/weɪdʒ/",
+     "meaning_zh": "发动、进行（战争、运动）；常见搭配 wage a war / campaign against",
+     "example_en": "The truce, which will last until July 10, 2027, came after Trump waged a trade war with China in early 2025, pushing tariffs on Chinese imports as high as 145% in a cycle of tit-for-tat moves from both countries.",
+     "example_zh": "这项休战将持续到2027年7月10日。此前特朗普在2025年初对中国发动贸易战，在两国你来我往的回合中把中国输美商品的关税一路推高到145%。"
+    },
+    {
+     "word": "tit-for-tat",
+     "pos": "adj.",
+     "phonetic": "/ˌtɪt fər ˈtæt/",
+     "meaning_zh": "针锋相对的，以牙还牙的；tit-for-tat moves 指“你来我往的相互报复举动”",
+     "example_en": "The truce, which will last until July 10, 2027, came after Trump waged a trade war with China in early 2025, pushing tariffs on Chinese imports as high as 145% in a cycle of tit-for-tat moves from both countries.",
+     "example_zh": "这项休战将持续到2027年7月10日。此前特朗普在2025年初对中国发动贸易战，在两国你来我往的回合中把中国输美商品的关税一路推高到145%。"
+    },
+    {
+     "word": "ease",
+     "pos": "v.",
+     "phonetic": "/iːz/",
+     "meaning_zh": "放宽，放松（限制、管制等）；ease export restrictions 放宽出口限制",
+     "example_en": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as those on China's rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles.",
+     "example_zh": "全球最大的两个经济体同意将关税税率维持在低位，并放宽出口限制，例如中国稀土元素的出口限制——稀土对于制造从电动汽车到战斗机、导弹等一系列产品都至关重要。"
+    },
+    {
+     "word": "curb",
+     "pos": "v.",
+     "phonetic": "/kɜːrb/",
+     "meaning_zh": "限制，抑制，约束",
+     "example_en": "Congress passed a bill this week that would further curb China's access to high-powered chips in an effort to ensure the U.S. will prevail in the artificial intelligence race.",
+     "example_zh": "国会本周通过了一项法案，将进一步限制中国获取高性能芯片，以确保美国在人工智能竞赛中占上风。"
+    },
+    {
+     "word": "in the wake of",
+     "pos": "prep. phr.",
+     "phonetic": "/ɪn ðə weɪk əv/",
+     "meaning_zh": "在……之后，紧随……而来（多用于事件、丑闻、危机之后）",
+     "example_en": "The extension comes as tensions rise over Beijing's access to powerful U.S. computer chips in the wake of the Nvidia scandal, which saw the company's advanced artificial intelligence technology wind up in China.",
+     "example_zh": "此次延长的背景是，英伟达事件——该公司的先进人工智能技术最终流入中国——之后，围绕北京获取美国高性能计算机芯片的紧张情绪不断上升。"
+    },
+    {
+     "word": "deviate from",
+     "pos": "v. phr.",
+     "phonetic": "/ˈdiːvieɪt frəm/",
+     "meaning_zh": "偏离，背离（原则、共识、计划等）",
+     "example_en": "Guo, the Chinese Foreign Ministry spokesperson, said the bill \"deviates from the important common understandings reached by the two leaders and the arrangements for economic and trade consultations between the two sides and seriously undermines bilateral relations.\"",
+     "example_zh": "中国外交部发言人郭嘉昆表示，该法案“偏离了两国领导人达成的重要共识和双方经贸磋商的安排，严重损害双边关系”。"
+    },
+    {
+     "word": "tout",
+     "pos": "v.",
+     "phonetic": "/taʊt/",
+     "meaning_zh": "吹捧、夸耀、大肆宣传（常含“自我推销”的意味）",
+     "example_en": "Trump, speaking Wednesday at an unrelated event at his Mar-a-Lago estate in Florida, touted his \"strong relationship\" with Xi, saying he is \"a fantastic person\" and the two leaders \"get along great, and that's a very positive thing.\"",
+     "example_zh": "特朗普周三在佛罗里达州海湖庄园一场无关活动上讲话时，大力夸耀自己与习近平的“牢固关系”，称习近平是“一个了不起的人”，两位领导人“相处得非常好，这是非常积极的事”。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 713,
+   "level": "B2"
+  },
   {
    "id": "trump-says-he-and-israel-s-eisenkot-have",
    "date": "2026-12-24",
@@ -5418,97 +5501,6 @@
    "source": "The Guardian · World",
    "word_count": 624,
    "level": "C1"
-  },
-  {
-   "id": "volkswagen-to-build-4bn-audi-suv-factory",
-   "date": "2026-10-26",
-   "title_zh": "大众汽车不顾本土裁员，仍将在美投资40亿美元建奥迪SUV工厂",
-   "summary": "奥迪宣布将在美国佐治亚州梅肯市投资40亿美元建厂，生产大型SUV，预计创造4500个岗位。此举发生在特朗普关税政策给大众带来巨额成本、且大众在德国本土裁员关厂的背景下。奥迪CEO还罕见地出现在特朗普的竞选集会上。文章揭示了跨国车企在贸易战与选举政治夹缝中的两难处境，适合学习商业报道中「关税、就业、投资」类高频表达。",
-   "vocab": [
-    {
-     "word": "steep tariffs",
-     "pos": "n. phrase",
-     "phonetic": "/stiːp ˈtærɪfs/",
-     "meaning_zh": "高额关税",
-     "example_en": "Volkswagen, struggles with the impact of steep tariffs imposed by Donald Trump.",
-     "example_zh": "大众汽车正艰难应对唐纳德·特朗普征收的高额关税带来的冲击。"
-    },
-    {
-     "word": "campaign rally",
-     "pos": "n. phrase",
-     "phonetic": "/kæmˈpeɪn ˈræli/",
-     "meaning_zh": "竞选集会",
-     "example_en": "joined Trump on stage at a campaign rally on Saturday night",
-     "example_zh": "周六晚上在特朗普的一场竞选集会上同台"
-    },
-    {
-     "word": "retain control",
-     "pos": "v. phrase",
-     "phonetic": "/rɪˈteɪn kənˈtroʊl/",
-     "meaning_zh": "保住控制权",
-     "example_en": "The Republican party under Trump is trying to retain control of both houses of Congress",
-     "example_zh": "特朗普领导下的共和党正试图保住对国会两院的控制权"
-    },
-    {
-     "word": "poll poorly",
-     "pos": "v. phrase",
-     "phonetic": "/poʊl ˈpʊrli/",
-     "meaning_zh": "民调表现不佳",
-     "example_en": "it is polling poorly as it struggles with higher fuel prices",
-     "example_zh": "由于难以应对燃料价格上涨，其民调表现不佳"
-    },
-    {
-     "word": "seize on",
-     "pos": "v. phrase",
-     "phonetic": "/siːz ɒn/",
-     "meaning_zh": "抓住（机会、话题等）大做文章",
-     "example_en": "has seized on any new factory investments",
-     "example_zh": "抓住任何新的工厂投资大做文章"
-    },
-    {
-     "word": "premium brand",
-     "pos": "n. phrase",
-     "phonetic": "/ˈpriːmiəm brænd/",
-     "meaning_zh": "高端品牌",
-     "example_en": "Audi, Volkswagen’s most important premium brand, has suffered from Trump’s 15% tariffs",
-     "example_zh": "奥迪是大众最重要的高端品牌，已因特朗普对欧盟进口商品征收15%关税而受损"
-    },
-    {
-     "word": "in favour of",
-     "pos": "prep. phrase",
-     "phonetic": "/ɪn ˈfeɪvər əv/",
-     "meaning_zh": "偏向、支持（此处指转而支持燃油车）",
-     "example_en": "the president’s efforts to cut sales of battery electric vehicles in favour of petrol cars",
-     "example_zh": "总统削减纯电动车销量、转而支持燃油车的举措"
-    },
-    {
-     "word": "shift ... from ... to ...",
-     "pos": "v. phrase",
-     "phonetic": "/ʃɪft frəm ... tə .../",
-     "meaning_zh": "把……从……转移到……",
-     "example_en": "shifting some production from Bratislava in Slovakia",
-     "example_zh": "将部分生产从斯洛伐克的布拉迪斯拉发转移过来"
-    },
-    {
-     "word": "add to tensions",
-     "pos": "v. phrase",
-     "phonetic": "/æd tə ˈtenʃənz/",
-     "meaning_zh": "加剧紧张局势",
-     "example_en": "The new factory may add to tensions in Germany",
-     "example_zh": "新工厂可能会加剧德国的紧张局势"
-    },
-    {
-     "word": "out of respect for",
-     "pos": "prep. phrase",
-     "phonetic": "/aʊt əv rɪˈspekt fər/",
-     "meaning_zh": "出于对……的尊重",
-     "example_en": "Döllner said he accepted the invitation to speak at Trump’s rally out of respect for the US.",
-     "example_zh": "德尔纳表示，他接受在特朗普集会上发言的邀请是出于对美国的尊重。"
-    }
-   ],
-   "source": "The Guardian · Business",
-   "word_count": 475,
-   "level": "B2"
   }
  ]
 }
