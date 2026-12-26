@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-25T01:50:14",
- "count": 68,
+ "updated": "2026-12-26T01:51:29",
+ "count": 69,
  "items": [
+  {
+   "id": "what-to-know-about-the-affiliate-link-ec",
+   "date": "2026-12-26",
+   "title_zh": "关于礼品指南收入与“购物垃圾”背后的联盟链接经济，你需要知道的事",
+   "summary": "这篇 NPR 报道解释了“联盟链接”（affiliate link）如何成为互联网经济引擎：媒体、博主和网红通过推荐商品赚取佣金，礼品指南因此大量涌现。文章采访了曾帮助时代公司和 BuzzFeed 把联盟链接做成大生意的 Nilla Ali，揭示了佣金机制、灰色地带和“购物垃圾”的由来。文章还讨论了读者能否信任这些推荐，以及出版商为何不得不靠这种方式赚钱。对想读懂外刊商业报道、了解数字媒体变现逻辑的读者很有价值。",
+   "vocab": [
+    {
+     "word": "proliferate",
+     "pos": "v.",
+     "phonetic": "/prəˈlɪfəreɪt/",
+     "meaning_zh": "激增，大量涌现",
+     "example_en": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
+     "example_zh": "如果礼品指南看起来越来越多、越来越贵，我们想向你介绍礼品指南收入和“购物垃圾”背后兴起的联盟链接经济。"
+    },
+    {
+     "word": "trace ... to",
+     "pos": "phr.",
+     "phonetic": "/treɪs tuː/",
+     "meaning_zh": "把……追溯到；将……归因于",
+     "example_en": "Sarah Gonzalez with our Planet Money podcast tells us you can trace the explosion of gift guides to a single type of link that has become an economic engine of the internet.",
+     "example_zh": "我们 Planet Money 播客的 Sarah Gonzalez 告诉我们，礼品指南的爆发可以追溯到一种链接，它已经成为互联网的经济引擎。"
+    },
+    {
+     "word": "incentive",
+     "pos": "n.",
+     "phonetic": "/ɪnˈsentɪv/",
+     "meaning_zh": "激励，刺激；奖励",
+     "example_en": "When magazines link to a sweater, the brand can see how many people click on and buy that sweater, and then the brand can offer magazines an incentive to link to them.",
+     "example_zh": "当杂志链接到一件毛衣时，品牌可以看到有多少人点击并购买了那件毛衣，然后品牌可以向杂志提供激励，让它们链接到自己。"
+    },
+    {
+     "word": "kickback",
+     "pos": "n.",
+     "phonetic": "/ˈkɪkbæk/",
+     "meaning_zh": "回扣；佣金（此处口语化指佣金）",
+     "example_en": "Like kickbacks - so it's just like commissions, yeah.",
+     "example_zh": "就像回扣——所以它其实就是佣金，对。"
+    },
+    {
+     "word": "meaningful",
+     "pos": "adj.",
+     "phonetic": "/ˈmiːnɪŋfl/",
+     "meaning_zh": "可观的；有实际意义的",
+     "example_en": "But it wasn't meaningful enough revenue for anyone to really pay attention to.",
+     "example_zh": "但它的收入还不够可观，没人真正在意。"
+    },
+    {
+     "word": "rack up",
+     "pos": "phr. v.",
+     "phonetic": "/ræk ʌp/",
+     "meaning_zh": "累积，积攒（账单、分数等）",
+     "example_en": "A reader clicked on that lamp, then shopped around the furniture side for a while, racking up a $20,000 bill.",
+     "example_zh": "一位读者点击了那盏灯，然后在家具区逛了一会儿，累积了一张 2 万美元的账单。"
+    },
+    {
+     "word": "disclose",
+     "pos": "v.",
+     "phonetic": "/dɪsˈkləʊz/",
+     "meaning_zh": "披露，公开说明",
+     "example_en": "Now, the Federal Trade Commission does require media companies to disclose whenever they're using an affiliate link, and most publishers will tell you that they make their recommendations independently.",
+     "example_zh": "现在，联邦贸易委员会确实要求媒体公司在使用联盟链接时进行披露，而大多数出版商会告诉你，他们的推荐是独立做出的。"
+    },
+    {
+     "word": "gray area",
+     "pos": "n.",
+     "phonetic": "/ɡreɪ ˈeəriə/",
+     "meaning_zh": "灰色地带；界限模糊的领域",
+     "example_en": "But there are these gray areas.",
+     "example_zh": "但存在这些灰色地带。"
+    },
+    {
+     "word": "self-policing",
+     "pos": "adj.",
+     "phonetic": "/ˌself ˈpəʊlɪsɪŋ/",
+     "meaning_zh": "自我监管的，自律的",
+     "example_en": "So it's kind of a self-policing model.",
+     "example_zh": "所以这算是一种自我监管的模式。"
+    },
+    {
+     "word": "dry up",
+     "pos": "phr. v.",
+     "phonetic": "/draɪ ʌp/",
+     "meaning_zh": "枯竭，消失",
+     "example_en": "But when readers stop paying for subscriptions and ad revenue dried up, publishers were like, well, here's a way we can still get money out of you in exchange for the content we're giving you for free.",
+     "example_zh": "但当读者停止付费订阅、广告收入枯竭时，出版商就想，好吧，这里有一种方法，我们仍然可以从你身上赚钱，作为我们免费提供内容的交换。"
+    }
+   ],
+   "source": "NPR · Business",
+   "word_count": 984,
+   "level": "B2"
+  },
   {
    "id": "u-s-and-china-agree-to-extend-their-trad",
    "date": "2026-12-25",
@@ -5409,97 +5500,6 @@
    ],
    "source": "The Guardian · World",
    "word_count": 974,
-   "level": "C1"
-  },
-  {
-   "id": "trump-rallies-for-mike-rogers-and-nicki",
-   "date": "2026-10-26",
-   "title_zh": "特朗普在密歇根为迈克·罗杰斯站台——还不忘点评妮琪·米娜的臀部",
-   "summary": "这篇《卫报》报道聚焦特朗普在密歇根州集会上为共和党参议员候选人迈克·罗杰斯助选时，再次对他人身体发表粗俗言论，此次对象是歌手妮琪·米娜的臀部，并回溯了他此前对俄亥俄州参议员乔恩·赫斯特德臀部的评论。文章还穿插了密歇根选情胶着、奥巴马对特朗普的讽刺、以及特朗普关于美加贸易战的表态。语言风格讽刺冷峻，适合学习如何用英文报道政治人物的争议言论，并掌握外刊中常见的描述性词汇和复杂句式。",
-   "vocab": [
-    {
-     "word": "reiterate",
-     "pos": "v.",
-     "phonetic": "/riˈɪtəreɪt/",
-     "meaning_zh": "反复说，重申",
-     "example_en": "Donald Trump reiterated his apparent love for buxom bums during a rally in Michigan on Sunday where he encouraged the crowd to compliment rapper Nicki Minaj’s behind.",
-     "example_zh": "周日，唐纳德·特朗普在密歇根州的一场集会上再次表达了他对丰满臀部的明显喜爱，并鼓励人群赞美说唱歌手妮琪·米娜的臀部。"
-    },
-    {
-     "word": "buxom",
-     "pos": "adj.",
-     "phonetic": "/ˈbʌksəm/",
-     "meaning_zh": "（女子）体态丰满的",
-     "example_en": "Donald Trump reiterated his apparent love for buxom bums during a rally in Michigan on Sunday where he encouraged the crowd to compliment rapper Nicki Minaj’s behind.",
-     "example_zh": "周日，唐纳德·特朗普在密歇根州的一场集会上再次表达了他对丰满臀部的明显喜爱，并鼓励人群赞美说唱歌手妮琪·米娜的臀部。"
-    },
-    {
-     "word": "derriere",
-     "pos": "n.",
-     "phonetic": "/ˌderiˈeə(r)/",
-     "meaning_zh": "臀部（法语借词，较委婉）",
-     "example_en": "Trump’s cheeky comments about Minaj’s derriere came as he explained his recent observation on the Republican Ohio senator Jon Husted’s rear end.",
-     "example_zh": "特朗普对米娜臀部的轻佻评论，是在他解释自己最近对俄亥俄州共和党参议员乔恩·赫斯特德臀部的观察时发表的。"
-    },
-    {
-     "word": "neck and neck",
-     "pos": "phrase",
-     "phonetic": "/ˌnek ən ˈnek/",
-     "meaning_zh": "（竞争中）不相上下，势均力敌",
-     "example_en": "The Michigan race between Rogers and Democrat Abdul El-Sayed remains neck and neck as both political parties scramble for control of Congress in the upcoming midterm elections.",
-     "example_zh": "随着两党在即将到来的中期选举中争夺国会控制权，罗杰斯与民主党人阿卜杜勒·埃尔-赛义德在密歇根州的选情仍然不相上下。"
-    },
-    {
-     "word": "scramble for",
-     "pos": "phrase",
-     "phonetic": "/ˈskræmbl fɔː(r)/",
-     "meaning_zh": "争夺，抢夺",
-     "example_en": "The Michigan race between Rogers and Democrat Abdul El-Sayed remains neck and neck as both political parties scramble for control of Congress in the upcoming midterm elections.",
-     "example_zh": "随着两党在即将到来的中期选举中争夺国会控制权，罗杰斯与民主党人阿卜杜勒·埃尔-赛义德在密歇根州的选情仍然不相上下。"
-    },
-    {
-     "word": "purported",
-     "pos": "adj.",
-     "phonetic": "/pəˈpɔːtɪd/",
-     "meaning_zh": "据称的，声称的",
-     "example_en": "But he couldn’t resist his purported other favorite topic.",
-     "example_zh": "但他忍不住又提起了据称他另一个最爱的话题。"
-    },
-    {
-     "word": "off the record",
-     "pos": "phrase",
-     "phonetic": "/ˌɒf ðə ˈrekɔːd/",
-     "meaning_zh": "非正式地，私下说说（不供发表）",
-     "example_en": "“I said: I looked at his ass, and I’ve never done that with a man before. It’s true. Off the record, women yes, men no, OK.”",
-     "example_zh": "“我说：我看了他的屁股，我以前从没对男人这么做过。这是真的。私下说，女人可以，男人不行，好吧。”"
-    },
-    {
-     "word": "don",
-     "pos": "v.",
-     "phonetic": "/dɒn/",
-     "meaning_zh": "穿上，戴上（衣物）",
-     "example_en": "Trump then shouted out Minaj, who the New York Post said was donned in “head-to-toe Gucci” today.",
-     "example_zh": "特朗普随后向米娜致意，《纽约邮报》称她今天“从头到脚穿的都是古驰”。"
-    },
-    {
-     "word": "liken to",
-     "pos": "phrase",
-     "phonetic": "/ˈlaɪkən tu/",
-     "meaning_zh": "把……比作",
-     "example_en": "Trump’s comments come amid criticism of his language style, which some have likened to grotesquerie.",
-     "example_zh": "特朗普的这些言论出现之际，他的语言风格正受到批评，一些人将其比作怪诞荒唐。"
-    },
-    {
-     "word": "rip off",
-     "pos": "phrase",
-     "phonetic": "/rɪp ɒf/",
-     "meaning_zh": "敲诈，占便宜",
-     "example_en": "“Canada has been ripping off the US for years. I had to do it,” Trump said of tariffs during the rally.",
-     "example_zh": "“加拿大多年来一直在占美国的便宜。我不得不这么做，”特朗普在集会上谈到关税时说道。"
-    }
-   ],
-   "source": "The Guardian · World",
-   "word_count": 624,
    "level": "C1"
   }
  ]

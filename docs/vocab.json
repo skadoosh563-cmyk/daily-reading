@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T01:50:14",
- "count": 646,
+ "updated": "2026-12-26T01:51:29",
+ "count": 655,
  "vocab": [
   {
    "word": "set aside",
@@ -254,6 +254,17 @@
    "dates": [
     "2026-12-01",
     "2026-12-23"
+   ]
+  },
+  {
+   "word": "proliferate",
+   "pos": "v.",
+   "phonetic": "/prəˈlɪfəreɪt/",
+   "meaning_zh": "激增，迅速扩散",
+   "count": 2,
+   "dates": [
+    "2026-11-02",
+    "2026-12-26"
    ]
   },
   {
@@ -2032,6 +2043,16 @@
    ]
   },
   {
+   "word": "disclose",
+   "pos": "v.",
+   "phonetic": "/dɪsˈkləʊz/",
+   "meaning_zh": "披露，公开说明",
+   "count": 1,
+   "dates": [
+    "2026-12-26"
+   ]
+  },
+  {
    "word": "discourage sb from doing sth",
    "pos": "phrase",
    "phonetic": "/dɪsˈkɜːrɪdʒ/",
@@ -2149,6 +2170,16 @@
    "count": 1,
    "dates": [
     "2026-12-15"
+   ]
+  },
+  {
+   "word": "dry up",
+   "pos": "phr. v.",
+   "phonetic": "/draɪ ʌp/",
+   "meaning_zh": "枯竭，消失",
+   "count": 1,
+   "dates": [
+    "2026-12-26"
    ]
   },
   {
@@ -2862,6 +2893,16 @@
    ]
   },
   {
+   "word": "gray area",
+   "pos": "n.",
+   "phonetic": "/ɡreɪ ˈeəriə/",
+   "meaning_zh": "灰色地带；界限模糊的领域",
+   "count": 1,
+   "dates": [
+    "2026-12-26"
+   ]
+  },
+  {
    "word": "gut",
    "pos": "v.",
    "phonetic": "/ɡʌt/",
@@ -3342,6 +3383,16 @@
    ]
   },
   {
+   "word": "incentive",
+   "pos": "n.",
+   "phonetic": "/ɪnˈsentɪv/",
+   "meaning_zh": "激励，刺激；奖励",
+   "count": 1,
+   "dates": [
+    "2026-12-26"
+   ]
+  },
+  {
    "word": "incur",
    "pos": "v.",
    "phonetic": "/ɪnˈkɜːr/",
@@ -3499,6 +3550,16 @@
    "count": 1,
    "dates": [
     "2026-11-17"
+   ]
+  },
+  {
+   "word": "kickback",
+   "pos": "n.",
+   "phonetic": "/ˈkɪkbæk/",
+   "meaning_zh": "回扣；佣金（此处口语化指佣金）",
+   "count": 1,
+   "dates": [
+    "2026-12-26"
    ]
   },
   {
@@ -3789,6 +3850,16 @@
    "count": 1,
    "dates": [
     "2026-12-07"
+   ]
+  },
+  {
+   "word": "meaningful",
+   "pos": "adj.",
+   "phonetic": "/ˈmiːnɪŋfl/",
+   "meaning_zh": "可观的；有实际意义的",
+   "count": 1,
+   "dates": [
+    "2026-12-26"
    ]
   },
   {
@@ -4622,16 +4693,6 @@
    ]
   },
   {
-   "word": "proliferate",
-   "pos": "v.",
-   "phonetic": "/prəˈlɪfəreɪt/",
-   "meaning_zh": "激增，迅速扩散",
-   "count": 1,
-   "dates": [
-    "2026-11-02"
-   ]
-  },
-  {
    "word": "proliferation",
    "pos": "n.",
    "phonetic": "/prəˌlɪfəˈreɪʃn/",
@@ -4739,6 +4800,16 @@
    "count": 1,
    "dates": [
     "2026-11-11"
+   ]
+  },
+  {
+   "word": "rack up",
+   "pos": "phr. v.",
+   "phonetic": "/ræk ʌp/",
+   "meaning_zh": "累积，积攒（账单、分数等）",
+   "count": 1,
+   "dates": [
+    "2026-12-26"
    ]
   },
   {
@@ -5209,6 +5280,16 @@
    "count": 1,
    "dates": [
     "2026-12-08"
+   ]
+  },
+  {
+   "word": "self-policing",
+   "pos": "adj.",
+   "phonetic": "/ˌself ˈpəʊlɪsɪŋ/",
+   "meaning_zh": "自我监管的，自律的",
+   "count": 1,
+   "dates": [
+    "2026-12-26"
    ]
   },
   {
@@ -5879,6 +5960,16 @@
    "count": 1,
    "dates": [
     "2026-12-25"
+   ]
+  },
+  {
+   "word": "trace ... to",
+   "pos": "phr.",
+   "phonetic": "/treɪs tuː/",
+   "meaning_zh": "把……追溯到；将……归因于",
+   "count": 1,
+   "dates": [
+    "2026-12-26"
    ]
   },
   {
