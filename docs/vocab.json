@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-26T01:51:29",
- "count": 655,
+ "updated": "2026-12-27T01:07:25",
+ "count": 663,
  "vocab": [
+  {
+   "word": "leverage",
+   "pos": "n.",
+   "phonetic": "/ˈlevərɪdʒ/",
+   "meaning_zh": "筹码、可施压的影响力（不可数，常搭配 increase/gain leverage in dealings with sb）",
+   "count": 3,
+   "dates": [
+    "2026-12-01",
+    "2026-12-23",
+    "2026-12-27"
+   ]
+  },
   {
    "word": "set aside",
    "pos": "phrase",
@@ -180,6 +192,17 @@
    ]
   },
   {
+   "word": "go rogue",
+   "pos": "phr.",
+   "phonetic": "/ɡəʊ rəʊɡ/",
+   "meaning_zh": "失控，行为异常",
+   "count": 2,
+   "dates": [
+    "2026-11-10",
+    "2026-12-27"
+   ]
+  },
+  {
    "word": "gust",
    "pos": "n.",
    "phonetic": "/ɡʌst/",
@@ -210,17 +233,6 @@
    "dates": [
     "2026-11-01",
     "2026-11-14"
-   ]
-  },
-  {
-   "word": "leverage",
-   "pos": "n.",
-   "phonetic": "/ˈlevərɪdʒ/",
-   "meaning_zh": "筹码、可施压的影响力（不可数，常搭配 increase/gain leverage in dealings with sb）",
-   "count": 2,
-   "dates": [
-    "2026-12-01",
-    "2026-12-23"
    ]
   },
   {
@@ -1363,6 +1375,16 @@
    ]
   },
   {
+   "word": "capital income",
+   "pos": "n.",
+   "phonetic": "/ˈkæpɪtl ˈɪnkʌm/",
+   "meaning_zh": "资本收入（如投资回报）",
+   "count": 1,
+   "dates": [
+    "2026-12-27"
+   ]
+  },
+  {
    "word": "capitulate",
    "pos": "v.",
    "phonetic": "/kəˈpɪtʃuleɪt/",
@@ -1870,6 +1892,16 @@
    "count": 1,
    "dates": [
     "2026-11-12"
+   ]
+  },
+  {
+   "word": "deduct",
+   "pos": "v.",
+   "phonetic": "/dɪˈdʌkt/",
+   "meaning_zh": "扣除；抵扣（税款）",
+   "count": 1,
+   "dates": [
+    "2026-12-27"
    ]
   },
   {
@@ -2433,6 +2465,16 @@
    ]
   },
   {
+   "word": "fair share",
+   "pos": "n.",
+   "phonetic": "/fer ʃer/",
+   "meaning_zh": "应得的份额；公平的份额（文中指应缴的税款）",
+   "count": 1,
+   "dates": [
+    "2026-12-27"
+   ]
+  },
+  {
    "word": "fall behind",
    "pos": "phr.",
    "phonetic": "/fɔːl bɪˈhaɪnd/",
@@ -2840,16 +2882,6 @@
    "count": 1,
    "dates": [
     "2026-11-02"
-   ]
-  },
-  {
-   "word": "go rogue",
-   "pos": "phr.",
-   "phonetic": "/ɡəʊ rəʊɡ/",
-   "meaning_zh": "失控，行为异常",
-   "count": 1,
-   "dates": [
-    "2026-11-10"
    ]
   },
   {
@@ -3713,6 +3745,16 @@
    ]
   },
   {
+   "word": "load-bearing",
+   "pos": "adj.",
+   "phonetic": "/ˈloʊd ˌberɪŋ/",
+   "meaning_zh": "承重的；支撑性的（文中比喻为支撑美国股市的关键行业）",
+   "count": 1,
+   "dates": [
+    "2026-12-27"
+   ]
+  },
+  {
    "word": "lobby",
    "pos": "v.",
    "phonetic": "/ˈlɑːbi/",
@@ -4353,6 +4395,16 @@
    ]
   },
   {
+   "word": "per-capita",
+   "pos": "adj.",
+   "phonetic": "/pər ˈkæpɪtə/",
+   "meaning_zh": "人均的",
+   "count": 1,
+   "dates": [
+    "2026-12-27"
+   ]
+  },
+  {
    "word": "perch",
    "pos": "n.",
    "phonetic": "/pɜːtʃ/",
@@ -4963,6 +5015,16 @@
    ]
   },
   {
+   "word": "related-party",
+   "pos": "adj.",
+   "phonetic": "/rɪˈleɪtɪd ˈpɑːrti/",
+   "meaning_zh": "关联方的",
+   "count": 1,
+   "dates": [
+    "2026-12-27"
+   ]
+  },
+  {
    "word": "repatriation",
    "pos": "n.",
    "phonetic": "/ˌriːpeɪtriˈeɪʃn/",
@@ -5463,6 +5525,16 @@
    ]
   },
   {
+   "word": "snafu",
+   "pos": "n.",
+   "phonetic": "/snæˈfuː/",
+   "meaning_zh": "混乱；岔子；一团糟",
+   "count": 1,
+   "dates": [
+    "2026-12-27"
+   ]
+  },
+  {
    "word": "social mandate",
    "pos": "phrase",
    "phonetic": "/ˈsəʊʃl ˈmændeɪt/",
@@ -5580,6 +5652,16 @@
    "count": 1,
    "dates": [
     "2026-11-22"
+   ]
+  },
+  {
+   "word": "stay vigilant",
+   "pos": "phr.",
+   "phonetic": "/steɪ ˈvɪdʒɪlənt/",
+   "meaning_zh": "保持警惕",
+   "count": 1,
+   "dates": [
+    "2026-12-27"
    ]
   },
   {

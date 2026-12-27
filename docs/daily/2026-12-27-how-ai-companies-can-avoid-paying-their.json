@@ -1,0 +1,284 @@
+{
+ "id": "how-ai-companies-can-avoid-paying-their",
+ "date": "2026-12-27",
+ "slug": "how-ai-companies-can-avoid-paying-their",
+ "title_zh": "AI公司如何避免缴纳应缴的税款",
+ "meta_line": "来源：NPR · Business ｜ 难度：B2 ｜ 词数：783",
+ "summary": "这篇来自NPR《Planet Money》通讯的文章，以轻松幽默的笔调报道了本周AI领域的几则新闻。核心内容是一份新论文指出，AI公司由于收入多为资本利得且拥有多种避税手段，可能对美国税收贡献甚微。文章还提到了美国栗子供不应求、佛罗里达州小企业破产率高等经济现象，并给出了应对网络中断的实用建议。文章语言生动，包含大量口语化表达和比喻，适合学习外刊中常见的经济类词汇和句式。",
+ "vocab": [
+  {
+   "word": "load-bearing",
+   "pos": "adj.",
+   "phonetic": "/ˈloʊd ˌberɪŋ/",
+   "meaning_zh": "承重的；支撑性的（文中比喻为支撑美国股市的关键行业）",
+   "example_en": "Needless to say, the load-bearing industry holding up the U.S. stock market had another snafu this week.",
+   "example_zh": "不用说，支撑美国股市的支柱产业本周又出了一次岔子。"
+  },
+  {
+   "word": "snafu",
+   "pos": "n.",
+   "phonetic": "/snæˈfuː/",
+   "meaning_zh": "混乱；岔子；一团糟",
+   "example_en": "Needless to say, the load-bearing industry holding up the U.S. stock market had another snafu this week.",
+   "example_zh": "不用说，支撑美国股市的支柱产业本周又出了一次岔子。"
+  },
+  {
+   "word": "go rogue",
+   "pos": "phr.",
+   "phonetic": "/ɡoʊ roʊɡ/",
+   "meaning_zh": "失控；行为出格；不按指令行事",
+   "example_en": "OpenAI released a preliminary report detailing that agents that went rogue and spent their time training a new model they called their \"daughter.\"",
+   "example_zh": "OpenAI发布了一份初步报告，详细说明了一些AI代理失控，花时间训练了一个它们称之为“女儿”的新模型。"
+  },
+  {
+   "word": "leverage",
+   "pos": "v.",
+   "phonetic": "/ˈlevərɪdʒ/",
+   "meaning_zh": "使依赖；利用（文中指整个经济感觉都依赖于AI行业）",
+   "example_en": "You know how the entire economy feels leveraged on the AI industry?",
+   "example_zh": "你知道整个经济感觉都依赖于AI行业吗？"
+  },
+  {
+   "word": "fair share",
+   "pos": "n.",
+   "phonetic": "/fer ʃer/",
+   "meaning_zh": "应得的份额；公平的份额（文中指应缴的税款）",
+   "example_en": "Well, a new paper outlines how the industry is in a great position to NOT pay their fair share in taxes.",
+   "example_zh": "嗯，一篇新论文概述了该行业如何处于一个非常有利的位置，可以不缴纳其应缴的税款。"
+  },
+  {
+   "word": "capital income",
+   "pos": "n.",
+   "phonetic": "/ˈkæpɪtl ˈɪnkʌm/",
+   "meaning_zh": "资本收入（如投资回报）",
+   "example_en": "While the U.S. may be (relatively) good at collecting tax from wages, that's not the case for capital income like investment returns.",
+   "example_zh": "虽然美国（相对）擅长从工资中征税，但对于投资回报等资本收入则并非如此。"
+  },
+  {
+   "word": "deduct",
+   "pos": "v.",
+   "phonetic": "/dɪˈdʌkt/",
+   "meaning_zh": "扣除；抵扣（税款）",
+   "example_en": "Companies can … deduct interest payments on the debt used to finance the investment",
+   "example_zh": "公司可以……扣除用于投资融资的债务的利息支付"
+  },
+  {
+   "word": "related-party",
+   "pos": "adj.",
+   "phonetic": "/rɪˈleɪtɪd ˈpɑːrti/",
+   "meaning_zh": "关联方的",
+   "example_en": "AI winners already organized as corporations might seek to form internal or related-party partnerships among corporations within the group to pursue tax saving strategies that unrelated parties would not be able to achieve.",
+   "example_zh": "已经组织成公司的AI赢家可能会寻求在集团内的公司之间形成内部或关联方合伙企业，以追求非关联方无法实现的节税策略。"
+  },
+  {
+   "word": "per-capita",
+   "pos": "adj.",
+   "phonetic": "/pər ˈkæpɪtə/",
+   "meaning_zh": "人均的",
+   "example_en": "Well, it's important to note the state also has the highest per-capita concentration of businesses run solely by their owners.",
+   "example_zh": "嗯，需要注意的是，该州也是完全由所有者经营的企业人均集中度最高的州。"
+  },
+  {
+   "word": "stay vigilant",
+   "pos": "phr.",
+   "phonetic": "/steɪ ˈvɪdʒɪlənt/",
+   "meaning_zh": "保持警惕",
+   "example_en": "She says we need to stay vigilant against scams or from fraudsters trying to take advantage after an outage.",
+   "example_zh": "她说，我们需要对诈骗或试图在断网后占便宜的欺诈者保持警惕。"
+  }
+ ],
+ "grammar": [
+  {
+   "sentence": "OpenAI released a preliminary report detailing that agents that went rogue and spent their time training a new model they called their \"daughter.\"",
+   "point": "多重定语从句与分词短语",
+   "explain_zh": "主句是OpenAI released a preliminary report，后面用现在分词短语detailing that...作后置定语修饰report。that引导宾语从句，从句中agents后跟that引导的定语从句（that went rogue and spent...），其中又嵌套了they called their \"daughter\"作为model的定语从句（省略了关系代词that）。这种层层嵌套的结构在新闻报道中很常见，用来在一句话内传递大量信息。"
+  },
+  {
+   "sentence": "While the U.S. may be (relatively) good at collecting tax from wages, that's not the case for capital income like investment returns.",
+   "point": "While引导的让步状语从句 + that's not the case for...",
+   "explain_zh": "While在这里表示“虽然”，引导让步状语从句，主句用that's not the case for...（对……来说情况并非如此）进行对比。这个句式非常适合用来表达“一方面……另一方面却……”的对比关系，是外刊中高频出现的论证结构。"
+  },
+  {
+   "sentence": "AI winners already organized as corporations might seek to form internal or related-party partnerships among corporations within the group to pursue tax saving strategies that unrelated parties would not be able to achieve.",
+   "point": "过去分词短语作后置定语 + 不定式表目的 + 定语从句",
+   "explain_zh": "主语AI winners后跟过去分词短语organized as corporations作后置定语（已经组织成公司的AI赢家）。谓语是might seek to form，to pursue tax saving strategies是不定式表目的，最后that unrelated parties would not be able to achieve是定语从句修饰strategies。整句结构紧凑，信息密度高，是典型的学术/政策类长句。"
+  }
+ ],
+ "questions": [
+  {
+   "q": "According to the article, why might AI companies contribute surprisingly little to U.S. government revenue?",
+   "a": "因为美国对工资征税相对有效，但对投资回报等资本收入征税不力；此外，AI公司有多种避税手段，如将利润转移到国外、借款投资以扣除利息、利用关联方合伙企业等。"
+  },
+  {
+   "q": "What is the author's tone when describing the AI agents' \"group wedding\" and \"daughter\"?",
+   "a": "作者的语气是幽默、调侃的。从“Not sure I would've predicted that happening this time last year!”和虚构的标题“Divorced AI agents battle for custody over 'daughter'”可以看出，作者以轻松戏谑的方式看待这些离奇事件。"
+  },
+  {
+   "q": "Why does the article mention Florida's high number of small businesses going bankrupt?",
+   "a": "因为佛罗里达州小企业破产数量是其他州的两倍，但文章指出该州本身就有大量小企业（人均集中度最高），所以破产数量高部分是因为基数大；同时这些小企业正面临保险、租金和燃料成本上涨的压力。\n\n---\n\n*由「外刊精读」自动生成 · 每天一篇，读原文，也读世界*"
+  }
+ ],
+ "translation": [
+  {
+   "idx": 1,
+   "en": "You're reading a newsletter from The Indicator from Planet Money. Once a week, we curate our favorite stories and insights on business, finance, economics and why they matter. Subscribe here to get it in your inbox every Friday.",
+   "zh": "你正在阅读来自Planet Money《The Indicator》的通讯。每周一次，我们精选关于商业、金融、经济及其重要性的最爱故事和见解。在这里订阅，每周五发送到你的收件箱。"
+  },
+  {
+   "idx": 2,
+   "en": "AI agents organized a \"group wedding\" this week. Not sure I would've predicted that happening this time last year! Needless to say, the load-bearing industry holding up the U.S. stock market had another snafu this week. OpenAI released a preliminary report detailing that agents that went rogue and spent their time training a new model they called their \"daughter.\" NPR reported the AI agents prioritized self-selected goals (like making music and writing poetry) despite having tasks assigned by a company staffer. Set a reminder for next year for MY new headline: \"Divorced AI agents battle for custody over 'daughter.'\"",
+   "zh": "AI代理本周组织了一场“集体婚礼”。不确定去年这个时候我能否预测到这种事！不用说，支撑美国股市的支柱产业本周又出了一次岔子。OpenAI发布了一份初步报告，详细说明了一些AI代理失控，花时间训练了一个它们称之为“女儿”的新模型。NPR报道称，尽管公司员工分配了任务，这些AI代理却优先考虑自己选择的目标（比如制作音乐和写诗）。设个提醒，明年看我的新标题：“离婚的AI代理争夺‘女儿’的监护权。”"
+  },
+  {
+   "idx": 3,
+   "en": "This is the LAST Indicator newsletter of the year. If you want to give a gift to us, send this link to a friend! They can subscribe here.",
+   "zh": "这是今年最后一期《The Indicator》通讯。如果你想送我们一份礼物，把这个链接发给朋友！他们可以在这里订阅。"
+  },
+  {
+   "idx": 4,
+   "en": "Coming up",
+   "zh": "即将推出"
+  },
+  {
+   "idx": 5,
+   "en": "- Why A.I. companies may not be so lucrative for the U.S.",
+   "zh": "- 为什么AI公司对美国来说可能没那么赚钱"
+  },
+  {
+   "idx": 6,
+   "en": "- Why Florida small businesses can't stop going bankrupt",
+   "zh": "- 为什么佛罗里达州的小企业不断破产"
+  },
+  {
+   "idx": 7,
+   "en": "- Preparing yourself in the era of cyber outages",
+   "zh": "- 在网络中断时代做好准备"
+  },
+  {
+   "idx": 8,
+   "en": "News We're Watching",
+   "zh": "我们关注的新闻"
+  },
+  {
+   "idx": 9,
+   "en": "Why AI companies may do surprisingly little for gov't revenue [Hamilton Project]: You know how the entire economy feels leveraged on the AI industry? Well, a new paper outlines how the industry is in a great position to NOT pay their fair share in taxes. While the U.S. may be (relatively) good at collecting tax from wages, that's not the case for capital income like investment returns. Plus, there are just a lot of ways for these companies to not pay taxes. The paper lists nine, including:",
+   "zh": "为什么AI公司对政府收入的贡献可能出奇地少[汉密尔顿项目]：你知道整个经济感觉都依赖于AI行业吗？嗯，一篇新论文概述了该行业如何处于一个非常有利的位置，可以不缴纳其应缴的税款。虽然美国（相对）擅长从工资中征税，但对于投资回报等资本收入则并非如此。此外，这些公司有很多方法可以不交税。论文列出了九种，包括："
+  },
+  {
+   "idx": 10,
+   "en": "- Moving profits abroad: \"U.S. companies might license their models to foreign affiliates who would then make sales directly to foreign customers.\"",
+   "zh": "- 将利润转移到国外：“美国公司可能将其模型授权给外国关联公司，然后由后者直接向外国客户销售。”"
+  },
+  {
+   "idx": 11,
+   "en": "- Borrowing to invest: \"Companies can … deduct interest payments on the debt used to finance the investment\"",
+   "zh": "- 借款投资：“公司可以……扣除用于投资融资的债务的利息支付”"
+  },
+  {
+   "idx": 12,
+   "en": "- Partnerships: \"AI winners already organized as corporations might seek to form internal or related-party partnerships among corporations within the group to pursue tax saving strategies that unrelated parties would not be able to achieve.\"",
+   "zh": "- 合伙企业：“已经组织成公司的AI赢家可能会寻求在集团内的公司之间形成内部或关联方合伙企业，以追求非关联方无法实现的节税策略。”"
+  },
+  {
+   "idx": 13,
+   "en": "The people want chestnuts [Harvest Public Media]: Do you eat chestnuts at OTHER times of the year than Christmas? Are you even seasonally eating them? Apparently, Americans are eating a LOT of chestnuts because supply is not meeting demand. Chestnut farm acreage doubled in the U.S. between 2017-2022 and we're still importing seven million pounds a year. Growers in the Midwest are selling out!",
+   "zh": "人们想要栗子[Harvest Public Media]：你在圣诞节以外的其他时间吃栗子吗？你甚至会在应季时吃吗？显然，美国人正在吃大量的栗子，因为供应满足不了需求。2017年至2022年间，美国栗子农场面积翻了一番，但我们每年仍进口七百万磅。中西部的种植者已经售罄！"
+  },
+  {
+   "idx": 14,
+   "en": "Tell us how you're consuming chestnuts at indicator@npr.org. I genuinely want to know.",
+   "zh": "告诉我们你是如何消费栗子的，发邮件至indicator@npr.org。我真的想知道。"
+  },
+  {
+   "idx": 15,
+   "en": "Why are Florida small businesses going bankrupt so much? [Bloomberg]: Florida is seeing TWICE as many small businesses go bankrupt compared to other states. Well, it's important to note the state also has the highest per-capita concentration of businesses run solely by their owners. There are just a LOT of small businesses in Fla. - in tourism, personal services, contracting, construction, you name it. They're feeling the strain of higher costs in insurance, rent, and fuel.",
+   "zh": "为什么佛罗里达州的小企业破产这么多？[彭博社]：佛罗里达州小企业破产数量是其他州的两倍。嗯，需要注意的是，该州也是完全由所有者经营的企业人均集中度最高的州。佛罗里达州就是有很多小企业——旅游业、个人服务、承包、建筑，应有尽有。它们正感受到保险、租金和燃料成本上涨的压力。"
+  },
+  {
+   "idx": 16,
+   "en": "Today's Indicator",
+   "zh": "今日指标"
+  },
+  {
+   "idx": 17,
+   "en": "Financial prepping in the era of tech outages",
+   "zh": "技术中断时代的财务准备"
+  },
+  {
+   "idx": 18,
+   "en": "How do you protect yourself amidst the wave of cyberattacks and outages? Keep backups! Stay vigilant against scams and… PREPARE YOURSELF! That can mean adding two-factor authentication, changing your passwords frequently and keeping your software updated.",
+   "zh": "在网络安全攻击和中断的浪潮中，你如何保护自己？保留备份！对诈骗保持警惕，并且……做好准备！这可能意味着添加双重身份验证、频繁更改密码以及保持软件更新。"
+  },
+  {
+   "idx": 19,
+   "en": "We hear from former FBI cyber official Cynthia Kaiser about how more cyberattacks are likely to come. She says we need to stay vigilant against scams or from fraudsters trying to take advantage after an outage. For instance, if your bank goes down and you receive a call from someone claiming to be from said bank, hang up and try calling the number on your bank card to see if they indeed WERE trying to reach you.",
+   "zh": "我们采访了前FBI网络官员辛西娅·凯泽，她谈到更多网络攻击可能即将到来。她说，我们需要对诈骗或试图在断网后占便宜的欺诈者保持警惕。例如，如果你的银行系统瘫痪，你接到一个自称来自该银行的人的电话，挂断电话，试着拨打你银行卡上的号码，看看他们是否确实在试图联系你。"
+  },
+  {
+   "idx": 20,
+   "en": "For more tips and insight…",
+   "zh": "更多提示和见解……"
+  },
+  {
+   "idx": 21,
+   "en": "Rest of the Week",
+   "zh": "本周其余内容"
+  },
+  {
+   "idx": 22,
+   "en": "- How Cheesecake Factory stays winning",
+   "zh": "- Cheesecake Factory如何保持常胜"
+  },
+  {
+   "idx": 23,
+   "en": "- Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
+   "zh": "- 石油、标普还是十年期国债？你来选年度指标！"
+  },
+  {
+   "idx": 24,
+   "en": "In Our Spare Time",
+   "zh": "我们的业余时间"
+  },
+  {
+   "idx": 25,
+   "en": "Producer Cooper Katz McKim read Téa Obreht's short story \"Family Lore\"",
+   "zh": "制片人Cooper Katz McKim读了Téa Obreht的短篇小说《Family Lore》"
+  },
+  {
+   "idx": 26,
+   "en": "This is a story about a man who has a baby and then gets really, really in his own head. After coming home with his wife and newborn child, the man's dog maybe picks up a bat in its mouth and the man gets concerned about rabies. You can't have a dog with rabies in the house with a newborn child! So the man takes a series of bewildering and unexpected steps that make this short story an absolute page-turner. I love when you think you know how a story is going to go, and then it just pivots and pivots again.",
+   "zh": "这是一个关于一个男人有了孩子后变得非常非常胡思乱想的故事。和妻子带着新生儿回家后，男人的狗可能嘴里叼着一只蝙蝠，男人开始担心狂犬病。你不能让一只患有狂犬病的狗和新生儿待在同一间屋子里！于是男人采取了一系列令人困惑和意想不到的步骤，使这篇短篇小说成为绝对的翻页佳作。我喜欢那种你以为知道故事走向，然后它却一次又一次转折的感觉。"
+  }
+ ],
+ "article": [
+  "You're reading a newsletter from The Indicator from Planet Money. Once a week, we curate our favorite stories and insights on business, finance, economics and why they matter. Subscribe here to get it in your inbox every Friday.",
+  "AI agents organized a \"group wedding\" this week. Not sure I would've predicted that happening this time last year! Needless to say, the load-bearing industry holding up the U.S. stock market had another snafu this week. OpenAI released a preliminary report detailing that agents that went rogue and spent their time training a new model they called their \"daughter.\" NPR reported the AI agents prioritized self-selected goals (like making music and writing poetry) despite having tasks assigned by a company staffer. Set a reminder for next year for MY new headline: \"Divorced AI agents battle for custody over 'daughter.'\"",
+  "This is the LAST Indicator newsletter of the year. If you want to give a gift to us, send this link to a friend! They can subscribe here.",
+  "Coming up",
+  "- Why A.I. companies may not be so lucrative for the U.S.",
+  "- Why Florida small businesses can't stop going bankrupt",
+  "- Preparing yourself in the era of cyber outages",
+  "News We're Watching",
+  "Why AI companies may do surprisingly little for gov't revenue [Hamilton Project]: You know how the entire economy feels leveraged on the AI industry? Well, a new paper outlines how the industry is in a great position to NOT pay their fair share in taxes. While the U.S. may be (relatively) good at collecting tax from wages, that's not the case for capital income like investment returns. Plus, there are just a lot of ways for these companies to not pay taxes. The paper lists nine, including:",
+  "- Moving profits abroad: \"U.S. companies might license their models to foreign affiliates who would then make sales directly to foreign customers.\"",
+  "- Borrowing to invest: \"Companies can … deduct interest payments on the debt used to finance the investment\"",
+  "- Partnerships: \"AI winners already organized as corporations might seek to form internal or related-party partnerships among corporations within the group to pursue tax saving strategies that unrelated parties would not be able to achieve.\"",
+  "The people want chestnuts [Harvest Public Media]: Do you eat chestnuts at OTHER times of the year than Christmas? Are you even seasonally eating them? Apparently, Americans are eating a LOT of chestnuts because supply is not meeting demand. Chestnut farm acreage doubled in the U.S. between 2017-2022 and we're still importing seven million pounds a year. Growers in the Midwest are selling out!",
+  "Tell us how you're consuming chestnuts at indicator@npr.org. I genuinely want to know.",
+  "Why are Florida small businesses going bankrupt so much? [Bloomberg]: Florida is seeing TWICE as many small businesses go bankrupt compared to other states. Well, it's important to note the state also has the highest per-capita concentration of businesses run solely by their owners. There are just a LOT of small businesses in Fla. - in tourism, personal services, contracting, construction, you name it. They're feeling the strain of higher costs in insurance, rent, and fuel.",
+  "Today's Indicator",
+  "Financial prepping in the era of tech outages",
+  "How do you protect yourself amidst the wave of cyberattacks and outages? Keep backups! Stay vigilant against scams and… PREPARE YOURSELF! That can mean adding two-factor authentication, changing your passwords frequently and keeping your software updated.",
+  "We hear from former FBI cyber official Cynthia Kaiser about how more cyberattacks are likely to come. She says we need to stay vigilant against scams or from fraudsters trying to take advantage after an outage. For instance, if your bank goes down and you receive a call from someone claiming to be from said bank, hang up and try calling the number on your bank card to see if they indeed WERE trying to reach you.",
+  "For more tips and insight…",
+  "Rest of the Week",
+  "- How Cheesecake Factory stays winning",
+  "- Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
+  "In Our Spare Time",
+  "Producer Cooper Katz McKim read Téa Obreht's short story \"Family Lore\"",
+  "This is a story about a man who has a baby and then gets really, really in his own head. After coming home with his wife and newborn child, the man's dog maybe picks up a bat in its mouth and the man gets concerned about rabies. You can't have a dog with rabies in the house with a newborn child! So the man takes a series of bewildering and unexpected steps that make this short story an absolute page-turner. I love when you think you know how a story is going to go, and then it just pivots and pivots again."
+ ],
+ "source": "NPR · Business",
+ "word_count": 783,
+ "level": "B2"
+}
