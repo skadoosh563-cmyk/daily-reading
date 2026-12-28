@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-27T01:07:25",
- "count": 70,
+ "updated": "2026-12-28T01:38:52",
+ "count": 71,
  "items": [
+  {
+   "id": "lawmakers-warn-trump-not-to-attack-cuba",
+   "date": "2026-12-28",
+   "title_zh": "议员警告特朗普勿对古巴动武，美国正大秀军力",
+   "summary": ":这篇NPR报道聚焦美国与古巴间一触即发的紧张局势：特朗普政府持续加码制裁并开展军事演习，而中期选举大胜、即将接管国会的民主党人公开警告政府不要对古巴发动战争。特朗普本人则只反复说一句",
+   "vocab": [
+    {
+     "word": "mount",
+     "pos": "v.",
+     "phonetic": "/maʊnt/",
+     "meaning_zh": "（问题、压力等）不断增多、升级",
+     "example_en": "As questions mount about a possible U.S. military intervention in Cuba, President Donald Trump has continued his extended holiday trip in Florida.",
+     "example_zh": "围绕美国可能对古巴进行军事干预的疑问不断增多，特朗普总统继续在佛罗里达度过他的长假。"
+    },
+    {
+     "word": "flex one's muscle",
+     "pos": "idiom",
+     "phonetic": "/fleks wʌnz ˈmʌsl/",
+     "meaning_zh": "炫耀武力、展示实力",
+     "example_en": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle.",
+     "example_zh": "在美国大秀军力之际，议员们警告特朗普不要攻击古巴。"
+    },
+    {
+     "word": "keep a low profile",
+     "pos": "n.",
+     "phonetic": "/ˌləʊ ˈprəʊfaɪl/",
+     "meaning_zh": "保持低调、不引人注目",
+     "example_en": "A low profile as Democrats warn against attack — The president has stayed mostly out of sight.",
+     "example_zh": "民主党人警告勿发动攻击之际，总统保持低调——他基本一直\"隐身\"，很少露面。"
+    },
+    {
+     "word": "oversee",
+     "pos": "v.",
+     "phonetic": "/ˌəʊvəˈsiː/",
+     "meaning_zh": "监督、主导（某项行动或工作，过去式 oversaw）",
+     "example_en": "an operation Trump oversaw while at his Mar-a-Lago estate in Florida, like he is now",
+     "example_zh": "那次行动是特朗普在其佛罗里达州海湖庄园期间遥控监督的，就像他现在一样。"
+    },
+    {
+     "word": "latent",
+     "pos": "adj.",
+     "phonetic": "/ˈleɪtnt/",
+     "meaning_zh": "潜在的、潜伏而未爆发的",
+     "example_en": "We are fully aware of the challenges we are facing and the latent danger of aggression against the country.",
+     "example_zh": "我们完全清楚我们面临的挑战以及针对我国的侵略的潜在危险。"
+    },
+    {
+     "word": "heed",
+     "pos": "v.",
+     "phonetic": "/hiːd/",
+     "meaning_zh": "听从、理会（警告、威胁、建议）",
+     "example_en": "Authorities in the Dominican Republic seized 70,000 gallons of diesel from a ship headed to Cuba — heeding the Trump administration threats.",
+     "example_zh": "多米尼加共和国当局扣押了一艘驶往古巴船只上的7万加仑柴油——这是在听从特朗普政府的威胁。"
+    },
+    {
+     "word": "topple",
+     "pos": "v.",
+     "phonetic": "/ˈtɒpl/",
+     "meaning_zh": "推翻（政权、领导人）",
+     "example_en": "That saw 1,400 CIA-trained Cuban exiles attempt to topple Fidel Castro.",
+     "example_zh": "当年，1400名由中情局训练的古巴流亡者试图推翻菲德尔·卡斯特罗。"
+    },
+    {
+     "word": "wrinkle",
+     "pos": "n.",
+     "phonetic": "/ˈrɪŋkl/",
+     "meaning_zh": "（口语）新花样、新变化（本义为\"皱纹\"）",
+     "example_en": "He also appeared to offer a new wrinkle, saying the U.S. doesn't want Cuba \"to have weapons.\"",
+     "example_zh": "他还似乎抛出了一个新的变化，称美国不希望古巴\"拥有武器\"。"
+    },
+    {
+     "word": "vacillate",
+     "pos": "v.",
+     "phonetic": "/ˈvæsɪleɪt/",
+     "meaning_zh": "摇摆不定、犹豫不决（在两种选择间反复）",
+     "example_en": "Trump has long vacillated on Cuba.",
+     "example_zh": "特朗普在古巴问题上长期摇摆不定。"
+    },
+    {
+     "word": "indictment",
+     "pos": "n.",
+     "phonetic": "/ɪnˈdaɪtmənt/",
+     "meaning_zh": "刑事起诉书、正式指控",
+     "example_en": "Raúl Castro, 95, has been charged in a U.S. indictment with murder and other crimes.",
+     "example_zh": "现年95岁的劳尔·卡斯特罗在美国的一份起诉书中被控谋杀及其他罪行。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 795,
+   "level": "B2"
+  },
   {
    "id": "how-ai-companies-can-avoid-paying-their",
    "date": "2026-12-27",
@@ -5410,97 +5501,6 @@
    "source": "The Guardian · Business",
    "word_count": 905,
    "level": "C1"
-  },
-  {
-   "id": "former-met-officer-who-worked-with-wayne",
-   "date": "2026-10-28",
-   "title_zh": "曾与韦恩·库森斯共事的前大都会警察局警官被判强奸罪成",
-   "summary": "文章报道前伦敦大都会警察局警官马克·泰瑞尔因强奸一名在工作中结识的女子及多项性犯罪被判有罪。法庭还认定他试图删除信息、妨碍司法公正，并披露他曾与库森斯和卡里克在同一指挥部任职。报道引用了警队高层的谴责，说明个案如何引发对警队信任问题的关注。这篇适合精读法律新闻常用表达、被动转述和复杂定语从句。",
-   "vocab": [
-    {
-     "word": "be found guilty of",
-     "pos": "v. phr.",
-     "phonetic": "/bi faʊnd ˈɡɪlti əv/",
-     "meaning_zh": "被裁定犯有（某罪）",
-     "example_en": "A former Metropolitan police officer who served in the same unit as Sarah Everard’s killer, Wayne Couzens, has been found guilty of sexual offences against a woman he met through his work as an officer.",
-     "example_zh": "一名曾在莎拉·埃弗拉德的凶手韦恩·库森斯所在同一部门任职的前伦敦大都会警察局警官，因对一名在工作中结识的女子实施性犯罪而被裁定罪名成立。"
-    },
-    {
-     "word": "sexual offences",
-     "pos": "n. phr.",
-     "phonetic": "/ˈsekʃuəl əˈfensɪz/",
-     "meaning_zh": "性犯罪",
-     "example_en": "A former Metropolitan police officer who served in the same unit as Sarah Everard’s killer, Wayne Couzens, has been found guilty of sexual offences against a woman he met through his work as an officer.",
-     "example_zh": "一名曾在莎拉·埃弗拉德的凶手韦恩·库森斯所在同一部门任职的前伦敦大都会警察局警官，因对一名在工作中结识的女子实施性犯罪而被裁定罪名成立。"
-    },
-    {
-     "word": "be attached to",
-     "pos": "v. phr.",
-     "phonetic": "/bi əˈtætʃt tu/",
-     "meaning_zh": "被派驻；隶属于",
-     "example_en": "Tyrrell had been attached to the parliamentary and diplomatic protection command, which is where the convicted rapists Couzens and David Carrick both worked.",
-     "example_zh": "泰瑞尔曾被派驻议会与外交保护指挥部，而已经被定罪的强奸犯库森斯和戴维·卡里克都曾在那里工作。"
-    },
-    {
-     "word": "convicted",
-     "pos": "adj.",
-     "phonetic": "/kənˈvɪktɪd/",
-     "meaning_zh": "已被定罪的",
-     "example_en": "Tyrrell had been attached to the parliamentary and diplomatic protection command, which is where the convicted rapists Couzens and David Carrick both worked.",
-     "example_zh": "泰瑞尔曾被派驻议会与外交保护指挥部，而已经被定罪的强奸犯库森斯和戴维·卡里克都曾在那里工作。"
-    },
-    {
-     "word": "pervert the course of justice",
-     "pos": "v. phr.",
-     "phonetic": "/pəˈvɜːt ðə kɔːs əv ˈdʒʌstɪs/",
-     "meaning_zh": "妨碍司法公正",
-     "example_en": "The former PC was found guilty of perverting the course of justice by attempting to delete messages with the woman.",
-     "example_zh": "这名前警员因试图删除与该女子的信息，被裁定妨碍司法公正罪名成立。"
-    },
-    {
-     "word": "sexual advances",
-     "pos": "n. phr.",
-     "phonetic": "/ˈsekʃuəl ədˈvɑːnsɪz/",
-     "meaning_zh": "性挑逗；性要求",
-     "example_en": "Prosecutor Catherine Farrelly KC alleged that when the woman resisted Tyrrell’s sexual advances “he simply chose to take what he wanted”.",
-     "example_zh": "检察官凯瑟琳·法雷利指控称，当该女子抗拒泰瑞尔的性挑逗时，“他干脆选择拿走自己想要的东西”。"
-    },
-    {
-     "word": "consensual",
-     "pos": "adj.",
-     "phonetic": "/kənˈsenʃuəl/",
-     "meaning_zh": "双方同意的；自愿的",
-     "example_en": "In his evidence, Tyrrell claimed sexual intercourse between them was always consensual and “there was never any forcefulness to it”.",
-     "example_zh": "泰瑞尔在作证时声称，他们之间的性交始终是双方同意的，而且“其中从来没有任何强迫性”。"
-    },
-    {
-     "word": "abhorrent",
-     "pos": "adj.",
-     "phonetic": "/əbˈhɒrənt/",
-     "meaning_zh": "令人憎恶的",
-     "example_en": "This kind of conduct is abhorrent but even more so when it is carried out by a serving officer, who had gained the trust of the victim.",
-     "example_zh": "这种行为令人憎恶，尤其当它是由一名现役警官实施、而该警官又曾获得受害者信任时，就更是如此。"
-    },
-    {
-     "word": "appalled",
-     "pos": "adj.",
-     "phonetic": "/əˈpɔːld/",
-     "meaning_zh": "感到震惊和愤慨的",
-     "example_en": "We remain appalled that someone like this was serving within our organisation and it is right he has been brought to justice.",
-     "example_zh": "我们仍然感到震惊，这样的人竟然在我们机构内任职；他被绳之以法是正确的。"
-    },
-    {
-     "word": "plead guilty to",
-     "pos": "v. phr.",
-     "phonetic": "/pliːd ˈɡɪlti tu/",
-     "meaning_zh": "对……认罪",
-     "example_en": "He also pleaded guilty to perverting the course of justice by persuading the woman to lie to the police about why he was in her bedroom.",
-     "example_zh": "他还承认，自己通过说服该女子向警方谎称他为何会在她卧室里，从而妨碍司法公正。"
-    }
-   ],
-   "source": "The Guardian · World",
-   "word_count": 477,
-   "level": "B2"
   }
  ]
 }

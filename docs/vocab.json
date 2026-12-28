@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T01:07:25",
- "count": 663,
+ "updated": "2026-12-28T01:38:52",
+ "count": 671,
  "vocab": [
   {
    "word": "leverage",
@@ -211,6 +211,17 @@
    "dates": [
     "2026-11-01",
     "2026-11-21"
+   ]
+  },
+  {
+   "word": "keep a low profile",
+   "pos": "phrase",
+   "phonetic": "/kiːp ə ləʊ ˈprəʊfaɪl/",
+   "meaning_zh": "保持低调、不引人注目（以避免麻烦）",
+   "count": 2,
+   "dates": [
+    "2026-12-10",
+    "2026-12-28"
    ]
   },
   {
@@ -431,6 +442,17 @@
    "dates": [
     "2026-11-14",
     "2026-11-21"
+   ]
+  },
+  {
+   "word": "vacillate",
+   "pos": "v.",
+   "phonetic": "/ˈvæsəleɪt/",
+   "meaning_zh": "摇摆不定；犹豫反复",
+   "count": 2,
+   "dates": [
+    "2026-12-24",
+    "2026-12-28"
    ]
   },
   {
@@ -2625,6 +2647,16 @@
    ]
   },
   {
+   "word": "flex one's muscle",
+   "pos": "idiom",
+   "phonetic": "/fleks wʌnz ˈmʌsl/",
+   "meaning_zh": "炫耀武力、展示实力",
+   "count": 1,
+   "dates": [
+    "2026-12-28"
+   ]
+  },
+  {
    "word": "flip control of",
    "pos": "phrase",
    "phonetic": "/flɪp kənˈtroʊl əv/",
@@ -3115,6 +3147,16 @@
    ]
   },
   {
+   "word": "heed",
+   "pos": "v.",
+   "phonetic": "/hiːd/",
+   "meaning_zh": "听从、理会（警告、威胁、建议）",
+   "count": 1,
+   "dates": [
+    "2026-12-28"
+   ]
+  },
+  {
    "word": "hegemony",
    "pos": "n.",
    "phonetic": "/hɪˈdʒemoʊni/",
@@ -3435,6 +3477,16 @@
    ]
   },
   {
+   "word": "indictment",
+   "pos": "n.",
+   "phonetic": "/ɪnˈdaɪtmənt/",
+   "meaning_zh": "刑事起诉书、正式指控",
+   "count": 1,
+   "dates": [
+    "2026-12-28"
+   ]
+  },
+  {
    "word": "ineffective",
    "pos": "adj.",
    "phonetic": "/ˌɪnɪˈfektɪv/",
@@ -3545,16 +3597,6 @@
    ]
   },
   {
-   "word": "keep a low profile",
-   "pos": "phrase",
-   "phonetic": "/kiːp ə ləʊ ˈprəʊfaɪl/",
-   "meaning_zh": "保持低调、不引人注目（以避免麻烦）",
-   "count": 1,
-   "dates": [
-    "2026-12-10"
-   ]
-  },
-  {
    "word": "keep one's counsel",
    "pos": "idiom",
    "phonetic": "/kiːp wʌnz ˈkaʊnsl/",
@@ -3632,6 +3674,16 @@
    "count": 1,
    "dates": [
     "2026-10-21"
+   ]
+  },
+  {
+   "word": "latent",
+   "pos": "adj.",
+   "phonetic": "/ˈleɪtnt/",
+   "meaning_zh": "潜在的、潜伏而未爆发的",
+   "count": 1,
+   "dates": [
+    "2026-12-28"
    ]
   },
   {
@@ -3975,6 +4027,16 @@
    ]
   },
   {
+   "word": "mount",
+   "pos": "v.",
+   "phonetic": "/maʊnt/",
+   "meaning_zh": "（问题、压力等）不断增多、升级",
+   "count": 1,
+   "dates": [
+    "2026-12-28"
+   ]
+  },
+  {
    "word": "navigate",
    "pos": "v.",
    "phonetic": "/ˈnævɪɡeɪt/",
@@ -4262,6 +4324,16 @@
    "count": 1,
    "dates": [
     "2026-12-20"
+   ]
+  },
+  {
+   "word": "oversee",
+   "pos": "v.",
+   "phonetic": "/ˌəʊvəˈsiː/",
+   "meaning_zh": "监督、主导（某项行动或工作，过去式 oversaw）",
+   "count": 1,
+   "dates": [
+    "2026-12-28"
    ]
   },
   {
@@ -6025,6 +6097,16 @@
    ]
   },
   {
+   "word": "topple",
+   "pos": "v.",
+   "phonetic": "/ˈtɒpl/",
+   "meaning_zh": "推翻（政权、领导人）",
+   "count": 1,
+   "dates": [
+    "2026-12-28"
+   ]
+  },
+  {
    "word": "touch a nerve",
    "pos": "phrase",
    "phonetic": "/tʌtʃ ə nɜːrv/",
@@ -6335,16 +6417,6 @@
    ]
   },
   {
-   "word": "vacillate",
-   "pos": "v.",
-   "phonetic": "/ˈvæsəleɪt/",
-   "meaning_zh": "摇摆不定；犹豫反复",
-   "count": 1,
-   "dates": [
-    "2026-12-24"
-   ]
-  },
-  {
    "word": "vaunt",
    "pos": "v.",
    "phonetic": "/vɔːnt/",
@@ -6632,6 +6704,16 @@
    "count": 1,
    "dates": [
     "2026-10-31"
+   ]
+  },
+  {
+   "word": "wrinkle",
+   "pos": "n.",
+   "phonetic": "/ˈrɪŋkl/",
+   "meaning_zh": "（口语）新花样、新变化（本义为\"皱纹\"）",
+   "count": 1,
+   "dates": [
+    "2026-12-28"
    ]
   },
   {
