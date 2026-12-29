@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-28T01:38:52",
- "count": 71,
+ "updated": "2026-12-29T03:57:56",
+ "count": 72,
  "items": [
+  {
+   "id": "cubans-in-florida-rejoice-see-glimmer-of",
+   "date": "2026-12-29",
+   "title_zh": "佛罗里达的古巴人欢欣鼓舞，从美国的打击中看到一线希望",
+   "summary": "周一黎明前，数百名古巴裔居民聚集在迈阿密的“小哈瓦那”，庆祝特朗普总统对古巴发动军事打击、摧毁一处军事设施。许多人说，他们等“古巴变天”已经等了几十年，这是头一次看到希望。报道既有敲锅呐喊、唱歌庆祝的热烈场面，也有一位曾被监禁五年的艺术家说的心里话：高兴和担忧交织——狱中的亲友可能会遭到报复。文章用迈阿密、坦帕、海厄利亚三地的现场反应，勾勒出古巴流亡群体长期的政治情绪，适合用来学习新闻现场描写与引语穿插的写法。",
+   "vocab": [
+    {
+     "word": "diaspora",
+     "pos": "n.",
+     "phonetic": "/daɪˈæspərə/",
+     "meaning_zh": "（同一民族的）海外侨民群体、离散社群",
+     "example_en": "Hundreds of Cubans gathered before dawn Monday outside a restaurant and bakery in the streets of Florida's Little Havana, known as the hub of the diaspora in Miami.",
+     "example_zh": "周一黎明前，数百名古巴人聚集在佛罗里达州小哈瓦那街区一家餐馆和面包店外；这里被视为迈阿密古巴侨民群体的中心。"
+    },
+    {
+     "word": "euphoric",
+     "pos": "adj.",
+     "phonetic": "/juːˈfɔːrɪk/",
+     "meaning_zh": "极度兴奋的、欣喜若狂的",
+     "example_en": "They were euphoric at the news that President Donald Trump had launched a strike on Cuba to destroy a military facility.",
+     "example_zh": "听到唐纳德·特朗普总统对古巴发动打击、摧毁一处军事设施的消息，他们欣喜若狂。"
+    },
+    {
+     "word": "rallying cry",
+     "pos": "n. phrase",
+     "phonetic": "/ˈræliɪŋ kraɪ/",
+     "meaning_zh": "集结口号、号召性的口号",
+     "example_en": "Cubans and Cuban-Americans carried flags and signs of \"Patria y Vida,\" or \"Homeland and Life,\" the rallying cry for anti-government protests that erupted in Cuba in 2021.",
+     "example_zh": "古巴人和古巴裔美国人举着旗帜和写有“Patria y Vida”（“祖国与生命”）的标语牌——这是2021年古巴爆发的反政府抗议中的集结口号。"
+    },
+    {
+     "word": "hangout spot",
+     "pos": "n. phrase",
+     "phonetic": "/ˈhæŋaʊt spɑːt/",
+     "meaning_zh": "常去的地方、聚集地、据点",
+     "example_en": "Others were banging pots and shouting \"Viva Cuba Libre\" outside the restaurant Versailles, a popular hangout spot for Cuban exiles.",
+     "example_zh": "另一些人则在Versailles餐馆外敲锅、高喊“自由古巴万岁”；这家餐馆是古巴流亡者喜爱的聚集地。"
+    },
+    {
+     "word": "a glimmer of hope",
+     "pos": "n. phrase",
+     "phonetic": "/ə ˈɡlɪmər əv hoʊp/",
+     "meaning_zh": "一线希望、一丝希望",
+     "example_en": "\"There hasn't been a glimmer of hope that the long nightmare of the Cuban people is going to finally be over until this morning,\" Miami Mayor Eileen Higgins told NPR.",
+     "example_zh": "“直到今天早上，人们才第一次看到一线希望，觉得古巴人民的漫长噩梦终于要结束了，”迈阿密市长艾琳·希金斯对NPR说。"
+    },
+    {
+     "word": "traffic artery",
+     "pos": "n. phrase",
+     "phonetic": "/ˈtræfɪk ˈɑːrtəri/",
+     "meaning_zh": "交通干道、主干道（artery 本义“动脉”）",
+     "example_en": "As the crowds grew, Miami officials shut down a stretch of one of the main traffic arteries in Miami, known as Calle Ocho.",
+     "example_zh": "随着人群不断增多，迈阿密官员封闭了该市一条主干道的一段——即人们熟知的“第八街”（Calle Ocho）。"
+    },
+    {
+     "word": "evolve into",
+     "pos": "v. phrase",
+     "phonetic": "/ɪˈvɑːlv ˈɪntuː/",
+     "meaning_zh": "演变成为、逐渐发展成",
+     "example_en": "The song, whose English translation is \"Our Day (It's Coming Soon),\" has evolved into an anthem for exiles' desire for a political change in Cuba.",
+     "example_zh": "这首歌英文译名为《我们的日子（就要到来了）》，如今已演变为流亡者渴望古巴政治变革的一首“颂歌”。"
+    },
+    {
+     "word": "seek exile",
+     "pos": "v. phrase",
+     "phonetic": "/siːk ˈeɡzaɪl/",
+     "meaning_zh": "寻求流亡、流亡他国（过去式 sought）",
+     "example_en": "Artist Luis Manuel Otero Alcántara, who served five years as a political prisoner connected to his role in the 2021 anti-government protests, sought exile in Miami earlier this year, was among those celebrating.",
+     "example_zh": "艺术家路易斯·曼努埃尔·奥特罗·阿尔坎塔拉今年早些时候流亡迈阿密，他也参加了庆祝活动。他曾因参与2021年反政府抗议而作为政治犯被关押五年。"
+    },
+    {
+     "word": "retaliate against",
+     "pos": "v. phrase",
+     "phonetic": "/rɪˈtælieɪt əˈɡenst/",
+     "meaning_zh": "对……进行报复、反击",
+     "example_en": "\"...you have brothers, sons, and friends who are imprisoned, and the regime can retaliate against them,\" Otero Alcántara told Miami member station WLRN.",
+     "example_zh": "“……你的兄弟、儿子和朋友还被关在监狱里，而政权可能会对他们进行报复，”奥特罗·阿尔坎塔拉对迈阿密成员电台WLRN说。"
+    },
+    {
+     "word": "be glued to",
+     "pos": "v. phrase",
+     "phonetic": "/bi ɡluːd tuː/",
+     "meaning_zh": "目不转睛地盯着、寸步不离地守着（屏幕）",
+     "example_en": "In the Miami suburb of Hialeah, where three out of four residents are Cuban or Cuban-American, people were video-calling relatives and glued to their smart phones as they scrolled through news reports.",
+     "example_zh": "在迈阿密郊区海厄利亚，四分之三的居民是古巴人或古巴裔美国人；人们一边与亲属视频通话，一边紧盯着智能手机刷新闻报道。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 444,
+   "level": "B2"
+  },
   {
    "id": "lawmakers-warn-trump-not-to-attack-cuba",
    "date": "2026-12-28",
@@ -5393,113 +5484,6 @@
    ],
    "source": "The Guardian · World",
    "word_count": 1273,
-   "level": "C1"
-  },
-  {
-   "id": "trump-says-government-to-terminate-biden",
-   "date": "2026-10-29",
-   "title_zh": "特朗普称政府将“终止”拜登时代的甲烷排放规定",
-   "summary": "特朗普在得州集会上宣布废除拜登时期针对油气行业甲烷泄漏的监管规定，称此举可节省开支并增加产量。EPA署长称赞此举是“结束对油气战争”，但环保与公共卫生团体批评该提案违反《清洁空气法》、危害社区健康。文章还揭露了油气行业在幕后游说削弱监管、与新政府频繁接触的内幕，并指出美国油气行业甲烷排放量全球居首。这篇报道展现了政策博弈中各方立场与利益冲突，适合学习政治环保类外刊的论证与引述表达。",
-   "vocab": [
-    {
-     "word": "terminate",
-     "pos": "v.",
-     "phonetic": "/ˈtɜːrmɪneɪt/",
-     "meaning_zh": "终止，废除（规定、协议等）",
-     "example_en": "Donald Trump said his administration was “terminating” Biden-era regulations holding oil and gas companies accountable for large leaks of planet-warming methane.",
-     "example_zh": "唐纳德·特朗普表示，他的政府将“终止”拜登时代要求油气公司对大量温室气体甲烷泄漏负责的规定。"
-    },
-    {
-     "word": "hold sb accountable for",
-     "pos": "phrase",
-     "phonetic": "/hoʊld ˌækaʊntəbl fɔːr/",
-     "meaning_zh": "让某人对……负责",
-     "example_en": "regulations holding oil and gas companies accountable for large leaks of planet-warming methane",
-     "example_zh": "要求油气公司对大量温室气体甲烷泄漏负责的规定"
-    },
-    {
-     "word": "crippling",
-     "pos": "adj.",
-     "phonetic": "/ˈkrɪplɪŋ/",
-     "meaning_zh": "造成严重损害的，使瘫痪的",
-     "example_en": "lifting what he called “crippling regulations on methane that caused prices to skyrocket”",
-     "example_zh": "取消他所谓的“导致价格飞涨的、具有破坏性的甲烷规定”"
-    },
-    {
-     "word": "skyrocket",
-     "pos": "v.",
-     "phonetic": "/ˈskaɪrɑːkɪt/",
-     "meaning_zh": "飞涨，猛增",
-     "example_en": "regulations on methane that caused prices to skyrocket",
-     "example_zh": "导致价格飞涨的甲烷规定"
-    },
-    {
-     "word": "revise",
-     "pos": "v.",
-     "phonetic": "/rɪˈvaɪz/",
-     "meaning_zh": "修订，修改（法规、文件等）",
-     "example_en": "by revising oil and natural gas regulations under the Clean Air Act",
-     "example_zh": "通过修订《清洁空气法》下的石油和天然气法规"
-    },
-    {
-     "word": "violate",
-     "pos": "v.",
-     "phonetic": "/ˈvaɪəleɪt/",
-     "meaning_zh": "违反，违背（法律、原则等）",
-     "example_en": "The EPA’s proposal violates the Clean Air Act’s duty to protect public health and welfare.",
-     "example_zh": "EPA的提案违反了《清洁空气法》保护公众健康与福祉的义务。"
-    },
-    {
-     "word": "rescin",
-     "pos": "v.",
-     "phonetic": "/rɪˈsɪnd/",
-     "meaning_zh": "撤销，废除（法律、决定等）",
-     "example_en": "the agency must rescind this unlawful proposal and implement the 2024 rule without delay",
-     "example_zh": "该机构必须撤销这一非法提案，并立即实施2024年的规定"
-    },
-    {
-     "word": "bear the brunt of",
-     "pos": "phrase",
-     "phonetic": "/ber ðə brʌnt ʌv/",
-     "meaning_zh": "承受……的主要冲击（或压力）",
-     "example_en": "harm the communities who bear the brunt of dirtier air and a warming planet",
-     "example_zh": "伤害那些承受更脏空气和地球变暖主要冲击的社区"
-    },
-    {
-     "word": "push back against",
-     "pos": "phrase",
-     "phonetic": "/pʊʃ bæk əˈɡenst/",
-     "meaning_zh": "抵制，反对",
-     "example_en": "Continental Resources wrote a letter to the EPA pushing back against measures in the methane rule",
-     "example_zh": "大陆资源公司致信EPA，抵制甲烷规定中的一些措施"
-    },
-    {
-     "word": "gut",
-     "pos": "v.",
-     "phonetic": "/ɡʌt/",
-     "meaning_zh": "掏空，削弱（法规、制度等的实质内容）",
-     "example_en": "industry trade groups and corporations worked behind the scenes to gut the methane regulations",
-     "example_zh": "行业贸易团体和公司则在幕后努力削弱甲烷规定的实质内容"
-    },
-    {
-     "word": "curtail",
-     "pos": "v.",
-     "phonetic": "/kɜːrˈteɪl/",
-     "meaning_zh": "削减，限制",
-     "example_en": "the Trump administration was seeking to curtail the federal government’s ability to do anything to address climate pollution",
-     "example_zh": "特朗普政府正试图削弱联邦政府应对气候污染的能力"
-    },
-    {
-     "word": "unleash",
-     "pos": "v.",
-     "phonetic": "/ʌnˈliːʃ/",
-     "meaning_zh": "释放，放开（能量、潜力等）",
-     "example_en": "to ensure that they do not prevent America from unleashing energy dominance",
-     "example_zh": "以确保它们不会阻碍美国释放能源主导地位"
-    }
-   ],
-   "source": "The Guardian · Business",
-   "word_count": 905,
    "level": "C1"
   }
  ]

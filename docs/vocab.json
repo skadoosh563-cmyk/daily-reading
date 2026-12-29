@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T01:38:52",
- "count": 671,
+ "updated": "2026-12-29T03:57:56",
+ "count": 681,
  "vocab": [
   {
    "word": "leverage",
@@ -484,6 +484,16 @@
    "count": 1,
    "dates": [
     "2026-12-18"
+   ]
+  },
+  {
+   "word": "a glimmer of hope",
+   "pos": "n. phrase",
+   "phonetic": "/ə ˈɡlɪmər əv hoʊp/",
+   "meaning_zh": "一线希望、一丝希望",
+   "count": 1,
+   "dates": [
+    "2026-12-29"
    ]
   },
   {
@@ -974,6 +984,16 @@
    "count": 1,
    "dates": [
     "2026-10-28"
+   ]
+  },
+  {
+   "word": "be glued to",
+   "pos": "v. phrase",
+   "phonetic": "/bi ɡluːd tuː/",
+   "meaning_zh": "目不转睛地盯着、寸步不离地守着（屏幕）",
+   "count": 1,
+   "dates": [
+    "2026-12-29"
    ]
   },
   {
@@ -2077,6 +2097,16 @@
    ]
   },
   {
+   "word": "diaspora",
+   "pos": "n.",
+   "phonetic": "/daɪˈæspərə/",
+   "meaning_zh": "（同一民族的）海外侨民群体、离散社群",
+   "count": 1,
+   "dates": [
+    "2026-12-29"
+   ]
+  },
+  {
    "word": "dictate",
    "pos": "v.",
    "phonetic": "/ˈdɪkteɪt/",
@@ -2377,6 +2407,16 @@
    ]
   },
   {
+   "word": "euphoric",
+   "pos": "adj.",
+   "phonetic": "/juːˈfɔːrɪk/",
+   "meaning_zh": "极度兴奋的、欣喜若狂的",
+   "count": 1,
+   "dates": [
+    "2026-12-29"
+   ]
+  },
+  {
    "word": "evacuate",
    "pos": "v.",
    "phonetic": "/ɪˈvækjueɪt/",
@@ -2394,6 +2434,16 @@
    "count": 1,
    "dates": [
     "2026-11-01"
+   ]
+  },
+  {
+   "word": "evolve into",
+   "pos": "v. phrase",
+   "phonetic": "/ɪˈvɑːlv ˈɪntuː/",
+   "meaning_zh": "演变成为、逐渐发展成",
+   "count": 1,
+   "dates": [
+    "2026-12-29"
    ]
   },
   {
@@ -3034,6 +3084,16 @@
    "count": 1,
    "dates": [
     "2026-11-06"
+   ]
+  },
+  {
+   "word": "hangout spot",
+   "pos": "n. phrase",
+   "phonetic": "/ˈhæŋaʊt spɑːt/",
+   "meaning_zh": "常去的地方、聚集地、据点",
+   "count": 1,
+   "dates": [
+    "2026-12-29"
    ]
   },
   {
@@ -4967,6 +5027,16 @@
    ]
   },
   {
+   "word": "rallying cry",
+   "pos": "n. phrase",
+   "phonetic": "/ˈræliɪŋ kraɪ/",
+   "meaning_zh": "集结口号、号召性的口号",
+   "count": 1,
+   "dates": [
+    "2026-12-29"
+   ]
+  },
+  {
    "word": "ramp up",
    "pos": "phr.",
    "phonetic": "/ræmp ʌp/",
@@ -5187,6 +5257,16 @@
    ]
   },
   {
+   "word": "retaliate against",
+   "pos": "v. phrase",
+   "phonetic": "/rɪˈtælieɪt əˈɡenst/",
+   "meaning_zh": "对……进行报复、反击",
+   "count": 1,
+   "dates": [
+    "2026-12-29"
+   ]
+  },
+  {
    "word": "retract",
    "pos": "v.",
    "phonetic": "/rɪˈtrækt/",
@@ -5384,6 +5464,16 @@
    "count": 1,
    "dates": [
     "2026-12-17"
+   ]
+  },
+  {
+   "word": "seek exile",
+   "pos": "v. phrase",
+   "phonetic": "/siːk ˈeɡzaɪl/",
+   "meaning_zh": "寻求流亡、流亡他国（过去式 sought）",
+   "count": 1,
+   "dates": [
+    "2026-12-29"
    ]
   },
   {
@@ -6154,6 +6244,16 @@
    "count": 1,
    "dates": [
     "2026-12-04"
+   ]
+  },
+  {
+   "word": "traffic artery",
+   "pos": "n. phrase",
+   "phonetic": "/ˈtræfɪk ˈɑːrtəri/",
+   "meaning_zh": "交通干道、主干道（artery 本义“动脉”）",
+   "count": 1,
+   "dates": [
+    "2026-12-29"
    ]
   },
   {
