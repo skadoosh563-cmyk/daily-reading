@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T03:57:56",
- "count": 681,
+ "updated": "2026-12-31T00:37:34",
+ "count": 691,
  "vocab": [
   {
    "word": "leverage",
@@ -777,6 +777,16 @@
    ]
   },
   {
+   "word": "anguish",
+   "pos": "n.",
+   "phonetic": "/ˈæŋɡwɪʃ/",
+   "meaning_zh": "极度痛苦，煎熬",
+   "count": 1,
+   "dates": [
+    "2026-12-31"
+   ]
+  },
+  {
    "word": "anonymously",
    "pos": "adv.",
    "phonetic": "/əˈnɒnɪməsli/",
@@ -944,6 +954,16 @@
    "count": 1,
    "dates": [
     "2026-12-17"
+   ]
+  },
+  {
+   "word": "barely get by",
+   "pos": "phr.",
+   "phonetic": "/ˈbeəli ɡet baɪ/",
+   "meaning_zh": "勉强糊口，勉强维持生计",
+   "count": 1,
+   "dates": [
+    "2026-12-31"
    ]
   },
   {
@@ -1477,6 +1497,16 @@
    ]
   },
   {
+   "word": "carry on with",
+   "pos": "phr.",
+   "phonetic": "/ˈkæri ɒn wɪð/",
+   "meaning_zh": "继续（做某事，尤指艰难的事）",
+   "count": 1,
+   "dates": [
+    "2026-12-31"
+   ]
+  },
+  {
    "word": "carve-up",
    "pos": "n.",
    "phonetic": "/ˈkɑːv ʌp/",
@@ -1914,6 +1944,26 @@
    "count": 1,
    "dates": [
     "2026-12-22"
+   ]
+  },
+  {
+   "word": "deafening",
+   "pos": "adj.",
+   "phonetic": "/ˈdefənɪŋ/",
+   "meaning_zh": "震耳欲聋的",
+   "count": 1,
+   "dates": [
+    "2026-12-31"
+   ]
+  },
+  {
+   "word": "debris",
+   "pos": "n.",
+   "phonetic": "/dəˈbriː/",
+   "meaning_zh": "残骸，碎片，瓦砾（不可数）",
+   "count": 1,
+   "dates": [
+    "2026-12-31"
    ]
   },
   {
@@ -3797,6 +3847,16 @@
    ]
   },
   {
+   "word": "leap out of bed",
+   "pos": "phr.",
+   "phonetic": "/liːp aʊt əv bed/",
+   "meaning_zh": "从床上一跃而起",
+   "count": 1,
+   "dates": [
+    "2026-12-31"
+   ]
+  },
+  {
    "word": "leave ... in place",
    "pos": "v. phrase",
    "phonetic": "/liːv ɪn pleɪs/",
@@ -5107,6 +5167,16 @@
    ]
   },
   {
+   "word": "recount",
+   "pos": "v.",
+   "phonetic": "/rɪˈkaʊnt/",
+   "meaning_zh": "讲述，叙述（亲历的事）",
+   "count": 1,
+   "dates": [
+    "2026-12-31"
+   ]
+  },
+  {
    "word": "red warning",
    "pos": "n.",
    "phonetic": "/red ˈwɔːnɪŋ/",
@@ -5477,6 +5547,16 @@
    ]
   },
   {
+   "word": "seek shelter",
+   "pos": "phr.",
+   "phonetic": "/siːk ˈʃeltər/",
+   "meaning_zh": "寻找躲避处，避难",
+   "count": 1,
+   "dates": [
+    "2026-12-31"
+   ]
+  },
+  {
    "word": "seek to do sth",
    "pos": "phrase",
    "phonetic": "/siːk tuː/",
@@ -5554,6 +5634,16 @@
    "count": 1,
    "dates": [
     "2026-10-28"
+   ]
+  },
+  {
+   "word": "shaken",
+   "pos": "adj.",
+   "phonetic": "/ˈʃeɪkən/",
+   "meaning_zh": "受震动的；惊魂未定的",
+   "count": 1,
+   "dates": [
+    "2026-12-31"
    ]
   },
   {
@@ -5784,6 +5874,16 @@
    "count": 1,
    "dates": [
     "2026-11-19"
+   ]
+  },
+  {
+   "word": "state-subsidized",
+   "pos": "adj.",
+   "phonetic": "/ˌsteɪt ˈsʌbsɪdaɪzd/",
+   "meaning_zh": "国家补贴的",
+   "count": 1,
+   "dates": [
+    "2026-12-31"
    ]
   },
   {

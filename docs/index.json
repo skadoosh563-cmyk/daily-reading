@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-29T03:57:56",
- "count": 72,
+ "updated": "2026-12-31T00:37:34",
+ "count": 73,
  "items": [
+  {
+   "id": "life-goes-on-in-havana-the-day-after",
+   "date": "2026-12-31",
+   "title_zh": "袭击次日，哈瓦那的生活仍在继续",
+   "summary": "这篇短报道写的是美军袭击哈瓦那港一处旧仓库后的第二天。记者没有停留在袭击本身，而是把镜头转向造船厂所在的卡萨布兰卡街区：一个本就缺粮、缺电、缺水的工薪渔村社区。居民们还在讲述凌晨那声巨响带来的惊恐，但到了周二，他们照旧起床，继续为勉强糊口而挣扎。全文语言克制、细节日常，是学习新闻体如何用简短句式和精准动词写普通人处境的很好样本。",
+   "vocab": [
+    {
+     "word": "shaken",
+     "pos": "adj.",
+     "phonetic": "/ˈʃeɪkən/",
+     "meaning_zh": "受震动的；惊魂未定的",
+     "example_en": "Following the U.S. attack on an old warehouse in the Port of Havana, residents were left shaken by the events of the previous morning.",
+     "example_zh": "在美军袭击哈瓦那港一座旧仓库之后，当地居民仍对前一天上午发生的事心有余悸。"
+    },
+    {
+     "word": "recount",
+     "pos": "v.",
+     "phonetic": "/rɪˈkaʊnt/",
+     "meaning_zh": "讲述，叙述（亲历的事）",
+     "example_en": "Residents were still recounting the anguish they experienced in the early hours of Monday, when they heard a deafening roar.",
+     "example_zh": "居民们仍在讲述周一凌晨的经历——当时他们听到一声震耳欲聋的巨响。"
+    },
+    {
+     "word": "anguish",
+     "pos": "n.",
+     "phonetic": "/ˈæŋɡwɪʃ/",
+     "meaning_zh": "极度痛苦，煎熬",
+     "example_en": "Residents were still recounting the anguish they experienced in the early hours of Monday, when they heard a deafening roar.",
+     "example_zh": "居民们仍在讲述周一凌晨的经历——当时他们听到一声震耳欲聋的巨响。"
+    },
+    {
+     "word": "deafening",
+     "pos": "adj.",
+     "phonetic": "/ˈdefənɪŋ/",
+     "meaning_zh": "震耳欲聋的",
+     "example_en": "Residents were still recounting the anguish they experienced in the early hours of Monday, when they heard a deafening roar.",
+     "example_zh": "居民们仍在讲述周一凌晨的经历——当时他们听到一声震耳欲聋的巨响。"
+    },
+    {
+     "word": "leap out of bed",
+     "pos": "phr.",
+     "phonetic": "/liːp aʊt əv bed/",
+     "meaning_zh": "从床上一跃而起",
+     "example_en": "They leapt out of bed and sought shelter wherever they could.",
+     "example_zh": "他们从床上一跃而起，四处寻找可以躲避的地方。"
+    },
+    {
+     "word": "seek shelter",
+     "pos": "phr.",
+     "phonetic": "/siːk ˈʃeltər/",
+     "meaning_zh": "寻找躲避处，避难",
+     "example_en": "They leapt out of bed and sought shelter wherever they could.",
+     "example_zh": "他们从床上一跃而起，四处寻找可以躲避的地方。"
+    },
+    {
+     "word": "carry on with",
+     "pos": "phr.",
+     "phonetic": "/ˈkæri ɒn wɪð/",
+     "meaning_zh": "继续（做某事，尤指艰难的事）",
+     "example_en": "But by Tuesday, they had to get up once again and carry on with the struggle to survive — or rather, to barely get by — as they shared their stories of that morning.",
+     "example_zh": "但到了周二，他们不得不再一次起床，继续为活下去——或者说，为勉强糊口——而挣扎，同时讲述着那天早上的经历。"
+    },
+    {
+     "word": "barely get by",
+     "pos": "phr.",
+     "phonetic": "/ˈbeəli ɡet baɪ/",
+     "meaning_zh": "勉强糊口，勉强维持生计",
+     "example_en": "But by Tuesday, they had to get up once again and carry on with the struggle to survive — or rather, to barely get by — as they shared their stories of that morning.",
+     "example_zh": "但到了周二，他们不得不再一次起床，继续为活下去——或者说，为勉强糊口——而挣扎，同时讲述着那天早上的经历。"
+    },
+    {
+     "word": "state-subsidized",
+     "pos": "adj.",
+     "phonetic": "/ˌsteɪt ˈsʌbsɪdaɪzd/",
+     "meaning_zh": "国家补贴的",
+     "example_en": "Several elderly people wait to receive food in front of a state-subsidized store in the Casablanca neighborhood of Havana on December 29, 2026.",
+     "example_zh": "2026年12月29日，哈瓦那卡萨布兰卡街区，几位老人在一家国家补贴商店门前排队等候领取食品。"
+    },
+    {
+     "word": "debris",
+     "pos": "n.",
+     "phonetic": "/dəˈbriː/",
+     "meaning_zh": "残骸，碎片，瓦砾（不可数）",
+     "example_en": "A worker stands by an excavator clearing debris at a shipyard hit by a U.S. strike Monday in the Casablanca neighborhood .",
+     "example_zh": "卡萨布兰卡街区，一名工人站在挖掘机旁，清理周一遭美军袭击的造船厂里的残骸。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 368,
+   "level": "B2"
+  },
   {
    "id": "cubans-in-florida-rejoice-see-glimmer-of",
    "date": "2026-12-29",
@@ -5394,97 +5485,6 @@
    "source": "The Guardian · Business",
    "word_count": 496,
    "level": "B2"
-  },
-  {
-   "id": "brazil-s-victory-for-the-planet-and-demo",
-   "date": "2026-10-30",
-   "title_zh": "巴西的胜利：对地球与民主而言——卢拉胜选带来的七个启示",
-   "summary": "文章以巴西卢拉在总统决选中击败极右翼对手为切入点，指出这场胜利不仅对亚马逊保护和全球气候行动意义重大，也为其他面临选举的国家提供了社会与环保运动的行动范本。作者随后总结七条经验：政治优先、绝不放弃、动员竞选大军、反击美国科技巨头、夺回国家象征、加大社会支出、捍卫主权民主与可持续性。最后提醒卢拉仍面临国会、地方势力与国际压力，巴西的希望须激发他国政治变革才能真正持久。",
-   "vocab": [
-    {
-     "word": "trounce",
-     "pos": "v.",
-     "phonetic": "/traʊns/",
-     "meaning_zh": "彻底击败，大败（对手）",
-     "example_en": "Thank you, Brazil, for demonstrating how the far right can be trounced while protection for the Amazon is strengthened.",
-     "example_zh": "谢谢你，巴西，你展示了如何在加强亚马逊保护的同时彻底击败极右翼。"
-    },
-    {
-     "word": "staunch the flow",
-     "pos": "phrase",
-     "phonetic": "/stɔːntʃ ðə fləʊ/",
-     "meaning_zh": "止住（流血等）流动；遏制恶化趋势",
-     "example_en": "voters and forest defenders in this global south powerhouse have shown it is possible to staunch the flow.",
-     "example_zh": "这个全球南方强国的选民和森林守护者已经表明，止住这种流失是可能的。"
-    },
-    {
-     "word": "playbook",
-     "pos": "n.",
-     "phonetic": "/ˈpleɪbʊk/",
-     "meaning_zh": "行动指南，策略手册",
-     "example_en": "This should provide much needed inspiration and, more practically, a playbook for social and environmental movements in other countries facing elections.",
-     "example_zh": "这应当提供亟需的鼓舞，更实际地说，为其他面临选举的国家的社会与环保运动提供一本行动指南。"
-    },
-    {
-     "word": "rapturous",
-     "pos": "adj.",
-     "phonetic": "/ˈræptʃərəs/",
-     "meaning_zh": "狂喜的，热烈的",
-     "example_en": "has brought oceans of rapturous supporters on to the streets",
-     "example_zh": "让大批狂喜的支持者涌上街头"
-    },
-    {
-     "word": "flagging",
-     "pos": "adj.",
-     "phonetic": "/ˈflæɡɪŋ/",
-     "meaning_zh": "疲弱的，日渐衰弱的",
-     "example_en": "That would provide a huge boost to flagging global efforts to stabilise the climate and protect degraded ecosystems.",
-     "example_zh": "那将极大地提振全球日趋疲弱的稳定气候和保护退化生态系统的努力。"
-    },
-    {
-     "word": "extractivist",
-     "pos": "adj.",
-     "phonetic": "/ɪkˈstræktɪvɪst/",
-     "meaning_zh": "开采主义的（指过度开采自然资源的经济模式）",
-     "example_en": "Brazil’s congress is now dominated by agribusiness and mining interests ... and will push hard to allow more extractivist industries in indigenous lands",
-     "example_zh": "巴西国会现在由农业综合企业和矿业利益集团主导……并将大力推动允许更多开采型产业进入原住民土地"
-    },
-    {
-     "word": "write off",
-     "pos": "phr. v.",
-     "phonetic": "/raɪt ɒf/",
-     "meaning_zh": "认定（某人）已失败、不再抱希望",
-     "example_en": "Lula was largely written off by the markets and some polls after his first-round defeat.",
-     "example_zh": "首轮失利后，卢拉基本上被市场和部分民调判定出局。"
-    },
-    {
-     "word": "stodgy",
-     "pos": "adj.",
-     "phonetic": "/ˈstɒdʒi/",
-     "meaning_zh": "乏味的，老套的，缺乏活力的",
-     "example_en": "The first round of Lula’s campaign had been stodgy, old-fashioned and defensive",
-     "example_zh": "卢拉首轮竞选活动乏味、老套且处于守势"
-    },
-    {
-     "word": "obsequience",
-     "pos": "n.",
-     "phonetic": "/ˈɒbsɪkwiəns/",
-     "meaning_zh": "谄媚，奴颜婢膝（文中拼写为 obsequience，常见形式为 obsequiousness）",
-     "example_en": "They highlighted the interlinked threats posed by the obsequience to Trump",
-     "example_zh": "他们强调了对特朗普的谄媚所带来的相互关联的威胁"
-    },
-    {
-     "word": "social mandate",
-     "pos": "phrase",
-     "phonetic": "/ˈsəʊʃl ˈmændeɪt/",
-     "meaning_zh": "社会授权，公众认可",
-     "example_en": "This makes it harder for extractive companies to secure a social mandate",
-     "example_zh": "这使得开采型企业更难获得社会授权"
-    }
-   ],
-   "source": "The Guardian · World",
-   "word_count": 1273,
-   "level": "C1"
   }
  ]
 }
