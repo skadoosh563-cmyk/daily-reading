@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-31T00:37:34",
- "count": 691,
+ "updated": "2027-01-01T00:55:43",
+ "count": 699,
  "vocab": [
+  {
+   "word": "broker",
+   "pos": "v.",
+   "phonetic": "/ˈbrəʊkə(r)/",
+   "meaning_zh": "斡旋；促成（协议）",
+   "count": 3,
+   "dates": [
+    "2026-11-08",
+    "2026-11-25",
+    "2027-01-01"
+   ]
+  },
   {
    "word": "leverage",
    "pos": "n.",
@@ -101,17 +113,6 @@
    "dates": [
     "2026-11-20",
     "2026-12-01"
-   ]
-  },
-  {
-   "word": "broker",
-   "pos": "v.",
-   "phonetic": "/ˈbrəʊkə(r)/",
-   "meaning_zh": "斡旋；促成（协议）",
-   "count": 2,
-   "dates": [
-    "2026-11-08",
-    "2026-11-25"
    ]
   },
   {
@@ -434,6 +435,17 @@
    ]
   },
   {
+   "word": "truce",
+   "pos": "n.",
+   "phonetic": "/truːs/",
+   "meaning_zh": "休战，停战（协定）；本文指中美之间的“贸易休战”",
+   "count": 2,
+   "dates": [
+    "2026-12-25",
+    "2027-01-01"
+   ]
+  },
+  {
    "word": "unsettled",
    "pos": "adj.",
    "phonetic": "/ʌnˈsetld/",
@@ -584,6 +596,16 @@
    "count": 1,
    "dates": [
     "2026-11-14"
+   ]
+  },
+  {
+   "word": "accuse each other of",
+   "pos": "phrase",
+   "phonetic": "/əˈkjuːz/",
+   "meaning_zh": "互相指责……",
+   "count": 1,
+   "dates": [
+    "2027-01-01"
    ]
   },
   {
@@ -977,6 +999,16 @@
    ]
   },
   {
+   "word": "barrage",
+   "pos": "n.",
+   "phonetic": "/ˈbærɑːʒ/",
+   "meaning_zh": "（导弹、无人机等的）密集攻击，齐射",
+   "count": 1,
+   "dates": [
+    "2027-01-01"
+   ]
+  },
+  {
    "word": "batter",
    "pos": "v.",
    "phonetic": "/ˈbætə(r)/",
@@ -1317,6 +1349,16 @@
    ]
   },
   {
+   "word": "breakthrough",
+   "pos": "n.",
+   "phonetic": "/ˈbreɪkθruː/",
+   "meaning_zh": "突破",
+   "count": 1,
+   "dates": [
+    "2027-01-01"
+   ]
+  },
+  {
    "word": "bring ... to heel",
    "pos": "phr.",
    "phonetic": "/hiːl/",
@@ -1524,6 +1566,16 @@
    "count": 1,
    "dates": [
     "2026-12-13"
+   ]
+  },
+  {
+   "word": "ceasefire",
+   "pos": "n.",
+   "phonetic": "/ˈsiːsfaɪər/",
+   "meaning_zh": "停火",
+   "count": 1,
+   "dates": [
+    "2027-01-01"
    ]
   },
   {
@@ -3747,6 +3799,16 @@
    ]
   },
   {
+   "word": "knock out",
+   "pos": "phrasal verb",
+   "phonetic": "/nɒk aʊt/",
+   "meaning_zh": "使（设施）瘫痪，摧毁",
+   "count": 1,
+   "dates": [
+    "2027-01-01"
+   ]
+  },
+  {
    "word": "landfall",
    "pos": "n.",
    "phonetic": "/ˈlændfɔːl/",
@@ -5937,6 +5999,16 @@
    ]
   },
   {
+   "word": "stem from",
+   "pos": "phrase",
+   "phonetic": "/stem frɒm/",
+   "meaning_zh": "源于，由……造成",
+   "count": 1,
+   "dates": [
+    "2027-01-01"
+   ]
+  },
+  {
    "word": "step into",
    "pos": "phr.",
    "phonetic": "/step ˈɪntuː/",
@@ -6094,6 +6166,16 @@
    "count": 1,
    "dates": [
     "2026-12-14"
+   ]
+  },
+  {
+   "word": "swap",
+   "pos": "v./n.",
+   "phonetic": "/swɒp/",
+   "meaning_zh": "交换",
+   "count": 1,
+   "dates": [
+    "2027-01-01"
    ]
   },
   {
@@ -6404,16 +6486,6 @@
    "count": 1,
    "dates": [
     "2026-10-30"
-   ]
-  },
-  {
-   "word": "truce",
-   "pos": "n.",
-   "phonetic": "/truːs/",
-   "meaning_zh": "休战，停战（协定）；本文指中美之间的“贸易休战”",
-   "count": 1,
-   "dates": [
-    "2026-12-25"
    ]
   },
   {
@@ -6904,6 +6976,16 @@
    "count": 1,
    "dates": [
     "2026-10-31"
+   ]
+  },
+  {
+   "word": "wrap up",
+   "pos": "phrasal verb",
+   "phonetic": "/ræp ʌp/",
+   "meaning_zh": "结束，完成",
+   "count": 1,
+   "dates": [
+    "2027-01-01"
    ]
   },
   {

@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-31T00:37:34",
- "count": 73,
+ "updated": "2027-01-01T00:55:43",
+ "count": 74,
  "items": [
+  {
+   "id": "russia-and-ukraine-enter-2-day-new-year",
+   "date": "2027-01-01",
+   "title_zh": "俄乌进入为期两天的新年停火，并准备交换更多战俘",
+   "summary": "这篇报道介绍了俄乌在元旦期间达成的短暂停火以及双方大规模交换战俘的安排。文章同时指出，尽管在战俘交换和节日停火方面取得了一些进展，但双方在结束冲突的核心问题上仍未取得突破。报道还提到美国在斡旋中扮演的角色，以及特朗普与普京的通话。文章语言简洁，包含大量国际新闻常用表达，适合B2水平学习者积累外刊词汇和句式。",
+   "vocab": [
+    {
+     "word": "ceasefire",
+     "pos": "n.",
+     "phonetic": "/ˈsiːsfaɪər/",
+     "meaning_zh": "停火",
+     "example_en": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange on Thursday.",
+     "example_zh": "俄罗斯和乌克兰已进入新年停火，并准备在周四最终完成大规模战俘交换。"
+    },
+    {
+     "word": "truce",
+     "pos": "n.",
+     "phonetic": "/truːs/",
+     "meaning_zh": "休战，停战（常指短期的）",
+     "example_en": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time.",
+     "example_zh": "继上周圣诞节前后为期48小时的停火之后，另一场为期两天的休战于莫斯科时间午夜开始。"
+    },
+    {
+     "word": "accuse each other of",
+     "pos": "phrase",
+     "phonetic": "/əˈkjuːz/",
+     "meaning_zh": "互相指责……",
+     "example_en": "Russia and Ukraine accused each other of violating last week's ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces.",
+     "example_zh": "俄罗斯和乌克兰互相指责对方违反上周的停火协议，尽管在战俘和短期节日休战方面有所妥协，激烈战斗仍在继续。"
+    },
+    {
+     "word": "barrage",
+     "pos": "n.",
+     "phonetic": "/ˈbærɑːʒ/",
+     "meaning_zh": "（导弹、无人机等的）密集攻击，齐射",
+     "example_en": "Hours before the ceasefire, Russian missile and drone barrages knocked out the water and power supply in parts of the Ukrainian capital, Kyiv, and areas of four other regions.",
+     "example_zh": "停火前数小时，俄罗斯的导弹和无人机密集攻击导致乌克兰首都基辅部分地区以及其他四个地区的供水和电力供应中断。"
+    },
+    {
+     "word": "knock out",
+     "pos": "phrasal verb",
+     "phonetic": "/nɒk aʊt/",
+     "meaning_zh": "使（设施）瘫痪，摧毁",
+     "example_en": "Hours before the ceasefire, Russian missile and drone barrages knocked out the water and power supply in parts of the Ukrainian capital, Kyiv, and areas of four other regions.",
+     "example_zh": "停火前数小时，俄罗斯的导弹和无人机密集攻击导致乌克兰首都基辅部分地区以及其他四个地区的供水和电力供应中断。"
+    },
+    {
+     "word": "swap",
+     "pos": "v./n.",
+     "phonetic": "/swɒp/",
+     "meaning_zh": "交换",
+     "example_en": "The same numbers of prisoners are set to be swapped Thursday in Belarus, which borders both countries, wrapping up a series of exchanges that began earlier this month and aim to return home a total of more than 3,400 prisoners.",
+     "example_zh": "同样数量的战俘将于周四在白俄罗斯（与两国接壤）进行交换，从而结束本月早些时候开始的一系列交换，这些交换旨在让总计超过3400名战俘回国。"
+    },
+    {
+     "word": "wrap up",
+     "pos": "phrasal verb",
+     "phonetic": "/ræp ʌp/",
+     "meaning_zh": "结束，完成",
+     "example_en": "The same numbers of prisoners are set to be swapped Thursday in Belarus, which borders both countries, wrapping up a series of exchanges that began earlier this month and aim to return home a total of more than 3,400 prisoners.",
+     "example_zh": "同样数量的战俘将于周四在白俄罗斯（与两国接壤）进行交换，从而结束本月早些时候开始的一系列交换，这些交换旨在让总计超过3400名战俘回国。"
+    },
+    {
+     "word": "stem from",
+     "pos": "phrase",
+     "phonetic": "/stem frɒm/",
+     "meaning_zh": "源于，由……造成",
+     "example_en": "The agreements to return prisoners and observe truces over the holidays stemmed from ongoing U.S.-led efforts to broker a settlement.",
+     "example_zh": "在节日期间归还战俘和遵守休战的协议源于美国主导的持续斡旋努力。"
+    },
+    {
+     "word": "broker",
+     "pos": "v.",
+     "phonetic": "/ˈbrəʊkər/",
+     "meaning_zh": "斡旋，促成（协议）",
+     "example_en": "The agreements to return prisoners and observe truces over the holidays stemmed from ongoing U.S.-led efforts to broker a settlement.",
+     "example_zh": "在节日期间归还战俘和遵守休战的协议源于美国主导的持续斡旋努力。"
+    },
+    {
+     "word": "breakthrough",
+     "pos": "n.",
+     "phonetic": "/ˈbreɪkθruː/",
+     "meaning_zh": "突破",
+     "example_en": "However, they still have made no breakthrough on the major issues keeping the sides from an agreement to end the conflict that is approaching its five-year mark.",
+     "example_zh": "然而，在阻碍双方达成结束冲突协议的重大问题上，他们仍未取得突破，而这场冲突即将迎来五周年。"
+    }
+   ],
+   "source": "NPR · World",
+   "word_count": 347,
+   "level": "B2"
+  },
   {
    "id": "life-goes-on-in-havana-the-day-after",
    "date": "2026-12-31",
@@ -5393,97 +5484,6 @@
    ],
    "source": "The Guardian · World",
    "word_count": 350,
-   "level": "B2"
-  },
-  {
-   "id": "tech-sell-off-drives-us-markets-down-by",
-   "date": "2026-10-31",
-   "title_zh": "科技股抛售潮致美国市场在财报不及预期后蒸发近1万亿美元",
-   "summary": "本周科技股遭遇大规模抛售，纳斯达克一周内市值蒸发近1万亿美元，一个月内缩水约2万亿美元。多家科技巨头财报不及预期，加上市场对人工智能巨额投入能否快速产生回报的疑虑加深，引发投资者恐慌。文章梳理了英特尔、亚马逊、Alphabet、英伟达等个股的具体跌幅与原因，并指出高利率可能进一步拖慢数据中心建设。这篇报道适合学习财经新闻的常用表达和因果逻辑链条的写法。",
-   "vocab": [
-    {
-     "word": "sell-off",
-     "pos": "n.",
-     "phonetic": "/ˈsel ɒf/",
-     "meaning_zh": "抛售；大量卖出",
-     "example_en": "A sell-off of tech stocks that began earlier this month and gained steam with disappointing earnings from leading tech companies drove US markets down by hundreds of billions of dollars Friday.",
-     "example_zh": "本月早些时候开始的科技股抛售潮，随着主要科技公司令人失望的财报而加剧，周五推动美国市场下跌数千亿美元。"
-    },
-    {
-     "word": "gain steam",
-     "pos": "phrase",
-     "phonetic": "/ɡeɪn stiːm/",
-     "meaning_zh": "势头增强；加速发展",
-     "example_en": "A sell-off of tech stocks that began earlier this month and gained steam with disappointing earnings from leading tech companies drove US markets down by hundreds of billions of dollars Friday.",
-     "example_zh": "本月早些时候开始的科技股抛售潮，随着主要科技公司令人失望的财报而加剧，周五推动美国市场下跌数千亿美元。"
-    },
-    {
-     "word": "subpar",
-     "pos": "adj.",
-     "phonetic": "/ˌsʌbˈpɑː(r)/",
-     "meaning_zh": "低于标准的；不及预期的",
-     "example_en": "Tech sell-off drives US markets down by nearly $1tn after subpar earnings reports.",
-     "example_zh": "财报不及预期后，科技股抛售推动美国市场下跌近1万亿美元。"
-    },
-    {
-     "word": "erase",
-     "pos": "v.",
-     "phonetic": "/ɪˈreɪz/",
-     "meaning_zh": "抹去；消除（此处指市值蒸发）",
-     "example_en": "In total, the decline has knocked nearly $1tn in value off the tech-heavy Nasdaq exchange in one week and erased about $2tn in a month.",
-     "example_zh": "总体而言，此次下跌在一周内使以科技股为主的纳斯达克交易所市值蒸发近1万亿美元，一个月内抹去约2万亿美元。"
-    },
-    {
-     "word": "wipeout",
-     "pos": "n.",
-     "phonetic": "/ˈwaɪpaʊt/",
-     "meaning_zh": "彻底损失；全军覆没（此处指市值大幅蒸发）",
-     "example_en": "The wipeout would amount to slightly more than SpaceX’s entire market value.",
-     "example_zh": "这一蒸发规模将略高于SpaceX的全部市值。"
-    },
-    {
-     "word": "scrutiny",
-     "pos": "n.",
-     "phonetic": "/ˈskruːtəni/",
-     "meaning_zh": "仔细审查；审视",
-     "example_en": "More than $2tn in market value is set to be wiped from the Nasdaq 100 this month, as big tech earnings intensified investor scrutiny of whether the billions being poured into artificial intelligence can generate returns quickly enough.",
-     "example_zh": "本月纳斯达克100指数预计将蒸发超过2万亿美元市值，因为大型科技公司的财报加剧了投资者的审视：投入人工智能的数十亿美元能否足够快地产生回报。"
-    },
-    {
-     "word": "run into turbulence",
-     "pos": "phrase",
-     "phonetic": "/rʌn ˈɪntu ˈtɜːbjələns/",
-     "meaning_zh": "遭遇动荡；陷入不稳定",
-     "example_en": "The index has fallen more than 5.8% so far in October as the AI trade ran into turbulence, with hyperscalers Meta Platforms, Alphabet and Amazon raising spending forecasts further as they race to expand AI infrastructure.",
-     "example_zh": "截至10月，该指数已下跌超过5.8%，原因是AI交易遭遇动荡，超大规模云服务商Meta、Alphabet和亚马逊在竞相扩展AI基础设施的过程中进一步上调了支出预期。"
-    },
-    {
-     "word": "flirt with",
-     "pos": "phrase",
-     "phonetic": "/flɜːt wɪð/",
-     "meaning_zh": "接近于；险些达到（此处指接近最差单日表现）",
-     "example_en": "Intel tumbled nearly 30% and is flirting with its worst day since 1974, even though the chipmaker reported a stronger profit for the latest quarter than analysts expected.",
-     "example_zh": "英特尔暴跌近30%，接近1974年以来最差单日表现，尽管这家芯片制造商最新季度利润高于分析师预期。"
-    },
-    {
-     "word": "fall short of",
-     "pos": "phrase",
-     "phonetic": "/fɔːl ʃɔːt ɒv/",
-     "meaning_zh": "未达到；不及",
-     "example_en": "It gave a forecast for profit in the final three months of this year that fell far short of analysts’ expectations.",
-     "example_zh": "该公司对今年最后三个月的利润预测远低于分析师预期。"
-    },
-    {
-     "word": "overshadow",
-     "pos": "v.",
-     "phonetic": "/ˌəʊvəˈʃædəʊ/",
-     "meaning_zh": "使黯然失色；掩盖……的重要性",
-     "example_en": "Such losses overshadowed an otherwise mixed day for the rest of Wall Street, with the S&P 500 roughly evenly split between gainers and losers.",
-     "example_zh": "这些亏损掩盖了华尔街其他板块原本涨跌互现的一天，标普500指数中上涨和下跌的股票数量大致相当。"
-    }
-   ],
-   "source": "The Guardian · Business",
-   "word_count": 496,
    "level": "B2"
   }
  ]
