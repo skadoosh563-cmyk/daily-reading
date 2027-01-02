@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T00:55:43",
- "count": 699,
+ "updated": "2027-01-02T00:56:23",
+ "count": 708,
  "vocab": [
   {
    "word": "broker",
@@ -465,6 +465,17 @@
    "dates": [
     "2026-12-24",
     "2026-12-28"
+   ]
+  },
+  {
+   "word": "vulnerable",
+   "pos": "adj.",
+   "phonetic": "/ˈvʌlnərəbl/",
+   "meaning_zh": "脆弱的、易受攻击的（常搭配 vulnerable to sth）",
+   "count": 2,
+   "dates": [
+    "2026-12-06",
+    "2027-01-02"
    ]
   },
   {
@@ -2346,6 +2357,16 @@
    "count": 1,
    "dates": [
     "2026-11-05"
+   ]
+  },
+  {
+   "word": "downgrade",
+   "pos": "v.",
+   "phonetic": "/ˌdaʊnˈɡreɪd/",
+   "meaning_zh": "下调，降低（等级或危险级别）",
+   "count": 1,
+   "dates": [
+    "2027-01-02"
    ]
   },
   {
@@ -4569,6 +4590,16 @@
    ]
   },
   {
+   "word": "paramount",
+   "pos": "adj.",
+   "phonetic": "/ˈpærəmaʊnt/",
+   "meaning_zh": "至为重要的，首要的",
+   "count": 1,
+   "dates": [
+    "2027-01-02"
+   ]
+  },
+  {
    "word": "pass away",
    "pos": "phr. v.",
    "phonetic": "/ˌpæs əˈweɪ/",
@@ -4869,6 +4900,16 @@
    ]
   },
   {
+   "word": "postpone",
+   "pos": "v.",
+   "phonetic": "/pəˈspəʊn/",
+   "meaning_zh": "推迟，延期",
+   "count": 1,
+   "dates": [
+    "2027-01-02"
+   ]
+  },
+  {
    "word": "precarious",
    "pos": "adj.",
    "phonetic": "/prɪˈkeəriəs/",
@@ -5126,6 +5167,16 @@
    "count": 1,
    "dates": [
     "2026-12-16"
+   ]
+  },
+  {
+   "word": "rage",
+   "pos": "v.",
+   "phonetic": "/reɪdʒ/",
+   "meaning_zh": "（风暴、火灾等）肆虐，猛烈持续",
+   "count": 1,
+   "dates": [
+    "2027-01-02"
    ]
   },
   {
@@ -6079,6 +6130,16 @@
    ]
   },
   {
+   "word": "stranded",
+   "pos": "adj.",
+   "phonetic": "/ˈstrændɪd/",
+   "meaning_zh": "被困住的，滞留的",
+   "count": 1,
+   "dates": [
+    "2027-01-02"
+   ]
+  },
+  {
    "word": "strangle",
    "pos": "v.",
    "phonetic": "/ˈstræŋɡl/",
@@ -6136,6 +6197,16 @@
    "count": 1,
    "dates": [
     "2026-11-26"
+   ]
+  },
+  {
+   "word": "submerge",
+   "pos": "v.",
+   "phonetic": "/səbˈmɜːdʒ/",
+   "meaning_zh": "淹没，浸没",
+   "count": 1,
+   "dates": [
+    "2027-01-02"
    ]
   },
   {
@@ -6379,6 +6450,16 @@
    ]
   },
   {
+   "word": "torrential",
+   "pos": "adj.",
+   "phonetic": "/təˈrenʃl/",
+   "meaning_zh": "倾盆的，猛烈的（常形容雨）",
+   "count": 1,
+   "dates": [
+    "2027-01-02"
+   ]
+  },
+  {
    "word": "touch a nerve",
    "pos": "phrase",
    "phonetic": "/tʌtʃ ə nɜːrv/",
@@ -6619,6 +6700,16 @@
    ]
   },
   {
+   "word": "unprecedented",
+   "pos": "adj.",
+   "phonetic": "/ʌnˈpresɪdentɪd/",
+   "meaning_zh": "前所未有的，史无前例的",
+   "count": 1,
+   "dates": [
+    "2027-01-02"
+   ]
+  },
+  {
    "word": "unproven",
    "pos": "adj.",
    "phonetic": "/ʌnˈpruːvn/",
@@ -6839,16 +6930,6 @@
    ]
   },
   {
-   "word": "vulnerable",
-   "pos": "adj.",
-   "phonetic": "/ˈvʌlnərəbl/",
-   "meaning_zh": "脆弱的、易受攻击的（常搭配 vulnerable to sth）",
-   "count": 1,
-   "dates": [
-    "2026-12-06"
-   ]
-  },
-  {
    "word": "vulnerable to",
    "pos": "adj. phr.",
    "phonetic": "/ˈvʌlnərəbl tuː/",
@@ -6926,6 +7007,16 @@
    "count": 1,
    "dates": [
     "2026-11-27"
+   ]
+  },
+  {
+   "word": "whiteout",
+   "pos": "n.",
+   "phonetic": "/ˈwaɪtaʊt/",
+   "meaning_zh": "白茫茫的暴风雪天气（能见度极低）",
+   "count": 1,
+   "dates": [
+    "2027-01-02"
    ]
   },
   {

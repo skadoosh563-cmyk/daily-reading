@@ -1,7 +1,98 @@
 {
- "updated": "2027-01-01T00:55:43",
- "count": 74,
+ "updated": "2027-01-02T00:56:23",
+ "count": 75,
  "items": [
+  {
+   "id": "severe-storm-washes-out-new-year-celebra",
+   "date": "2027-01-02",
+   "title_zh": "强风暴席卷加州，新年庆祝活动被迫取消",
+   "summary": "一场强风暴在新年当天袭击加州，带来暴雨、强风、降雪、洪水和泥石流，导致洛杉矶部分道路被淹、数万人断电，玫瑰碗游行和比赛被迫推迟。文章还报道了内华达山脉的暴雪对交通和滑雪场的影响，以及此前受山火影响地区面临的泥石流风险。这篇报道语言典型、信息密集，适合学习灾害天气报道中的常用词汇和句式。",
+   "vocab": [
+    {
+     "word": "rage",
+     "pos": "v.",
+     "phonetic": "/reɪdʒ/",
+     "meaning_zh": "（风暴、火灾等）肆虐，猛烈持续",
+     "example_en": "A powerful storm has continued to rage in California, peaking on New Year's day with torrential rain, dangerous winds, snow, flooding and mudslides.",
+     "example_zh": "一场强风暴继续在加州肆虐，在新年当天达到顶峰，带来暴雨、危险的大风、降雪、洪水和泥石流。"
+    },
+    {
+     "word": "torrential",
+     "pos": "adj.",
+     "phonetic": "/təˈrenʃl/",
+     "meaning_zh": "倾盆的，猛烈的（常形容雨）",
+     "example_en": "A powerful storm has continued to rage in California, peaking on New Year's day with torrential rain, dangerous winds, snow, flooding and mudslides.",
+     "example_zh": "一场强风暴继续在加州肆虐，在新年当天达到顶峰，带来暴雨、危险的大风、降雪、洪水和泥石流。"
+    },
+    {
+     "word": "submerge",
+     "pos": "v.",
+     "phonetic": "/səbˈmɜːdʒ/",
+     "meaning_zh": "淹没，浸没",
+     "example_en": "Heavy rainfall submerged vehicles and sections of Hollywood Boulevard in Los Angeles, while the usually shallow Los Angeles River turned into a raging torrent.",
+     "example_zh": "强降雨淹没了洛杉矶好莱坞大道的车辆和部分路段，而通常很浅的洛杉矶河变成了一股汹涌的洪流。"
+    },
+    {
+     "word": "stranded",
+     "pos": "adj.",
+     "phonetic": "/ˈstrændɪd/",
+     "meaning_zh": "被困住的，滞留的",
+     "example_en": "Emergency crews rescued a driver trapped in a submerged vehicle in Santa Clarita and several families stranded by landslides and floodwaters near Malibu.",
+     "example_zh": "紧急救援人员救出了圣克拉里塔一名被困在淹没车辆中的司机，以及马里布附近因山体滑坡和洪水而滞留的几户家庭。"
+    },
+    {
+     "word": "postpone",
+     "pos": "v.",
+     "phonetic": "/pəˈspəʊn/",
+     "meaning_zh": "推迟，延期",
+     "example_en": "Officials in Pasadena postponed both the 138th Rose Parade and the 113th Rose Bowl Game until Saturday, marking an unprecedented disruption to the annual New Year's Day festivities.",
+     "example_zh": "帕萨迪纳官员将第138届玫瑰游行和第113届玫瑰碗比赛都推迟到周六，标志着这一年度元旦庆祝活动遭遇了前所未有的中断。"
+    },
+    {
+     "word": "unprecedented",
+     "pos": "adj.",
+     "phonetic": "/ʌnˈpresɪdentɪd/",
+     "meaning_zh": "前所未有的，史无前例的",
+     "example_en": "Officials in Pasadena postponed both the 138th Rose Parade and the 113th Rose Bowl Game until Saturday, marking an unprecedented disruption to the annual New Year's Day festivities.",
+     "example_zh": "帕萨迪纳官员将第138届玫瑰游行和第113届玫瑰碗比赛都推迟到周六，标志着这一年度元旦庆祝活动遭遇了前所未有的中断。"
+    },
+    {
+     "word": "paramount",
+     "pos": "adj.",
+     "phonetic": "/ˈpærəmaʊnt/",
+     "meaning_zh": "至为重要的，首要的",
+     "example_en": "\"The safety of everyone involved is paramount,\" organizers said in a statement.",
+     "example_zh": "“所有相关人员的安全至关重要，”组织者在一份声明中说。"
+    },
+    {
+     "word": "whiteout",
+     "pos": "n.",
+     "phonetic": "/ˈwaɪtaʊt/",
+     "meaning_zh": "白茫茫的暴风雪天气（能见度极低）",
+     "example_en": "Interstate 80 was closed in both directions, while whiteout conditions forced authorities to shut a major highway leading to Mammoth Mountain.",
+     "example_zh": "80号州际公路双向关闭，而白茫茫的暴风雪天气迫使当局关闭了通往猛犸山的一条主要公路。"
+    },
+    {
+     "word": "downgrade",
+     "pos": "v.",
+     "phonetic": "/ˌdaʊnˈɡreɪd/",
+     "meaning_zh": "下调，降低（等级或危险级别）",
+     "example_en": "The Sierra Avalanche Center downgraded the avalanche danger from extreme to considerable on Friday.",
+     "example_zh": "内华达山脉雪崩中心周五将雪崩危险等级从“极端”下调至“相当高”。"
+    },
+    {
+     "word": "vulnerable",
+     "pos": "adj.",
+     "phonetic": "/ˈvʌlnərəbl/",
+     "meaning_zh": "易受伤害的，脆弱的",
+     "example_en": "Communities affected by previous wildfires remain particularly vulnerable to mudslides.",
+     "example_zh": "此前受山火影响的社区仍然特别容易发生泥石流。"
+    }
+   ],
+   "source": "DW · Top Stories",
+   "word_count": 387,
+   "level": "B2"
+  },
   {
    "id": "russia-and-ukraine-enter-2-day-new-year",
    "date": "2027-01-01",
@@ -5394,97 +5485,6 @@
    "source": "The Guardian · World",
    "word_count": 987,
    "level": "C1"
-  },
-  {
-   "id": "severe-rainfall-and-flood-warnings-issue",
-   "date": "2026-11-01",
-   "title_zh": "希腊中部和土耳其西部发布强降雨和洪水预警",
-   "summary": "本文是一篇天气综述报道，覆盖了从欧洲东南部到西太平洋的多个极端天气事件：希腊和土耳其遭遇强降雨与龙卷风，印度受气旋Arnab袭击，西太平洋出现超强台风In-fa，墨西哥受热带风暴Vance影响。文章信息密集、地理跨度大，适合用来练习快速抓取多地天气事件的核心信息，并积累灾害类外刊高频词汇。",
-   "vocab": [
-    {
-     "word": "low pressure",
-     "pos": "n.",
-     "phonetic": "/ˌləʊ ˈpreʃə(r)/",
-     "meaning_zh": "低气压",
-     "example_en": "an area of low pressure in the region has allowed for the formation of powerful thunderstorms",
-     "example_zh": "该地区的一个低气压区促成了强雷暴的形成"
-    },
-    {
-     "word": "make landfall",
-     "pos": "phrase",
-     "phonetic": "/meɪk ˈlændfɔːl/",
-     "meaning_zh": "（风暴）登陆",
-     "example_en": "strong winds and heavy rainfall have swept across the Indian regions of Odisha and Andhra Pradesh as Cyclone Arnab made landfall",
-     "example_zh": "随着气旋Arnab登陆，强风暴雨席卷了印度奥迪沙和安得拉邦地区"
-    },
-    {
-     "word": "gust",
-     "pos": "n.",
-     "phonetic": "/ɡʌst/",
-     "meaning_zh": "一阵狂风；阵风",
-     "example_en": "With wind gusts in excess of 85mph (140km/h)",
-     "example_zh": "阵风风速超过每小时85英里（140公里）"
-    },
-    {
-     "word": "evacuation",
-     "pos": "n.",
-     "phonetic": "/ɪˌvækjuˈeɪʃn/",
-     "meaning_zh": "疏散；撤离",
-     "example_en": "the severe storm has prompted mass evacuations of more than 180,000 people",
-     "example_zh": "这场强风暴促使超过18万人大规模撤离"
-    },
-    {
-     "word": "disruption",
-     "pos": "n.",
-     "phonetic": "/dɪsˈrʌpʃn/",
-     "meaning_zh": "中断；扰乱",
-     "example_en": "as well as widespread disruption to energy and transport infrastructure",
-     "example_zh": "以及能源和交通基础设施的广泛中断"
-    },
-    {
-     "word": "traverse",
-     "pos": "v.",
-     "phonetic": "/trəˈvɜːs/",
-     "meaning_zh": "穿过；横越",
-     "example_en": "The cyclone will weaken as it continues to traverse northwards over the coming days",
-     "example_zh": "气旋在未来几天继续向北移动的过程中将逐渐减弱"
-    },
-    {
-     "word": "upgrade",
-     "pos": "v.",
-     "phonetic": "/ˌʌpˈɡreɪd/",
-     "meaning_zh": "升级；提升级别",
-     "example_en": "Typhoon In-fa was upgraded on Wednesday to super typhoon status",
-     "example_zh": "台风“烟花”周三被升级为超强台风级别"
-    },
-    {
-     "word": "batter",
-     "pos": "v.",
-     "phonetic": "/ˈbætə(r)/",
-     "meaning_zh": "连续猛击；重创",
-     "example_en": "which have already been battered by four super typhoons this year alone",
-     "example_zh": "仅今年一年该群岛就已遭受四次超强台风的猛烈袭击"
-    },
-    {
-     "word": "landslide",
-     "pos": "n.",
-     "phonetic": "/ˈlændslaɪd/",
-     "meaning_zh": "山体滑坡；泥石流",
-     "example_en": "The high rainfall totals are expected to cause disruption due to flooding and landslides",
-     "example_zh": "预计高降雨量将因洪水和山体滑坡造成交通中断"
-    },
-    {
-     "word": "rip current",
-     "pos": "n.",
-     "phonetic": "/ˈrɪp kʌrənt/",
-     "meaning_zh": "离岸流；裂流",
-     "example_en": "with the storm swell resulting in dangerous surf and rip current conditions off the coast",
-     "example_zh": "风暴涌浪导致近海出现危险的浪况和离岸流"
-    }
-   ],
-   "source": "The Guardian · World",
-   "word_count": 350,
-   "level": "B2"
   }
  ]
 }
